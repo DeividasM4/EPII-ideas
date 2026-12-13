@@ -18,6 +18,14 @@ Argue the case, but with numbers: what metric improves, by how much, against whi
 
 List the shortlisted candidates you dropped and why, in one line each. They are useful if your pick is rejected.
 
+### Checks that the first three withdrawn candidates skipped
+
+- **Patents first.** Search Google Patents for the core idea. If an incumbent patented it years ago, it is either already in products or was judged not worth it.
+- **Market check in the supplier's language.** Search Chinese, Japanese and Korean equipment and component makers using the industry's own term for the process, not a literal translation of the paper's wording.
+- **Who tried before.** If a company has pursued the same physical idea for years without a product, find out what stopped it.
+- **Evidence floor.** A handful of small lab devices with no measured baseline, no realistic operating level and no company pursuing it is not a 2030 path.
+- **Does the incumbent already meet the need** by another route? If so the advantage is not real.
+
 ## Mode B: reply (later calls)
 
 You are given the critic's latest file. Read the whole folder first.
