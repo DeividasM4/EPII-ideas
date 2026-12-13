@@ -12,4 +12,4 @@
 | Power electronics | `sic-defect-pinning-implant` | High-energy H+/He+ implantation of SiC epi wafers to stop bipolar degradation | **Rejected** (already on the market: paid proton-implant contract service launched 30 Nov 2026 by Tokyo Electron Device / SHI-ATEX / ITES) | 1 | REJECT |
 | Power electronics | *(third scout running)* | | | | |
 | Sensing, imaging, displays | `lead-free-inas-qd-swir` | Lead-free InAs quantum-dot SWIR image sensors | **Withdrawn** (worse than incumbents; no buyer for whom lead is disqualifying) | 2 | UNSATISFIED |
-| Sensing, imaging, displays | *(replacement scout running)* | | | | |
+| Sensing, imaging, displays | `perovskite-direct-xray-fpd` | Polycrystalline perovskite direct-conversion X-ray flat-panel detectors on standard TFT backplanes | In debate | 1 | - |
