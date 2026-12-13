@@ -16,7 +16,7 @@ First run: horizon about 2030. Reassessment: horizon widened to the 2030s on 13 
 | Power electronics | `double-gate-igbt` | Rejected, rule 2 (no 2030 path) | 2 | Doubtful | Passes | 2.55 |
 | Power electronics | `multi-kv-resurf-gan` | Withdrawn, rule 2 (too early) | 1 | Doubtful | Passes | 2.24 |
 | Power electronics | `quasi-two-level-edge-splitting` | Withdrawn (advantage) | 1 | Not plausible | Passes | 2.66 |
-| Power electronics | `sic-defect-pinning-implant` | Rejected, rule 1 (on the market) | 1 | Plausible on merit | Fails | 3.71 |
+| Power electronics | `sic-defect-pinning-implant` | Rejected, rule 1 as then written; **reopened under the relaxed rule: critic SATISFIED on a narrowed claim** | 3 | Satisfied (full debate) | Passes (relaxed); verification service and samples disclosed | 3.34 |
 | Sensing | `ge-on-si-spad-arrays` | Withdrawn (rule 2) | 1 | Doubtful | Passes | 2.82 |
 | Sensing | `lead-free-inas-qd-swir` | Withdrawn (rule 2) | 2 | Doubtful | Passes | 2.58 |
 | Sensing | `perovskite-direct-xray-fpd` | Rejected, rule 1 (evaluation units offered) | 1 | Plausible on merit (static, non-medical, small panels) | Fails | 3.08 |

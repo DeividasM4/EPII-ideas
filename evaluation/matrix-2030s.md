@@ -360,3 +360,26 @@ First-run outcome: Withdrawn (advantage, rule 2). Critic under the 2030s horizon
 | 9 | Market pull | 3 | Glass-core production planned for 2027-28; nobody asks for this geometry |
 | 10 | Open space | 3 | Nobody sells or develops it; other etch-free routes active |
 | 11 | Supply chain / regulation | 3 | CNRS patent to about 2035 |
+
+## Addendum: SiC implant after a full debate (relaxed rule 1)
+
+After the reassessment the user relaxed hard rule 1 (a candidate is written off only if sold for production use) and asked for the SiC implant to be debated in full, with no new candidates. The debate ran three rounds and ended with the critic **SATISFIED** on a narrowed claim: production use of a proton-implanted carrier-recombination layer by at least one maker (Mitsubishi Electric) in 750/1200 V automotive trench MOSFETs during the 2030s. Files: `findings/sic-defect-pinning-implant/01-reply.md` to `03-critique.md` and `final.md`.
+
+It is the only one of the 16 candidates to finish a debate with a satisfied critic. The debate also lowered its score, from 3.71 to **3.34**, just under the 3.5 threshold, with no gating score of 2 or lower. The rows above are unchanged; this addendum supersedes the SiC row.
+
+| # | Criterion | Before debate | After debate | Basis |
+|---|---|---|---|---|
+| 1 | Improvement | 4 | 3 | About fourfold fewer degraded chips, but against an unspecified control; no comparison with a heavier buffer layer. Softer reverse recovery (58% lower recovery charge) is the one documented extra *(lowered)* |
+| 2 | Replacement difficulty | 5 | 4 | Blanket implant with no device redesign, but every other maker would need a licence from a single patent holder *(lowered)* |
+| 3 | Time to industry | 5 | 5 | Mitsubishi lists the layer as a feature of automotive trench chips now sampling |
+| 4 | Development cost | 4 | 4 | Existing implant line handles 6/8/12-inch wafers |
+| 5 | Unit price | 3 | 3 | No public cost per wafer or throughput |
+| 6 | Manufacturability | 4 | 4 | One implant plus the existing anneal |
+| 7 | Evidence quality | 4 | 3 | Largest study used a 2-minute stress test with an unspecified control; the papers themselves could not be opened; no field-life or side-effect data *(lowered)* |
+| 8 | Incumbent's roadmap | 2 | 2 | Buffer layers, screening and Schottky-embedded MOSFETs are in production; it is not shown that Mitsubishi's next generation keeps the step |
+| 9 | Market pull | 3 | 3 | 750/1200 V automotive MOSFETs at one maker; no second adopter found |
+| 10 | Open space | 1 | 2 | Not sold for production use; a verification service and sample shipments exist; one sponsor *(raised under the relaxed rule)* |
+| 11 | Supply chain / regulation | 3 | 2 | SHI-ATEX is sole patent owner, expiry about 2042 *(lowered)* |
+| | **Weighted** | 3.71 | **3.34** | Lowest gating score 3 |
+
+What the critic still lists as unresolved: the advantage over the incumbent buffer process is not demonstrated; the claim rests on a single sponsor; and the window is narrow, because once Mitsubishi's chips ship in volume the technique is on the market.
