@@ -5,7 +5,7 @@
 | Optics and beam shaping | `all-silica-glad-coatings` | All-silica nanostructured coatings for high-power UV laser optics | **Withdrawn** (no multi-shot or lifetime advantage; humidity drift unsolved) | 1 | UNSATISFIED |
 | Optics and beam shaping | *(replacement scout running)* | | | | |
 | Integrated photonics | `stepped-slab-silicon-mzm` | Stepped-slab all-silicon Mach-Zehnder modulator | **Withdrawn** (patented prior art at Ciena and Marvell; advantage did not survive) | 1 | UNSATISFIED |
-| Integrated photonics | *(replacement scout running)* | | | | |
+| Integrated photonics | `suspended-heater-thermal-trimming` | In-situ permanent phase trimming of silicon photonic circuits by over-driving suspended heaters | In debate | 1 | - |
 | Lasers and laser processing | `laser-structured-battery-electrodes` | Roll-to-roll ultrafast-laser structuring of battery electrodes | **Withdrawn** (already on the market: Suzhou Tianhong Laser sells electrode grooving machines) | 1 | UNSATISFIED |
 | Lasers and laser processing | *(replacement scout running)* | | | | |
 | Power electronics | `multi-kv-resurf-gan` | Charge-balanced lateral GaN transistors for 3.3-10 kV | **Withdrawn** (no believable 2030 path: seven small devices, no industrial programme) | 1 | UNSATISFIED |
