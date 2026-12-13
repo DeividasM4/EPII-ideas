@@ -6,5 +6,6 @@
 | Integrated photonics | `stepped-slab-silicon-mzm` | Stepped-slab all-silicon Mach-Zehnder modulator | **Withdrawn** (patented prior art at Ciena and Marvell; advantage did not survive) | 1 | UNSATISFIED |
 | Integrated photonics | *(replacement scout running)* | | | | |
 | Lasers and laser processing | `laser-structured-battery-electrodes` | Roll-to-roll ultrafast-laser structuring of battery electrodes | In debate | 1 | - |
-| Power electronics | `multi-kv-resurf-gan` | Charge-balanced lateral GaN transistors for 3.3-10 kV | In debate | 1 | UNSATISFIED |
+| Power electronics | `multi-kv-resurf-gan` | Charge-balanced lateral GaN transistors for 3.3-10 kV | **Withdrawn** (no believable 2030 path: seven small devices, no industrial programme) | 1 | UNSATISFIED |
+| Power electronics | *(replacement scout running)* | | | | |
 | Sensing, imaging, displays | `lead-free-inas-qd-swir` | Lead-free InAs quantum-dot SWIR image sensors | In debate | 1 | UNSATISFIED |
