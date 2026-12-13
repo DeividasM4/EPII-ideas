@@ -9,6 +9,6 @@
 | Lasers and laser processing | `laser-structured-battery-electrodes` | Roll-to-roll ultrafast-laser structuring of battery electrodes | **Withdrawn** (already on the market: Suzhou Tianhong Laser sells electrode grooving machines) | 1 | UNSATISFIED |
 | Lasers and laser processing | *(replacement scout running)* | | | | |
 | Power electronics | `multi-kv-resurf-gan` | Charge-balanced lateral GaN transistors for 3.3-10 kV | **Withdrawn** (no believable 2030 path: seven small devices, no industrial programme) | 1 | UNSATISFIED |
-| Power electronics | *(replacement scout running)* | | | | |
+| Power electronics | `sic-defect-pinning-implant` | High-energy H+/He+ implantation of SiC epi wafers to stop bipolar degradation | In debate | 1 | - |
 | Sensing, imaging, displays | `lead-free-inas-qd-swir` | Lead-free InAs quantum-dot SWIR image sensors | **Withdrawn** (worse than incumbents; no buyer for whom lead is disqualifying) | 2 | UNSATISFIED |
 | Sensing, imaging, displays | *(replacement scout running)* | | | | |
