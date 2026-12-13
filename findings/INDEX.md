@@ -18,4 +18,4 @@
 | Power electronics | *(fourth scout running)* | | | | |
 | Sensing, imaging, displays | `lead-free-inas-qd-swir` | Lead-free InAs quantum-dot SWIR image sensors | **Withdrawn** (worse than incumbents; no buyer for whom lead is disqualifying) | 2 | UNSATISFIED |
 | Sensing, imaging, displays | `perovskite-direct-xray-fpd` | Polycrystalline perovskite direct-conversion X-ray flat-panel detectors on standard TFT backplanes | **Rejected** (already offered: CapeSym Imaging lists perovskite flat-panel imagers in limited quantities for evaluation) | 1 | REJECT |
-| Sensing, imaging, displays | *(third scout running)* | | | | |
+| Sensing, imaging, displays | `ge-on-si-spad-arrays` | Room-temperature germanium-on-silicon SPAD arrays on a 300 mm CMOS image-sensor line | In debate | 1 | - |
