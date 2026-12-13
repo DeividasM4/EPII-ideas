@@ -8,7 +8,7 @@ Find about 5 photonics / electronics innovations from the research literature th
 
 ## Hard rules (apply to every agent)
 
-1. **Not on the market.** If a device, product or service implementing the innovation can already be bought or ordered (including from a startup, as a foundry PDK option, or as a paid pilot service), the candidate is written off. Prototypes, demos, announced-but-unshipped products and university spin-outs without a sellable product are allowed, but must be disclosed.
+1. **Not in volume production.** (Relaxed by the user on 13 December 2026; the earlier wording wrote off anything orderable in any form.) A candidate is written off only if a device, product or service implementing it is sold for production use. Evaluation samples, engineering samples, and pilot or verification services do not disqualify it, but must be disclosed with their date and terms.
 2. **2030s horizon.** There must be a believable path to industrial use within the 2030s (by about 2039). Anything needing a new fab ecosystem or replacement of deeply entrenched infrastructure (e.g. fiber links) still fails. A longer horizon also gives the incumbent longer to improve, so the advantage must hold against where the incumbent will be.
 3. **Sources.** Every factual claim carries a link (DOI, arXiv, publisher or company page). No source, no claim. Never invent citations; if a paper could not be opened, say so.
 4. **Recency.** Primary paper from 2022 or later, preferably 2024-2026. Older foundational work may be cited as background.
@@ -27,7 +27,7 @@ Give each scout a different lane so candidates do not overlap. Lanes chosen by t
 
 Reserve lanes if more candidates are needed: semiconductor manufacturing / metrology / advanced packaging; RF and mm-wave electronics; photonic or electronic materials processes.
 
-Decisions fixed by the user: the market rule is applied strictly as written in hard rule 1; "implementable" is judged for industry in general (any capable company or foundry), not for one specific company.
+Decisions fixed by the user: hard rule 1 is applied as now written (relaxed); no further scouting for new candidates is wanted; "implementable" is judged for industry in general (any capable company or foundry), not for one specific company.
 
 Launch scouts in parallel. Each writes `findings/<slug>/00-proposal.md` using `templates/proposal.md`.
 
@@ -58,6 +58,13 @@ Commit after each stage (proposals, each debate round, matrix, vault) and push t
 ## Reassessment under the 2030s horizon
 
 The first run (horizon ~2030) ended with all 16 candidates withdrawn or rejected. The user then widened the horizon to the 2030s and asked for the existing findings to be re-evaluated without fetching new papers. For each candidate, a scout writes `10-reassessment.md` and a critic writes `11-reassessment-critique.md` (`templates/reassessment.md`), working from the files already in the folder. The market rule is unchanged: candidates that failed rule 1 are still reassessed on merit but stay flagged as on the market. Results go in `evaluation/matrix-2030s.md`; the original `evaluation/matrix.md` is kept as the record of the first run.
+
+## Follow-up after the reassessment
+
+The user picked two findings to take further and asked for no new candidates:
+
+- `membrane-inp-eadfb-on-si`: a shareable PDF brief in `briefs/`.
+- `sic-defect-pinning-implant`: a full debate under the relaxed rule 1 (rounds continue from `01-critique.md`; the scout's `01-reply.md` answers it), then a PDF brief in `briefs/`.
 
 ## Progress log
 Keep `findings/INDEX.md` up to date: one row per candidate with lane, slug, status, rounds used and final verdict.
