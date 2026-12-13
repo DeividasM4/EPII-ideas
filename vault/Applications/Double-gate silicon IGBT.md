@@ -18,7 +18,7 @@ market_rule: "Passes"
 
 **Replaces / complements:** Single-gate silicon [[IGBT]] / IEGT chips in high-voltage press-packs and modules, limited after round 1 to [[Modular multilevel converter|modular multilevel converters]] for [[HVDC]] and [[STATCOM]].
 
-**Key number:** Turn-off loss -30%, reverse recovery -18%, total switching loss -16% in one 2800 V, 2100 A prototype (abstract only).
+**Key number:** Turn-off loss -30%, [[Reverse recovery|reverse recovery]] -18%, total switching loss -16% in one 2800 V, 2100 A prototype (abstract only).
 
 **Rank:** first run 12 of 16 failed candidates, weighted score 2.45 - see [[Evaluation Matrix]] and [[Lessons]]. Under the 2030s horizon: rank 11 of 16, score 2.55, critic "Doubtful", market rule "Passes" - see [[Evaluation Matrix 2030s]]
 

@@ -11,5 +11,4 @@ Whether a company can make and sell something without infringing patents that ar
 **Typical values:** Patents noted here run to about 2035-2040.
 
 ## Appears in
-- [[Proton-helium implant of SiC wafers against bipolar degradation]]
 - [[Stepped-slab all-silicon modulator]]

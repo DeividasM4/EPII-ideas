@@ -5,7 +5,7 @@ aliases: ["Start", "Index"]
 # Home
 
 > [!failure] Result: no candidate meets the full standard, under either horizon
-> First run (horizon about 2030): all 16 candidates were withdrawn by their scouts or rejected by their critics. Re-evaluation (horizon "within the 2030s", same findings, no new papers): still none meets the full standard. One is plausible and off the market (the [[Membrane device|membrane]] [[InP]] [[EA-DFB|laser-modulator]], narrowed to a 64 Gb/s [[Optical IO chiplet|optical I/O chiplet]]) but scores low; three are plausible on merit but can already be bought. This vault is not a list of recommended innovations.
+> First run (horizon about 2030): all 16 candidates were withdrawn by their scouts or rejected by their critics. Re-evaluation (horizon "within the 2030s", same findings, no new papers): still none meets the full standard. One was plausible and off the market (the [[Membrane device|membrane]] [[InP]] [[EA-DFB|laser-modulator]], narrowed to a 64 Gb/s [[Optical IO chiplet|optical I/O chiplet]]) but scores low; three were plausible on merit but could already be bought. Follow-up, after rule 1 was relaxed: the [[SiC]] [[Ion implantation|implant]] was debated in full and is the only candidate whose debate ended with a satisfied critic, on a narrowed claim, at 3.34, still under the 3.5 threshold. This vault is not a list of recommended innovations.
 
 The project set out to find about five photonics or electronics innovations from the research literature that could be implemented in industry by about 2030: not revolutionary, only advantageous enough to justify replacing or complementing a current technology or process. Scouts proposed candidates in five lanes, a critic challenged each one in a debate of up to five rounds, and the survivors were to be scored against eleven weighted criteria. Two hard rules did most of the work: the innovation must not already be purchasable in any form (rule 1), and there must be a believable path to industrial use by about 2030 (rule 2). Sixteen candidates were examined and none survived; four of the five lanes were paused after three or four failures.
 
@@ -20,23 +20,27 @@ On 13 December 2026 the user widened the horizon from about 2030 to "within the 
 
 - **The wider horizon was not the main constraint.** It lifts criterion 3 for twelve candidates, but only two of the sixteen (the double-gate [[IGBT]] and the multi-kV [[GaN]] transistor) had failed on time alone, and for both the critic still found no owner and no shown advantage.
 - **One candidate is now plausible and not on the market: the membrane InP laser-modulator**, narrowed to NTT's 64 Gb/s optical I/O chiplet. It has a named owner and a dated roadmap, but its advantage over rival link technologies is unmeasured, so it scores low (gating score 2 on improvement).
-- **Three are plausible on merit but already purchasable:** the [[SiC]] [[Ion implantation|implant]] (still the only one above 3.5), the [[Perovskite|perovskite]] X-ray panel and [[Hollow-core fibre|hollow-core]] kilowatt delivery. These are the most interesting findings if "on the market" is read less strictly.
+- **Three are plausible on merit but already purchasable:** the SiC implant (still the only one above 3.5), the [[Perovskite|perovskite]] X-ray panel and [[Hollow-core fibre|hollow-core]] kilowatt delivery. These are the most interesting findings if "on the market" is read less strictly.
 - **Eight are doubtful and four not plausible**, for reasons that have nothing to do with the date: no measured advantage over a product already on sale, or no buyer.
 - **No candidate meets the full standard** (3.5 or more, no gating score of 2 or lower, passes rule 1, critic finds it plausible).
 
+**Follow-up after the reassessment.** The user relaxed hard rule 1 (a candidate is written off only if sold for production use) and asked for the SiC implant to be debated in full, with no new candidates. The debate ran three rounds and ended with the critic satisfied on a narrowed claim: production use of a proton-implanted [[Carrier-recombination layer|carrier-recombination layer]] by at least one maker (Mitsubishi Electric) in 750/1200 V automotive [[Trench MOSFET|trench MOSFETs]] during the 2030s. The debate also lowered the score from 3.71 to 3.34, with no gating score of 2 or lower. This supersedes the bullets above where they mention the SiC implant. No further scouting is planned.
+
 Stated plainly:
-- **No candidate meets the full standard.**
+- **No candidate meets the full standard.** The SiC implant is under the 3.5 threshold after its debate.
+- **One finished a debate with a satisfied critic:** [[Proton-helium implant of SiC wafers against bipolar degradation]], on the narrowed claim, score 3.34. It is not sold for production use; a paid verification service and sample shipments are disclosed.
 - **One is plausible and off the market:** [[Membrane InP laser-modulator on silicon at 0.5 V]], narrowed to NTT's 64 Gb/s optical I/O chiplet. Its gating score on improvement is 2.
-- **Three are plausible on merit but purchasable:** [[Proton-helium implant of SiC wafers against bipolar degradation]], [[Perovskite direct-conversion X-ray flat panels]] and [[All-fibre hollow-core delivery for single-mode kW lasers]].
+- **Two were judged plausible on merit but purchasable** in the reassessment and were not re-examined under the relaxed rule: [[Perovskite direct-conversion X-ray flat panels]] and [[All-fibre hollow-core delivery for single-mode kW lasers]].
+- PDF briefs for the two findings taken further are in the repo's `briefs/` folder: `sic-proton-implant.pdf` and `membrane-inp-laser-modulator.pdf`.
 
 ### Ranking under the 2030s horizon
 
-Ordered by the critic's verdict first, then by weighted score.
+Ordered as in the reassessment: by the critic's verdict first, then by weighted score. The SiC row shows the values after its full debate (the addendum in [[Evaluation Matrix 2030s]]); its position in the table was not changed.
 
 | Rank | Candidate | Lane | Critic, 2030s | Market rule | Score 2030s | Score first run | Lowest gating | Deciding reason |
 |---|---|---|---|---|---|---|---|---|
 | 1 | [[Membrane InP laser-modulator on silicon at 0.5 V]] | Integrated photonics | Plausible (64 Gb/s optical I/O chiplet only) | Passes | **2.45** | 2.16 | 2 | Named owner with a dated roadmap; advantage over rings, [[VCSEL\|VCSELs]] and copper still unmeasured |
-| 2 | [[Proton-helium implant of SiC wafers against bipolar degradation]] | Power electronics | Plausible on merit | Fails | **3.71** | 3.71 | 4 | Timing was never the obstacle; margin over a modern [[Recombination-enhancing buffer layer\|buffer layer]] still unshown and no customer named |
+| 2 | [[Proton-helium implant of SiC wafers against bipolar degradation]] | Power electronics | Satisfied (full debate, narrowed claim) | Passes (relaxed); verification service and samples disclosed | **3.34** | 3.71 | 3 | Addendum: one maker has the step in automotive trench chips at sample stage; advantage over the incumbent buffer process not demonstrated; single sponsor |
 | 3 | [[Perovskite direct-conversion X-ray flat panels]] | Sensing | Plausible on merit (static, non-medical, small panels) | Fails | **3.08** | 2.97 | 3 | Time was the main obstacle on merit; against [[CsI scintillator\|CsI]] the only measured gain is resolution; lead exemption unproven |
 | 4 | [[All-fibre hollow-core delivery for single-mode kW lasers]] | Optics and beam shaping | Plausible on merit (product class, links well over 100 m) | Fails | **3.00** | 2.58 | 2 | Qualification time was the obstacle; the spliced [[Fibre termination\|termination]] still has no measured advantage and civilian demand is undocumented |
 | 5 | [[Roll-to-roll laser structuring of battery electrodes]] | Lasers and processing | Doubtful (unsold deep-channel variant) | Fails | **3.00** | 2.89 | 3 | No measured advantage over grooving already sold or over fast-charge chemistry |
@@ -78,7 +82,7 @@ None of the 16 candidates passed the debate: every one was withdrawn by its scou
 ## Application notes by lane
 
 **Power electronics**
-- [[Proton-helium implant of SiC wafers against bipolar degradation]] - first run: Rejected: already on the market (hard rule 1); 2030s: Plausible on merit, market rule fails
+- [[Proton-helium implant of SiC wafers against bipolar degradation]] - first run: Rejected: already on the market (hard rule 1); 2030s: Satisfied (full debate, narrowed claim), market rule passes (relaxed); verification service and samples disclosed
 - [[Edge splitting against motor-cable overvoltage]] - first run: Withdrawn: no demonstrated advantage over products on sale; 2030s: Not plausible, market rule passes
 - [[Double-gate silicon IGBT]] - first run: Rejected: no believable path to 2030 (hard rule 2); 2030s: Doubtful, market rule passes
 - [[Charge-balanced lateral GaN for 3.3-10 kV]] - first run: Withdrawn: too early, no 2030 path (hard rule 2); 2030s: Doubtful, market rule passes
