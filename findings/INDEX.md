@@ -13,7 +13,8 @@
 | Lasers and laser processing | *(third scout running)* | | | | |
 | Power electronics | `multi-kv-resurf-gan` | Charge-balanced lateral GaN transistors for 3.3-10 kV | **Withdrawn** (no believable 2030 path: seven small devices, no industrial programme) | 1 | UNSATISFIED |
 | Power electronics | `sic-defect-pinning-implant` | High-energy H+/He+ implantation of SiC epi wafers to stop bipolar degradation | **Rejected** (already on the market: paid proton-implant contract service launched 30 Nov 2026 by Tokyo Electron Device / SHI-ATEX / ITES) | 1 | REJECT |
-| Power electronics | `double-gate-igbt` | Double-gate silicon IGBTs with a separately timed control gate | In debate | 1 | UNSATISFIED |
+| Power electronics | `double-gate-igbt` | Double-gate silicon IGBTs with a separately timed control gate | **Rejected** (not on the market, but no believable route to industrial use by 2030; research-only activity, gain unproven at equal dV/dt) | 2 | REJECT |
+| Power electronics | *(fourth scout running)* | | | | |
 | Sensing, imaging, displays | `lead-free-inas-qd-swir` | Lead-free InAs quantum-dot SWIR image sensors | **Withdrawn** (worse than incumbents; no buyer for whom lead is disqualifying) | 2 | UNSATISFIED |
 | Sensing, imaging, displays | `perovskite-direct-xray-fpd` | Polycrystalline perovskite direct-conversion X-ray flat-panel detectors on standard TFT backplanes | **Rejected** (already offered: CapeSym Imaging lists perovskite flat-panel imagers in limited quantities for evaluation) | 1 | REJECT |
 | Sensing, imaging, displays | *(third scout running)* | | | | |
