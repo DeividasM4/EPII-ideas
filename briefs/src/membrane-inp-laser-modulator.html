@@ -68,8 +68,8 @@
   .twocol th { width: 50%; }
   .twocol td ul { margin: 0; }
   .sc { display: flex; align-items: center; gap: 2mm; }
-  .sc b { width: 11mm; flex: none; }
-  .bar { display: block; height: 2.3mm; width: 24mm; background: #e6e9ec; border-radius: 1mm; flex: none; }
+  .sc b { width: 6.5mm; flex: none; }
+  .bar { display: block; height: 2.3mm; width: 22mm; background: #e6e9ec; border-radius: 1mm; flex: none; }
   .bar i { display: block; height: 100%; background: var(--accent); border-radius: 1mm; }
   tr.total td { border-top: 1pt solid var(--ink); border-bottom: none; font-weight: 650; }
   .box { border: 0.6pt solid var(--rule); background: var(--soft); padding: 2mm 3mm; margin: 2mm 0 2.5mm; }
@@ -282,7 +282,7 @@
 <p><b>Owner:</b> NTT Innovative Devices (devices originate at NTT's laboratories). <b>Product programme:</b> "PEC-3", an optical chiplet for 64&nbsp;Gb/s-class package-to-package links. <b>Manufacturing programme:</b> a NEDO project selected on 20&nbsp;October 2026 (NTT, NTT Innovative Devices, Japan Semiconductor, Furukawa Electric, Shinko Electric) on manufacturing technology for optical chiplets, targeting tenfold productivity over the R&amp;D stage; it may run up to five years, and the release <b>does not name the membrane structure</b>.<sup class="r"><a href="#s12">12</a>,<a href="#s13">13</a></sup></p>
 
 <figure>
-<svg viewBox="0 0 700 150" role="img" aria-label="Timeline: 2026 demonstrations, late 2028 samples, about 2031 scale-up, about 2033 output">
+<svg viewBox="0 0 700 131" role="img" aria-label="Timeline: 2026 demonstrations, late 2028 samples, about 2031 scale-up, about 2033 output">
   <defs>
     <marker id="ah2" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#8a949e"/></marker>
   </defs>
@@ -337,8 +337,8 @@
     <text x="500" y="101">when read)</text>
   </g>
   <!-- legend -->
-  <circle cx="366" cy="141" r="4.5" fill="#0b5c6b"/><text x="375" y="144.5" font-size="8.6">done, or dated by the owner</text>
-  <circle cx="520" cy="141" r="4" fill="#fff" stroke="#0b5c6b" stroke-width="1.8"/><text x="529" y="144.5" font-size="8.6">date from trade press only</text>
+  <circle cx="366" cy="122" r="4.5" fill="#0b5c6b"/><text x="375" y="125.5" font-size="8.6">done, or dated by the owner</text>
+  <circle cx="520" cy="122" r="4" fill="#fff" stroke="#0b5c6b" stroke-width="1.8"/><text x="529" y="125.5" font-size="8.6">date from trade press only</text>
 </svg>
 <figcaption><b>Figure 2.</b> Dates as recorded in the review files.<sup class="r"><a href="#s1">1</a>,<a href="#s2">2</a>,<a href="#s9">9</a>,<a href="#s10">10</a>,<a href="#s11">11</a>,<a href="#s12">12</a></sup> Japanese press gives the sample date variously as "during 2028", "during fiscal 2028" and "Q4 of fiscal 2028". All dates are for the 64&nbsp;Gb/s-class chiplet; there is no date for a 400&nbsp;Gb/s-per-lane product. No customer or design-in has been named.</figcaption>
 </figure>
@@ -349,7 +349,7 @@
 <p class="note">Scores from the project's evaluation matrix for the 2030s horizon: 1 to 5, with 5 always the favourable end. Weighted score = sum of (score × weight) / sum of weights. A gating criterion (marked *) scoring 2 or lower means the candidate cannot be called satisfactory; the threshold for a satisfactory candidate is 3.5.</p>
 <table>
   <thead>
-    <tr><th style="width:4%">#</th><th style="width:22%">Criterion</th><th class="num" style="width:7%">Weight</th><th style="width:25%">Score (of 5)</th><th>Basis given in the matrix</th></tr>
+    <tr><th style="width:3.5%">#</th><th style="width:21%">Criterion</th><th class="num" style="width:6.5%">Weight</th><th style="width:19%">Score (of 5)</th><th>Basis given in the matrix</th></tr>
   </thead>
   <tbody>
     <tr><td>1</td><td>Improvement / usefulness&nbsp;*</td><td class="num">5</td><td><div class="sc"><b>2</b><span class="bar"><i style="width:40%"></i></span></div></td><td>0.5&nbsp;V against 0.6&nbsp;V for a purchasable device; lower capacitance is the one measured difference</td></tr>
@@ -372,7 +372,7 @@
 <!-- ============ 8. Open questions ============ -->
 <h2>Open questions, and what evidence would settle them</h2>
 <table>
-  <thead><tr><th style="width:4%"></th><th style="width:41%">Open question</th><th>Evidence that would settle it</th></tr></thead>
+  <thead><tr><th style="width:3.5%"></th><th style="width:49%">Open question</th><th>Evidence that would settle it</th></tr></thead>
   <tbody>
     <tr><td>1</td><td><b>Is the chiplet better than what it would displace?</b> There is no measurement against microring links with external lasers, VCSELs or copper at 64&nbsp;Gb/s class. The reassessment calls this the gap that matters most.</td><td>A measured comparison from NTT or a system partner, before any design-in.</td></tr>
     <tr><td>2</td><td><b>How good is the signal at 0.5&nbsp;V?</b> Extinction ratio, TDECQ, equalisation, temperature and output power are not in the abstract.</td><td>The full text of the OFC 2026 paper, set beside an incumbent data sheet using the same definitions (swing at the modulator pad, dynamic extinction ratio, same symbol rate).</td></tr>
@@ -406,15 +406,14 @@
   </dl>
 </div>
 
-<div class="box keep">
-  <h3>How this was assessed</h3>
-  <p style="margin:0">This finding came from literature scouting followed by an adversarial author-versus-critic review carried out by AI agents under an orchestrator, with sources checked where they could be opened; where a source was read only as an abstract, a third-party summary or a search excerpt, this brief says so. The brief restates the review record as of 13&nbsp;December 2026 and adds no new research; it is not a recommendation to invest, buy or build.</p>
+<div class="keep" style="margin:2mm 0 0">
+  <p style="margin:0"><b style="color:var(--accent)">How this was assessed.</b> This finding came from literature scouting followed by an adversarial author-versus-critic review carried out by AI agents under an orchestrator, with sources checked where they could be opened; where a source was read only as an abstract, a third-party summary or a search excerpt, this brief says so. The brief restates the review record as of 13&nbsp;December 2026 and adds no new research; it is not a recommendation to invest, buy or build.</p>
 </div>
 
 <h2>Sources <span style="font-weight:400;font-size:7.6pt;color:#5b6570">as cited in the review files; notes in bold say what the reviewing agents could actually read</span></h2>
 <ol class="src">
   <li id="s1">Aihara et al. (NTT), "4-ch × 400-Gbps PAM4 O-band Membrane InGaAlAs EA-DFB Laser Array on a Si Photonics Platform", OFC 2026 postdeadline paper Th4A.1. <b>Abstract only.</b> <a href="https://opg.optica.org/abstract.cfm?uri=OFC-2026-Th4A.1">https://opg.optica.org/abstract.cfm?uri=OFC-2026-Th4A.1</a></li>
-  <li id="s2">Third-party summary of Matsuo et al. (NTT), "Membrane III-V Photonic Devices on Silicon Photonics Platform for Short-Distance Optical Interconnections", VLSI Symposium 2026. <b>Paper itself not read.</b> <a href="https://www.simpletechtrend.com/en/post/ntt-membrane-iii-v-eam-silicon-photonics-vlsi2026-en">https://www.simpletechtrend.com/en/post/ntt-membrane-iii-v-eam-silicon-photonics-vlsi2026-en</a></li>
+  <li id="s2">Third-party summary of Matsuo et al. (NTT), "Membrane III-V Photonic Devices on Silicon Photonics Platform for Short-Distance Optical Interconnections", VLSI 2026. <b>Paper itself not read.</b> <a href="https://www.simpletechtrend.com/en/post/ntt-membrane-iii-v-eam-silicon-photonics-vlsi2026-en">https://www.simpletechtrend.com/en/post/ntt-membrane-iii-v-eam-silicon-photonics-vlsi2026-en</a></li>
   <li id="s3">NTT R&amp;D, membrane device process description (2022). <a href="https://www.rd.ntt/e/research/JN202206_18502.html">https://www.rd.ntt/e/research/JN202206_18502.html</a></li>
   <li id="s4">NTT R&amp;D, membrane device status (2024). <a href="https://www.rd.ntt/e/research/JN202405_26186.html">https://www.rd.ntt/e/research/JN202405_26186.html</a></li>
   <li id="s5">Report of the OFC 2026 panel on 400G-per-lane modulators (third-party). <a href="https://www.simpletechtrend.com/en/post/ofc2026-400g-lane-optical-modulators-siph-inp-panel-en">https://www.simpletechtrend.com/en/post/ofc2026-400g-lane-optical-modulators-siph-inp-panel-en</a></li>
