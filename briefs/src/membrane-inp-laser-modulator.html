@@ -78,7 +78,7 @@
   dl.gloss div { break-inside: avoid; margin-bottom: 0.9mm; }
   dl.gloss dt { font-weight: 650; display: inline; }
   dl.gloss dd { display: inline; margin: 0; }
-  ol.src { font-size: 6.6pt; line-height: 1.25; padding-left: 4.5mm; margin: 0; columns: 3; column-gap: 8mm; }
+  ol.src { font-size: 6.4pt; line-height: 1.23; padding-left: 4.5mm; margin: 0; columns: 3; column-gap: 8mm; }
   ol.src li { margin-bottom: 0.7mm; break-inside: avoid; }
   .note { font-size: 7.6pt; color: var(--muted); }
 </style>
@@ -102,7 +102,7 @@
 <!-- ============ 2. What it is ============ -->
 <h2>What it is and how it works</h2>
 <p>Optical data links need a light source and a way to switch the light on and off very fast. A <b>distributed-feedback (DFB) laser</b> is a semiconductor laser with a built-in grating that makes it emit a single, stable wavelength. An <b>electro-absorption modulator (EAM)</b> is a short piece of semiconductor whose optical absorption changes with the applied voltage, so it works as a fast shutter. Put one after the other and you have an EA-DFB (also called an EML), the standard high-speed transmitter in data-centre optics.</p>
-<p>Silicon is good for waveguides but cannot make a laser, so the light-emitting material, InP, has to be added. <b>Heterogeneous integration</b> means bonding that InP material onto a finished silicon photonics wafer and processing it there, instead of attaching separately made laser chips. Products of this kind exist today; in them, as in a conventional EML, the diode is <i>vertical</i>: p-contact on top, absorber in the middle, n-contact below, in a ridge ("mesa") roughly 2&nbsp;µm tall.</p>
+<p>The laser and modulator material, InP, has to be added to the silicon photonics chip. <b>Heterogeneous integration</b> means bonding that InP material onto a finished silicon photonics wafer and processing it there, instead of attaching separately made laser chips. Products of this kind exist today; in them, as in a conventional EML, the diode is <i>vertical</i>: p-contact on top, absorber in the middle, n-contact below, in a ridge ("mesa") roughly 2&nbsp;µm tall.</p>
 <p>NTT's version differs in two ways, as NTT describes the process.<sup class="r"><a href="#s3">3</a></sup> First, it is <b>thin</b>: an InP quantum-well layer is bonded directly to the oxide above a silicon waveguide, etched into islands, and more InP is then regrown around the islands and doped from the sides. The result is a film about 230&nbsp;nm thick, the "<b>membrane</b>", with a <b>lateral junction</b> (p-region, absorber and n-region side by side). NTT states the film is thin enough to survive the thermal-expansion mismatch with silicon during regrowth, so the step is done at wafer scale. Second, a sideways diode in a thin film has a small junction area, hence a <b>small capacitance</b>, and the light is tightly confined between oxide and air. Low capacitance together with a strong change in absorption per volt is what makes a low drive voltage possible.</p>
 
 <figure class="f1">
@@ -186,8 +186,8 @@
 
 <!-- ============ 3. Why it matters ============ -->
 <h2>Why it matters: the driver-power problem</h2>
-<p>A modulator has to be driven by an electrical signal, and today that usually takes a separate driver chip with its own supply rail, because standard CMOS logic stages deliver well under a volt of swing at these speeds. At an OFC 2026 panel on 400&nbsp;Gb/s-per-lane modulators, driver power and impedance matching were named as problems that now need package-level co-design; for the competing silicon microring modulators the named problem was thermal control, with a heater on every ring (TSMC quoted below 150&nbsp;mW in measured samples).<sup class="r"><a href="#s5">5</a></sup></p>
-<p>If a modulator works with roughly 0.5&nbsp;V, a plain CMOS inverter stage could drive it directly. That would remove the separate driver chip and its supply rail, and, if the laser sits on the same chip, also the external laser module with its fibre and isolator. NTT's summary-reported demonstration did drive a membrane modulator from a three-stage CMOS inverter, at 64&nbsp;Gb/s.<sup class="r"><a href="#s2">2</a></sup></p>
+<p>A modulator has to be driven by an electrical signal, and today that usually takes a separate, high-swing driver chip with its own supply rail. At an OFC 2026 panel on 400&nbsp;Gb/s-per-lane modulators, driver power and impedance matching were named as problems that now need package-level co-design; for the competing silicon microring modulators the named problem was thermal control, with a heater on every ring (TSMC quoted below 150&nbsp;mW in measured samples).<sup class="r"><a href="#s5">5</a></sup></p>
+<p>If a modulator works with roughly 0.5&nbsp;V, a plain CMOS inverter stage could drive it directly. That would remove the separate driver chip and its supply rail, and, if the laser sits on the same chip, also the external laser module with its fibre and isolator. An NTT demonstration, known here only through a third-party summary, did drive a membrane modulator from a three-stage CMOS inverter, at 64&nbsp;Gb/s.<sup class="r"><a href="#s2">2</a></sup></p>
 <p><b>Three cautions apply to this argument.</b> The modulator in that demonstration still needed a reverse bias of about 1&nbsp;V on a separate, higher-voltage rail, so the supply saving is smaller than the headline suggests.<sup class="r"><a href="#s2">2</a></sup> The demonstration used an external laser, not an integrated one. And the orderable heterogeneous device is itself stated at 0.6&nbsp;V peak-to-peak,<sup class="r"><a href="#s6">6</a></sup> so a low drive voltage is not unique to the membrane.</p>
 
 <!-- ============ 4. Key numbers ============ -->
@@ -272,17 +272,17 @@
     </tr>
     <tr>
       <td><b>A committed owner.</b> A named product generation, a prototype shown at NTT R&amp;D Forum 2025, and a funded five-company manufacturing programme.</td>
-      <td><b>Any advantage for the narrowed claim.</b> The 64&nbsp;Gb/s restatement was first declined by the author for lack of a measured comparison against microrings, VCSELs or copper, then adopted in the reassessment with the same gap. The critic's verdict: plausible in the 2030s, but the improvement score cannot rise on a target.</td>
+      <td><b>Any advantage for the narrowed claim.</b> The 64&nbsp;Gb/s restatement was first declined by the author for lack of a measured comparison against microrings, VCSELs or copper, then adopted in the reassessment with the same gap. The critic: plausible in the 2030s, but the improvement score cannot rise on a target.</td>
     </tr>
   </tbody>
 </table>
 
 <!-- ============ 6. Timeline ============ -->
 <h2>Timeline to industry</h2>
-<p><b>Owner:</b> NTT Innovative Devices (devices originate at NTT's laboratories). <b>Product programme:</b> "PEC-3", an optical chiplet for 64&nbsp;Gb/s-class package-to-package links. <b>Manufacturing programme:</b> a NEDO project selected on 20&nbsp;October 2026 (NTT, NTT Innovative Devices, Japan Semiconductor, Furukawa Electric, Shinko Electric) on manufacturing technology for optical chiplets, targeting tenfold productivity over the R&amp;D stage; it may run up to five years, and the release <b>does not name the membrane structure</b>.<sup class="r"><a href="#s12">12</a>,<a href="#s13">13</a></sup></p>
+<p><b>Owner:</b> NTT Innovative Devices. <b>Product programme:</b> "PEC-3", an optical chiplet for 64&nbsp;Gb/s-class package-to-package links. <b>Manufacturing programme:</b> a NEDO project selected on 20&nbsp;October 2026 (NTT, NTT Innovative Devices, Japan Semiconductor, Furukawa Electric, Shinko Electric) on manufacturing technology for optical chiplets, targeting tenfold productivity; it may run up to five years, and the release <b>does not name the membrane structure</b>.<sup class="r"><a href="#s12">12</a>,<a href="#s13">13</a></sup></p>
 
 <figure>
-<svg viewBox="0 0 700 131" role="img" aria-label="Timeline: 2026 demonstrations, late 2028 samples, about 2031 scale-up, about 2033 output">
+<svg viewBox="0 0 700 122" role="img" aria-label="Timeline: 2026 demonstrations, late 2028 samples, about 2031 scale-up, about 2033 output">
   <defs>
     <marker id="ah2" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#8a949e"/></marker>
   </defs>
@@ -314,17 +314,14 @@
   </g>
   <g font-size="9.3">
     <text x="30" y="64" font-weight="650">Demonstrations</text>
-    <text x="30" y="77">4-channel 400G array</text>
-    <text x="30" y="89">(abstract); packaged</text>
-    <text x="30" y="101">64 Gb/s chiplet with</text>
-    <text x="30" y="113">CMOS driver; NEDO</text>
-    <text x="30" y="125">programme selected</text>
+    <text x="30" y="77">400G array (abstract only);</text>
+    <text x="30" y="89">packaged 64 Gb/s chiplet with</text>
+    <text x="30" y="101">CMOS driver; NEDO selection</text>
 
     <text x="200" y="64" font-weight="650">Commercial samples</text>
-    <text x="200" y="77">PEC-3, 64 Gb/s class.</text>
-    <text x="200" y="89">NTT investor slides:</text>
-    <text x="200" y="101">"evaluation with</text>
-    <text x="200" y="113">prototype in progress"</text>
+    <text x="200" y="77">PEC-3, 64 Gb/s class. Investor</text>
+    <text x="200" y="89">slides: "evaluation with</text>
+    <text x="200" y="101">prototype in progress"</text>
 
     <text x="356" y="64" font-weight="650">Production scale-up</text>
     <text x="356" y="77">Trade press only;</text>
@@ -337,8 +334,8 @@
     <text x="500" y="101">when read)</text>
   </g>
   <!-- legend -->
-  <circle cx="366" cy="122" r="4.5" fill="#0b5c6b"/><text x="375" y="125.5" font-size="8.6">done, or dated by the owner</text>
-  <circle cx="520" cy="122" r="4" fill="#fff" stroke="#0b5c6b" stroke-width="1.8"/><text x="529" y="125.5" font-size="8.6">date from trade press only</text>
+  <circle cx="366" cy="114" r="4.5" fill="#0b5c6b"/><text x="375" y="117.5" font-size="8.6">done, or dated by the owner</text>
+  <circle cx="520" cy="114" r="4" fill="#fff" stroke="#0b5c6b" stroke-width="1.8"/><text x="529" y="117.5" font-size="8.6">date from trade press only</text>
 </svg>
 <figcaption><b>Figure 2.</b> Dates as recorded in the review files.<sup class="r"><a href="#s1">1</a>,<a href="#s2">2</a>,<a href="#s9">9</a>,<a href="#s10">10</a>,<a href="#s11">11</a>,<a href="#s12">12</a></sup> Japanese press gives the sample date variously as "during 2028", "during fiscal 2028" and "Q4 of fiscal 2028". All dates are for the 64&nbsp;Gb/s-class chiplet; there is no date for a 400&nbsp;Gb/s-per-lane product. No customer or design-in has been named.</figcaption>
 </figure>
@@ -346,7 +343,7 @@
 <!-- ============ 7. Scorecard ============ -->
 <div class="keep">
 <h2>Scorecard</h2>
-<p class="note">Scores from the project's evaluation matrix for the 2030s horizon: 1 to 5, with 5 always the favourable end. Weighted score = sum of (score × weight) / sum of weights. A gating criterion (marked *) scoring 2 or lower means the candidate cannot be called satisfactory; the threshold for a satisfactory candidate is 3.5.</p>
+<p class="note">From the project's evaluation matrix for the 2030s horizon: 1 to 5, with 5 the favourable end; weighted score = sum of (score × weight) / sum of weights. A satisfactory candidate needs 3.5 or more and no gating criterion (marked *) at 2 or lower. Of 16 candidates this was the only one both judged plausible by its critic and not already on the market; it was not the highest-scoring, and none met the full standard.</p>
 <table>
   <thead>
     <tr><th style="width:3.5%">#</th><th style="width:21%">Criterion</th><th class="num" style="width:6.5%">Weight</th><th style="width:19%">Score (of 5)</th><th>Basis given in the matrix</th></tr>
@@ -367,14 +364,13 @@
   </tbody>
 </table>
 </div>
-<p>This was the only one of 16 candidates both judged plausible by its critic and not already on the market, which is why it has a brief. It was not the highest-scoring candidate, and no candidate met the project's full standard.</p>
 
 <!-- ============ 8. Open questions ============ -->
 <h2>Open questions, and what evidence would settle them</h2>
 <table>
   <thead><tr><th style="width:3.5%"></th><th style="width:49%">Open question</th><th>Evidence that would settle it</th></tr></thead>
   <tbody>
-    <tr><td>1</td><td><b>Is the chiplet better than what it would displace?</b> There is no measurement against microring links with external lasers, VCSELs or copper at 64&nbsp;Gb/s class. The reassessment calls this the gap that matters most.</td><td>A measured comparison from NTT or a system partner, before any design-in.</td></tr>
+    <tr><td>1</td><td><b>Is the chiplet better than what it would displace?</b> No measurement exists against microring links, VCSELs or copper at 64&nbsp;Gb/s class: the gap that matters most, per the reassessment.</td><td>A measured comparison from NTT or a system partner, before any design-in.</td></tr>
     <tr><td>2</td><td><b>How good is the signal at 0.5&nbsp;V?</b> Extinction ratio, TDECQ, equalisation, temperature and output power are not in the abstract.</td><td>The full text of the OFC 2026 paper, set beside an incumbent data sheet using the same definitions (swing at the modulator pad, dynamic extinction ratio, same symbol rate).</td></tr>
     <tr><td>3</td><td><b>Will the lasers last?</b> No ageing data exist for regrown lateral-junction membrane devices. NTT's earlier PEC-2 engine is reported to keep its light source outside the engine because it is the most failure-prone part.<sup class="r"><a href="#s14">14</a></sup></td><td>Published operating-life data (hours, temperature, current, failure criterion) at 80&nbsp;°C or more, or the qualification standard targeted and results to date. Needed around 2027-2028, before samples.</td></tr>
     <tr><td>4</td><td><b>Is the laser really integrated in the package?</b> The packaged demonstration used an external laser.</td><td>A packaged chiplet with integrated membrane lasers and CMOS driver at the product rate, with measured power including bias and laser. The roadmap claims this for the 2028 generation.</td></tr>
