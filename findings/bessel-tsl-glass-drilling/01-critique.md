@@ -1,0 +1,60 @@
+# Critique, round 1: Etch-free, single-shot laser drilling of through-glass holes by transient and selective absorption (Bessel TSL)
+
+Access note: I read all pages through a page-summarising tool, as the scout did. Numbers below are as that tool extracted them. I could not open the Science Advances publisher page, the full text of the Optics Letters follow-up (paywall), or the JSAP 2025 abstract (page returned empty).
+
+## Verification of sources
+| Claim in folder | Checked against | Result (confirmed / differs / not found) | Note |
+|---|---|---|---|
+| 1030 nm, 5 ps, 250 µJ igniter; 1070 nm, 20 µs, 5 mJ heater | PMC full text, <https://pmc.ncbi.nlm.nih.gov/articles/PMC12153975> | Confirmed | Lasers are a Light Conversion Pharos and an SPI redPOWER 500 W. The heater starts 10 µs before the picosecond pulse. |
+| 3.1 µm hole through 1 mm, aspect ratio about 320; 1.3 µm through 0.5 mm; ceiling 13.5 / 15.5 µm | Same | Confirmed | Synthetic silica only. Entrance and exit diameters are not reported separately; "taper-less" is not backed by a number. |
+| "Crack-free, chipping-free" | Same | Confirmed as wording only | Statistics are three holes per condition. No stress, strength or heat-affected-zone measurement. |
+| 1000 holes/s, "thousands" of holes | Same | Confirmed | 1 kHz, stage at 100 mm/s, drilled on the fly. |
+| Through-holes also in BK7, soda-lime and alkali-free glass | Same | Differs in an important detail | BK7 and soda-lime samples were **0.3 mm** thick and alkali-free glass **0.5 mm**. No diameter or aspect ratio is given for any of them. The 1 mm result exists for silica only. |
+| No through-hole limitation mentioned | Same | Differs | The paper states that no through-hole forms when the heater pulse exceeds 100 µs, and that diameter varies in the top 200 µm at 40 µs and above. The second point is in the proposal; the first is not. |
+| "One million times" is against percussion drilling | Same | Confirmed | Baseline is "exceeds 10 s" per hole. |
+| Joint patent application P2022-204370 | PMC competing-interest statement | Confirmed | I could not find the published application or its claims on a patent site. |
+| AGC: practical use "in the future", no date | <https://www.agc.com/en/news/detail/1209204_2814.html> | Confirmed | No commitment, no product, no partner machine builder named. |
+| LIDE: more than 5000 modifications/s, diameter above 10 µm, aspect ratio up to 1:50 | <https://lide.lpkf.com/en/technology/lide> | Confirmed for that page, **but out of date** | LPKF's NEXAR system page now states "via diameters down to 5 µm", aspect ratio up to 1:50, on 515 x 510 mm panels, described as production-ready: <https://lide.lpkf.com/en/systems/system-overview>. |
+| NEG CO2 holes 50-90 µm in 0.4-0.5 mm, 2028 target | <https://monoist.itmedia.co.jp/mn/articles/2505/23/news091.html> | Confirmed | The article does not discuss cracking; that part stays unverified. |
+| NEDO next target: 20 µm or less, aspect ratio about 50, glass over 1000 µm | <https://eetimes.itmedia.co.jp/ee/articles/2412/05/news066.html> | Confirmed | This is the stated next step of the Gigaphoton/Waseda excimer project, not an industry specification. |
+| RIKEN/Enplas: 1.1 µm, 1.1 mm, 3000 holes/s, NaOH etch | <https://www.riken.jp/press/2026/20260610_1/index.html> | Confirmed | Borosilicate glass. Each hole forms in under 1 ns. |
+| CNRS patent covers the same idea | <https://patents.google.com/patent/US10131017B2/en> | Confirmed, and stronger than the proposal says | Claim 1 is a device with a non-diffracting beam, a first pulse that forms a plasma channel, and a second wave that heats it by free-carrier absorption. Listed as active, estimated expiry October 2035. |
+| Optics Letters follow-up is on the same method | <https://opg.optica.org/abstract.cfm?URI=ol-51-11-3024> | Differs | The follow-up uses two 15 ps pulses 50 ps apart, crossed at right angles, and reports a 153 µm deep hole. It is a different scheme with no microsecond heater. It is not a continuation of Bessel TSL towards panels. |
+
+## Independent market check
+Searches in English, Japanese, Korean and Chinese for etch-free or single-step TGV drilling machines, for the University of Tokyo / AGC method by name, and for trade news from September to December 2026.
+
+- **No machine, service or panel using an ultrashort igniter plus a long heater pulse was found for sale.** I agree with the scout on hard rule 1.
+- **Korea (the scout's gap).** Philoptics, the main Korean TGV machine builder, uses laser modification followed by chemical etching, per its product description as reported in <https://view.asiae.co.kr/article/2026090710053387061>; it shipped machines and won a new order for 2.0 mm glass in September 2026 (<https://biz.heraldcorp.com/article/10887690>). Laser Apps announced a "plasma melting" laser TGV method in May 2025 (50 µm holes in 0.14 mm glass) and said it would develop a machine; I found no machine for sale (<https://m.etnews.com/20250508000159>). Neither is the TSL method.
+- **China.** DR Laser reports panel-level TGV machine shipments and repeat orders (<https://finance.eastmoney.com/a/202607283822500612.html>). Reports describe laser plus etch as the main route. No etch-free dual-laser machine found.
+- **Japan.** No follow-up announcement from AGC or the University of Tokyo since June 2025 was found; the JST FY2026 page repeats the 2025 result (<https://www.jst.go.jp/EN/achievements/research/bt2026-03.html>).
+- **Competing etch-free routes that are closer to hardware** (not the same innovation, so not a rule-1 failure, but they matter):
+  - Koukyo (Kyoto), May 2026: through-hole in 1.2 mm soda-lime glass with a 5 µm exit diameter, aspect ratio 240, using its catalogue femtosecond machine "Femto-pro" with gigahertz bursts and no special optics. No etching is mentioned. <https://prtimes.jp/main/html/rd/p/000000278.000049537.html>; product page with ordering and rental links: <https://symphotony.com/products/ultrashort/femto-pro/>. Time per hole is not stated.
+  - University of Tokyo ISSP with AGC glass, May 2025: laser-only holes of 10 µm or less at 25 µm pitch, aspect ratio about 20, in AGC's alkali-free EN-A1. <https://monoist.itmedia.co.jp/mn/spv/2506/03/news022.html>
+  - Gigaphoton/Waseda excimer and NEG/Via Mechanics CO2, as the scout lists.
+- **Downstream tools.** SCHMID announced a panel-level bottom-up copper fill tool for vias up to 50 times deeper than their diameter, orders opening December 2026 (<https://uanalyze.com.tw/articles/6365360963>, dated 24 November 2026).
+
+## Points now closed
+None (round 1). One gap from the proposal is closed by my own check: Korean builders do not sell this process.
+
+## Questions
+1. **The holes are too narrow to metallise, and wider ones are not available.** The largest hole shown is 13.5 µm in 1 mm glass, an aspect ratio of about 74. The most capable fill tool I found handles 50:1 (<https://uanalyze.com.tw/articles/6365360963>); plating patents describe 10:1 as already hard (<https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12444619>); and metallising vias below 10 µm is listed as an open problem for the whole industry (<https://www.tomshardware.com/tech-industry/manufacturing/glass-substrate-roadmap-examined>). Which real via specification, with diameter, glass thickness and customer or roadmap named, does a Bessel TSL hole meet? *Would be settled by:* a published design rule or roadmap asking for vias of 15 µm or less in glass of a stated thickness by 2030, together with either a TSL hole at aspect ratio 50 or below in that thickness, or a demonstrated copper fill at the TSL geometry.
+
+2. **The incumbent has already moved into this size range.** The proposal compares against LIDE at "above 10 µm". LPKF now offers 5 µm vias at 1:50 on full panels (<https://lide.lpkf.com/en/systems/system-overview>), and 6 µm vias at more than 15:1 were shown at ECTC 2025 (Tom's Hardware link above). With geometry no longer exclusive, the remaining advantage is the removed etch bath. How much is that worth? *Would be settled by:* a cost or yield figure for the etch step from a substrate maker, glass maker or cost model, and evidence that any buyer names the etch as a reason to change process. None of the roadmap articles I read lists etch chemistry as a bottleneck.
+
+3. **Results on real panel glass are missing.** Alkali-free glass was drilled at 0.5 mm only, BK7 and soda-lime at 0.3 mm only, all without diameters, statistics or crack counts. These glasses expand several times more on heating than silica, so a process that vaporises a thread of glass in 20 µs may crack them where it does not crack silica. *Would be settled by:* hole metrics, crack rate over at least thousands of holes, and residual stress or panel strength data on alkali-free glass at 0.5-1 mm, from any publication, conference abstract or patent example.
+
+4. **Throughput may be capped by the long pulse.** The heater pulse is 20-80 µs and the demonstration was on the fly at 100 mm/s, so the part moved about 2 µm during a 20 µs shot, already comparable to the 3 µm hole (my arithmetic from the paper's numbers). Reaching 5000 holes/s at 100 µm pitch means 500 mm/s, or 10 µm of travel per shot, and the wider holes need 60 µs or more. LIDE and the RIKEN method expose in picoseconds to nanoseconds and do not have this limit. *Would be settled by:* the authors' own statement or data on hole shape versus stage speed, or a described scheme (beam tracking, stop-and-go with stated settle time) with the resulting holes per second.
+
+5. **Hole statistics and placement accuracy.** Three holes per condition and qualitative "uniform" arrays do not meet a production standard; Philoptics markets 0 ppm defective holes on a 510 x 515 mm panel (<https://biz.heraldcorp.com/article/10864699>). *Would be settled by:* diameter spread, roundness, exit-side quality, missing-hole rate and position error over a large array, and whether the 80 µm minimum pitch is set by cracking between neighbours.
+
+6. **Who is working on this now?** AGC made no commitment in 2025 and I found nothing since. The group's 2026 paper moved to a different two-pulse scheme, and AGC also supplied glass to a competing laser-only project at ISSP. *Would be settled by:* any 2026 item (funded project, conference paper, patent family member, machine-builder partnership) showing continued Bessel TSL development aimed at panels.
+
+7. **Other etch-free routes look nearer to a product.** Koukyo reports a 5 µm, 1.2 mm through-hole from a machine it already sells; ISSP reports aspect ratio 20 in alkali-free glass, a geometry that can be plated. Why would a machine builder pick a two-laser synchronised system over these? *Would be settled by:* a side-by-side on time per hole, wall quality and glass type, using published numbers for each route.
+
+8. **Freedom to operate.** Claim 1 of the CNRS patent, active to about 2035, reads on the apparatus as described (<https://patents.google.com/patent/US10131017B2/en>). The proposal's timeline depends on "any builder ... once licensing is settled". *Would be settled by:* the claims of the AGC/Tokyo application and how they differ, the countries where the CNRS family is in force (in particular Japan, Korea, China), or evidence of a licence.
+
+## Assessment
+The physics is real and the paper is sound for what it measures. The most likely way this fails is that it produces a hole nobody can use: very narrow and very deep, in fused silica, when glass-core lines want holes that can be filled with copper in alkali-free panels. In the 5-15 µm range where it might matter, the etch-based incumbent has already arrived with panel machines, and the only advantage left is removing an etch bath that buyers do not appear to rank as a main problem. With no sign of industrial development since June 2025, a panel machine by 2028 and pilot use by 2030 is not yet believable. The candidate passes the market rule; it does not yet pass the 2030 rule.
+
+**Verdict:** UNSATISFIED
