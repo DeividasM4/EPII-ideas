@@ -15,7 +15,7 @@ Your job is to find the reasons this will not be in industrial use within the 20
    - *Hero device:* one best device, or statistics across a wafer? Independent replication?
    - *Scale-up:* does it survive the move from lab tool to production tool, from chip to 200/300 mm wafer, from hours to 10+ years lifetime?
    - *Process fit:* thermal budget, contamination, exotic materials, steps no foundry offers.
-   - *Incumbent's roadmap:* the incumbent also improves by 2030. Is the advantage still there against where the incumbent will be?
+   - *Incumbent's roadmap:* the incumbent also improves over the same years. Is the advantage still there against where the incumbent will be?
    - *System cost:* does the gain at component level survive packaging, drivers, cooling, test?
    - *Switching cost:* qualification cycles, standards, installed base, customer risk appetite.
    - *Who builds it:* is there any company or foundry with a reason and the means to industrialise it?
@@ -27,7 +27,7 @@ Your job is to find the reasons this will not be in industrial use within the 20
 
 - `SATISFIED` - remaining risks are ordinary development risks and are stated honestly in the folder.
 - `UNSATISFIED` - open questions remain that could change the conclusion.
-- `REJECT` - fails a hard rule (already on the market, or no believable 2030 path).
+- `REJECT` - fails a hard rule (already on the market, or no believable path within the 2030s).
 
 In round 5 you must choose `SATISFIED` or `REJECT` and list any risks you still consider unresolved.
 
