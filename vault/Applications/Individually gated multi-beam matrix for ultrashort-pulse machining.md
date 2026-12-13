@@ -4,10 +4,13 @@ aliases: ["gated-multibeam-usp-scanner"]
 lane: "Optics and beam shaping for laser systems"
 score: 2.74
 verdict: "Withdrawn: market rule not passed, no advantage at equal power"
+verdict_2030s: "Doubtful"
+score_2030s: 2.84
+market_rule: "Fails"
 ---
 # Individually gated multi-beam matrix for ultrashort-pulse machining
 
-> [!failure] Did not pass the debate
+> [!failure] Did not pass the first-run debate (horizon about 2030)
 > Withdrawn by the scout (hard rules 1, 4 and 5). Not a recommended innovation.
 
 > [!summary] In one sentence
@@ -17,7 +20,7 @@ verdict: "Withdrawn: market rule not passed, no advantage at equal power"
 
 **Key number:** The reported "factor of around 30" is against a single beam at about one twentieth of the power, so about 1.5x per watt.
 
-**Rank:** 6 of 16 failed candidates, weighted score 2.74 - see [[Evaluation Matrix]] and [[Lessons]]
+**Rank:** first run 6 of 16 failed candidates, weighted score 2.74 - see [[Evaluation Matrix]] and [[Lessons]]. Under the 2030s horizon: rank 7 of 16, score 2.84, critic "Doubtful", market rule "Fails" - see [[Evaluation Matrix 2030s]]
 
 ## How it works
 An ultrashort-pulse laser removes material with almost no melt only when each pulse carries modest energy, so a 1 kW source has to be spread over many spots or one very fast spot. A DOE splits one beam into many copies that all do the same thing; an SLM can change the pattern, but slowly; a polygon scanner sweeps one spot very fast along straight lines. The idea combines a DOE with one [[AOM]] channel per beamlet, which either sends its pulse to a beam dump or lets it through to the scanner, so the matrix works like a dot-matrix printer. The MultiFlex project built an 8 x 8 arrangement relayed through a galvanometer scanner ([ILT Annual Report 2023](https://www.ilt.fraunhofer.de/content/dam/ilt/en/documents/annual_reports/ar23/ab2-oberflächentechnik-und-formabtrag-vedder/ar23_p35_en_MultiFlex%20%20Multi-beam%20processing%20of%20non-periodic%20structures.pdf)).
@@ -38,6 +41,11 @@ The promise was 30x the throughput of single-beam scanning. What survived:
 
 ## What would have to change to reopen it
 The only part not shown to be on sale is the galvanometer-scanner variant for flat and free-form parts, and the debate found it has no measured advantage of its own. The findings list what would be needed: a comparison at equal power against polygon scanning and SLM "optical stamping", peer-reviewed data for the 64-beam unit, cost data for 64 RF channels and dumped laser power, and a named industrialiser.
+
+## Under the 2030s horizon
+Time was never the obstacle: a prototype existed in 2023 and silence followed, not a qualification queue. The only form not shown to be on sale, the galvanometer-scanner variant, has no measured advantage. The critic finds one point slightly harsh: the equal-power test compared 10 µm gated spots with a spot of about 50 µm, so a fine-feature window is untested, not refuted. But the institute holding the only 64-beam prototype has omitted it from its kilowatt strategy lists since 2024 and backs polygon scanning and SLM stamping instead. **Critic: doubtful.** Market rule: fails, unchanged (Schepers).
+
+From `findings/gated-multibeam-usp-scanner/10-reassessment.md` and `11-reassessment-critique.md`; no new papers were read.
 
 ## Sources
 - [MultiFlex CORDIS report](https://cordis.europa.eu/project/id/825201/reporting)

@@ -23,6 +23,8 @@ Search for photonics / electronics research results that could realistically be 
 
 ## Status (13 December 2026)
 
-16 candidates were proposed and debated across five lanes. **None passed**: each was withdrawn by its scout or rejected by its critic. See `findings/INDEX.md` for the reason in each case and `evaluation/matrix.md` for the ranking of near-misses. The closest was the SiC proton/helium implant (3.71 / 5), which failed only because a paid service for it launched two weeks before the debate.
+**First run (horizon about 2030):** 16 candidates were proposed and debated across five lanes. None passed: each was withdrawn by its scout or rejected by its critic. Record: `evaluation/matrix.md`.
 
-Open `vault/` in Obsidian and start at `Home.md` for the compact version with a linked glossary.
+**Re-evaluation (horizon widened to the 2030s, same findings, no new papers):** `evaluation/matrix-2030s.md`. One candidate is plausible and not on the market (membrane InP laser-modulator, narrowed, 2.45 / 5); three are plausible on merit but already purchasable (SiC proton/helium implant 3.71, perovskite X-ray panels 3.08, hollow-core kW delivery 3.00); eight are doubtful and four not plausible. No candidate meets the full standard.
+
+`findings/INDEX.md` lists every candidate with both outcomes. Open `vault/` in Obsidian and start at `Home.md` for the compact version with a linked glossary.

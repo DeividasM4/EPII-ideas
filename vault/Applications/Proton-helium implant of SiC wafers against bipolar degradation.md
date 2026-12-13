@@ -4,10 +4,13 @@ aliases: ["sic-defect-pinning-implant"]
 lane: "Power electronics"
 score: 3.71
 verdict: "Rejected: already on the market (hard rule 1)"
+verdict_2030s: "Plausible on merit"
+score_2030s: 3.71
+market_rule: "Fails"
 ---
 # Proton-helium implant of SiC wafers against bipolar degradation
 
-> [!failure] Did not pass the debate
+> [!failure] Did not pass the first-run debate (horizon about 2030)
 > Rejected by the critic on hard rule 1. Not a recommended innovation.
 
 > [!summary] In one sentence
@@ -17,7 +20,7 @@ verdict: "Rejected: already on the market (hard rule 1)"
 
 **Key number:** Expanded stacking-fault density reaching zero under some conditions after 425 A/cm² pulsed stress for 2 h; up to -85% forward-voltage drift at 800 A/cm².
 
-**Rank:** 1 of 16 failed candidates, weighted score 3.71 - see [[Evaluation Matrix]] and [[Lessons]]
+**Rank:** first run 1 of 16 failed candidates, weighted score 3.71 - see [[Evaluation Matrix]] and [[Lessons]]. Under the 2030s horizon: rank 2 of 16, score 3.71, critic "Plausible on merit", market rule "Fails" - see [[Evaluation Matrix 2030s]]
 
 ## How it works
 Every SiC MOSFET contains a body diode that conducts when current flows in reverse. Electron-hole recombination at a basal plane dislocation inherited from the substrate lets that defect spread into a stacking fault, which raises [[On-resistance|on-resistance]] and forward voltage. This slow drift is bipolar degradation.
@@ -39,6 +42,11 @@ What survived:
 
 ## What would have to change to reopen it
 The matrix notes that if recent pilot services did not count as "on the market", this would be the one satisfactory finding; that is a ruling on hard rule 1, which the user fixed as strict. Beyond that, the critic recorded open questions: the mechanism is unresolved (dislocation pinning, carrier-lifetime reduction or carbon vacancies), there are no qualification-style reliability data on implanted product-grade die, Soitec SmartSiC is a rival route, and the [[Freedom to operate|licence position]] is unknown.
+
+## Under the 2030s horizon
+Timing was never this candidate's problem: the scout's own date was 2029-2030, so the wider horizon only adds margin. Not answered: the margin over a modern buffer layer (if the mechanism is lifetime reduction, the step may add little over what is in production), no customer is named, and adoption depends on a single supplier's patent. The critic notes that a supplier offering a service is evidence of supply, not of demand, but judges adoption by one device maker during the 2030s believable. **Critic: plausible on merit only.** Market rule: fails, so the candidate remains excluded.
+
+From `findings/sic-defect-pinning-implant/10-reassessment.md` and `11-reassessment-critique.md`; no new papers were read.
 
 ## Sources
 - [Primary, JSAP Rev. 2025](https://doi.org/10.11470/jsaprev.250424)

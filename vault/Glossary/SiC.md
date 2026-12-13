@@ -13,4 +13,5 @@ Silicon carbide, a wide-bandgap semiconductor used for power transistors that sw
 ## Appears in
 - [[Proton-helium implant of SiC wafers against bipolar degradation]]
 - [[Edge splitting against motor-cable overvoltage]]
+- [[Double-gate silicon IGBT]]
 - [[Charge-balanced lateral GaN for 3.3-10 kV]]

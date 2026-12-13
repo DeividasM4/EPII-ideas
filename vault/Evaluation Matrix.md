@@ -8,7 +8,7 @@ aliases: ["Matrix", "Ranking"]
 
 Scores are 1-5 (5 favourable) against `evaluation/criteria.md`, set by the orchestrator from each candidate's `final.md` and debate outcome. Where a folder had no evidence for a criterion the score is 3 and the note says so. Gating criteria are 1-3; a candidate is satisfactory only at 3.5 or more overall with no gating score of 2 or lower, and only if it also passes the hard rules.
 
-See also [[Home]] and [[Lessons]].
+This is the first-run matrix (horizon about 2030). The re-evaluation under the wider horizon is in [[Evaluation Matrix 2030s]]. See also [[Home]] and [[Lessons]].
 
 ## Ranking
 

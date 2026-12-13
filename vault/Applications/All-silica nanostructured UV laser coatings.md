@@ -4,10 +4,13 @@ aliases: ["all-silica-glad-coatings"]
 lane: "Optics and beam shaping for laser systems"
 score: 2.39
 verdict: "Withdrawn: no multi-shot or lifetime advantage"
+verdict_2030s: "Not plausible"
+score_2030s: 2.39
+market_rule: "Passes"
 ---
 # All-silica nanostructured UV laser coatings
 
-> [!failure] Did not pass the debate
+> [!failure] Did not pass the first-run debate (horizon about 2030)
 > Withdrawn by the scout (hard rule 5; hard rule 1 was not triggered). Not a recommended innovation.
 
 > [!summary] In one sentence
@@ -17,7 +20,7 @@ verdict: "Withdrawn: no multi-shot or lifetime advantage"
 
 **Key number:** Roughly 4x single-shot LIDT (>65 vs 16.7 J/cm²), but 1000-on-1 is worse (4.6 vs 6.0 J/cm²).
 
-**Rank:** 13 of 16 failed candidates, weighted score 2.39 - see [[Evaluation Matrix]] and [[Lessons]]
+**Rank:** first run 13 of 16 failed candidates, weighted score 2.39 - see [[Evaluation Matrix]] and [[Lessons]]. Under the 2030s horizon: rank 15 of 16, score 2.39, critic "Not plausible", market rule "Passes" - see [[Evaluation Matrix 2030s]]
 
 ## How it works
 A laser mirror coating is a stack of thin layers with alternating high and low refractive index. For the ultraviolet the high-index layer is usually hafnia, which is where laser damage starts. In glancing-angle deposition the substrate is tilted so steeply that the arriving vapour shadows itself and grows as separated nano-columns, giving porous silica with a lower index than dense silica. Alternating dense and porous silica layers gives an interference stack made only of silica. If the substrate is not rotated, the tilted columns make the layer birefringent, so a few layers act as a waveplate that is simply a coating ([Tolenis 2017](https://doi.org/10.1038/s41598-017-11275-0)).
@@ -38,6 +41,11 @@ The promise was UV optics with several times the damage threshold. What survived
 
 ## What would have to change to reopen it
 The findings rank what is missing: a multi-shot or lifetime advantage, a solution to humidity drift of tens of percent in silica, evidence that the mirror is the limiting optic, and more than a single hero sample (the largest GLAD optic in any source is 100 mm). For a replacement scout only, the scout suggested the FTMC LaF3 thin-film waveplate for 266 nm, which was not verified and needs its own market check.
+
+## Under the 2030s horizon
+No objection was mainly about time. The one obstacle time could remove, humidity drift, is being removed by the originating groups changing material, which ends the all-silica candidate rather than rescuing it. Larger apertures are maturity work, and a 500 mm GLAD chamber exists. Not answered: the 1000-on-1 deficit has stood for nine years, and no buyer exists for the one verified advantage, because single-shot margin on a UV mirror is not what limits industrial 355 nm lasers. More years do not create that demand. **Critic: not plausible.** Market rule: passes as the folder stands.
+
+From `findings/all-silica-glad-coatings/10-reassessment.md` and `11-reassessment-critique.md`; no new papers were read.
 
 ## Sources
 - [Ramalis et al., Results in Optics 2024 (abstract only)](https://doi.org/10.1016/j.rio.2024.100616)

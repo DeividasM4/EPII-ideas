@@ -4,10 +4,13 @@ aliases: ["ge-on-si-spad-arrays"]
 lane: "Sensing, imaging and displays"
 score: 2.71
 verdict: "Withdrawn: no usable uncooled application by 2030 (hard rule 2)"
+verdict_2030s: "Doubtful"
+score_2030s: 2.82
+market_rule: "Passes"
 ---
 # Ge-on-Si single-photon arrays on a 300 mm image-sensor line
 
-> [!failure] Did not pass the debate
+> [!failure] Did not pass the first-run debate (horizon about 2030)
 > Withdrawn by the scout (hard rule 2 in substance). Not a recommended innovation.
 
 > [!summary] In one sentence
@@ -17,7 +20,7 @@ verdict: "Withdrawn: no usable uncooled application by 2030 (hard rule 2)"
 
 **Key number:** Sony: PDE 33.8 % at 1300 nm and 23.3 % at 1550 nm in 10 µm pixels at about 25 °C, at a DCR of 22.7 Mcps per pixel; DCR rises about 2.5 times per 10 °C.
 
-**Rank:** 8 of 16 failed candidates, weighted score 2.71 - see [[Evaluation Matrix]] and [[Lessons]]
+**Rank:** first run 8 of 16 failed candidates, weighted score 2.71 - see [[Evaluation Matrix]] and [[Lessons]]. Under the 2030s horizon: rank 9 of 16, score 2.82, critic "Doubtful", market rule "Passes" - see [[Evaluation Matrix 2030s]]
 
 ## How it works
 A SPAD is a photodiode biased above [[Breakdown voltage|breakdown]] so that one absorbed photon triggers a detectable pulse; arrays of them are the receivers in [[LiDAR|time-of-flight]] depth sensors and LiDAR. Silicon stops absorbing beyond about 1000 nm, and the only purchasable single-photon arrays in the [[SWIR]] use InGaAs on InP wafers, bump-bonded to a silicon [[ROIC|read-out chip]]. In a Ge-on-Si SPAD a thin germanium layer grown on silicon absorbs the photon and the avalanche happens in silicon. Sony's array is made on 300 mm silicon and joined to the read-out wafer by [[Hybrid bonding|copper-copper]] hybrid bonding.
@@ -38,6 +41,11 @@ The promise was a room-temperature SWIR single-photon array from a mainstream fa
 
 ## What would have to change to reopen it
 The scout suggests a re-check if the TSMC IEDM 2026 paper (presented 14 December 2026, unread) reports PDE above 20 % at 0.60 Mcps or any data at 60 °C or above. The findings also list as missing a named application where the array beats 940 nm silicon SPADs or cooled InGaAs, and a resolution of the market-rule question at Artilux, which lists "GeSi PD/APD/SPAD" with specifications by request only.
+
+## Under the 2030s horizon
+On the trend shown (about a factor of 3 in dark counts per 2.5 years, from three points), operation at 60 °C lands about 2033-2034 but 85 °C about 2038-2039, so the automotive temperature range falls outside the horizon and only a consumer-temperature part fits. Manufacturability was never the obstacle. Not answered: no one has named a task that needs single-photon detection at 1300-1550 nm in volume and that silicon at 940 nm or InGaAs cannot serve, and both rivals gain the same years. **Critic: doubtful.** Market rule: passes on the public record, with the Artilux listing unresolved.
+
+From `findings/ge-on-si-spad-arrays/10-reassessment.md` and `11-reassessment-critique.md`; no new papers were read.
 
 ## Sources
 - [Primary (not opened), Sony, IEDM 2025](https://ieeexplore.ieee.org/abstract/document/11353519/)

@@ -4,17 +4,57 @@ aliases: ["Start", "Index"]
 ---
 # Home
 
-> [!failure] Result: none of the 16 candidates passed
-> Every candidate was withdrawn by its scout or rejected by its critic. This vault ranks failed candidates by how close they came. It is not a list of recommended innovations.
+> [!failure] Result: no candidate meets the full standard, under either horizon
+> First run (horizon about 2030): all 16 candidates were withdrawn by their scouts or rejected by their critics. Re-evaluation (horizon "within the 2030s", same findings, no new papers): still none meets the full standard. One is plausible and off the market (the [[Membrane device|membrane]] [[InP]] [[EA-DFB|laser-modulator]], narrowed to a 64 Gb/s [[Optical IO chiplet|optical I/O chiplet]]) but scores low; three are plausible on merit but can already be bought. This vault is not a list of recommended innovations.
 
 The project set out to find about five photonics or electronics innovations from the research literature that could be implemented in industry by about 2030: not revolutionary, only advantageous enough to justify replacing or complementing a current technology or process. Scouts proposed candidates in five lanes, a critic challenged each one in a debate of up to five rounds, and the survivors were to be scored against eleven weighted criteria. Two hard rules did most of the work: the innovation must not already be purchasable in any form (rule 1), and there must be a believable path to industrial use by about 2030 (rule 2). Sixteen candidates were examined and none survived; four of the five lanes were paused after three or four failures.
 
-- [[Evaluation Matrix]] - all scores with one-line justifications
-- [[Lessons]] - why the candidates failed, grouped by cause
+On 13 December 2026 the user widened the horizon from about 2030 to "within the 2030s" and asked for the same 16 findings to be re-evaluated without new papers. Each candidate got an author-side reassessment and a critic's check. The market rule was not changed.
 
-## Ranking of the failed candidates
+- [[Evaluation Matrix 2030s]] - the re-evaluation: ranking, changed scores and justifications
+- [[Most Interesting Findings]] - six findings worth watching, and what would settle each
+- [[Evaluation Matrix]] - the first-run scores with one-line justifications
+- [[Lessons]] - why the candidates failed, grouped by cause, and what widening the horizon showed
 
-A candidate would be satisfactory only at 3.5 or more overall, with no gating score of 2 or lower, and only if it also passed the hard rules.
+## Result under the 2030s horizon
+
+- **The wider horizon was not the main constraint.** It lifts criterion 3 for twelve candidates, but only two of the sixteen (the double-gate [[IGBT]] and the multi-kV [[GaN]] transistor) had failed on time alone, and for both the critic still found no owner and no shown advantage.
+- **One candidate is now plausible and not on the market: the membrane InP laser-modulator**, narrowed to NTT's 64 Gb/s optical I/O chiplet. It has a named owner and a dated roadmap, but its advantage over rival link technologies is unmeasured, so it scores low (gating score 2 on improvement).
+- **Three are plausible on merit but already purchasable:** the [[SiC]] [[Ion implantation|implant]] (still the only one above 3.5), the [[Perovskite|perovskite]] X-ray panel and [[Hollow-core fibre|hollow-core]] kilowatt delivery. These are the most interesting findings if "on the market" is read less strictly.
+- **Eight are doubtful and four not plausible**, for reasons that have nothing to do with the date: no measured advantage over a product already on sale, or no buyer.
+- **No candidate meets the full standard** (3.5 or more, no gating score of 2 or lower, passes rule 1, critic finds it plausible).
+
+Stated plainly:
+- **No candidate meets the full standard.**
+- **One is plausible and off the market:** [[Membrane InP laser-modulator on silicon at 0.5 V]], narrowed to NTT's 64 Gb/s optical I/O chiplet. Its gating score on improvement is 2.
+- **Three are plausible on merit but purchasable:** [[Proton-helium implant of SiC wafers against bipolar degradation]], [[Perovskite direct-conversion X-ray flat panels]] and [[All-fibre hollow-core delivery for single-mode kW lasers]].
+
+### Ranking under the 2030s horizon
+
+Ordered by the critic's verdict first, then by weighted score.
+
+| Rank | Candidate | Lane | Critic, 2030s | Market rule | Score 2030s | Score first run | Lowest gating | Deciding reason |
+|---|---|---|---|---|---|---|---|---|
+| 1 | [[Membrane InP laser-modulator on silicon at 0.5 V]] | Integrated photonics | Plausible (64 Gb/s optical I/O chiplet only) | Passes | **2.45** | 2.16 | 2 | Named owner with a dated roadmap; advantage over rings, [[VCSEL\|VCSELs]] and copper still unmeasured |
+| 2 | [[Proton-helium implant of SiC wafers against bipolar degradation]] | Power electronics | Plausible on merit | Fails | **3.71** | 3.71 | 4 | Timing was never the obstacle; margin over a modern [[Recombination-enhancing buffer layer\|buffer layer]] still unshown and no customer named |
+| 3 | [[Perovskite direct-conversion X-ray flat panels]] | Sensing | Plausible on merit (static, non-medical, small panels) | Fails | **3.08** | 2.97 | 3 | Time was the main obstacle on merit; against [[CsI scintillator\|CsI]] the only measured gain is resolution; lead exemption unproven |
+| 4 | [[All-fibre hollow-core delivery for single-mode kW lasers]] | Optics and beam shaping | Plausible on merit (product class, links well over 100 m) | Fails | **3.00** | 2.58 | 2 | Qualification time was the obstacle; the spliced [[Fibre termination\|termination]] still has no measured advantage and civilian demand is undocumented |
+| 5 | [[Roll-to-roll laser structuring of battery electrodes]] | Lasers and processing | Doubtful (unsold deep-channel variant) | Fails | **3.00** | 2.89 | 3 | No measured advantage over grooving already sold or over fast-charge chemistry |
+| 6 | [[Permanent phase trimming by over-driving suspended heaters]] | Integrated photonics | Doubtful | Passes | **3.00** | 2.79 | 1 | Timing answered; still saves 0.2-2.3 mW per element with [[Phase trimming\|laser trimming]] already on sale |
+| 7 | [[Individually gated multi-beam matrix for ultrashort-pulse machining]] | Optics and beam shaping | Doubtful | Fails | **2.84** | 2.74 | 2 | Time was never the obstacle; developer moved to [[Polygon scanner\|polygon]] scanning and [[SLM]] stamping |
+| 8 | [[Multipass parametric amplifier with idler rejection]] | Lasers and processing | Doubtful | Passes | **2.82** | 2.71 | 2 | Unpriced saving, lost [[Signal and idler\|idler]] and a patent to 2040 are not time problems |
+| 9 | [[Ge-on-Si single-photon arrays on a 300 mm image-sensor line]] | Sensing | Doubtful | Passes | **2.82** | 2.71 | 2 | No application where it beats 940 nm silicon or [[InGaAs]], which gain the same years |
+| 10 | [[Lead-free InAs quantum-dot SWIR image sensor]] | Sensing | Doubtful | Passes | **2.58** | 2.47 | 1 | Efficiency gap at 1.4 um reopened; a lead-free Ge/CMOS sensor already ships |
+| 11 | [[Double-gate silicon IGBT]] | Power electronics | Doubtful | Passes | **2.55** | 2.45 | 2 | Rejected on time alone, but the gain over single-gate drive is small and nobody owns it after nine years |
+| 12 | [[Charge-balanced lateral GaN for 3.3-10 kV]] | Power electronics | Doubtful | Passes | **2.24** | 2.13 | 1 | No die-level advantage over 10 kV SiC, which is ten years ahead |
+| 13 | [[Stepped-slab all-silicon modulator]] | Integrated photonics | Not plausible | Passes (unverifiable) | **2.74** | 2.74 | 2 | Never a timing failure: patented prior art with an unmeasured contribution |
+| 14 | [[Edge splitting against motor-cable overvoltage]] | Power electronics | Not plausible | Passes | **2.66** | 2.55 | 2 | Filter cannot be removed; negligible margin over [[T-type inverter\|three-level]] drives on sale |
+| 15 | [[All-silica nanostructured UV laser coatings]] | Optics and beam shaping | Not plausible | Passes | **2.39** | 2.39 | 2 | No industrial buyer for the one verified advantage; originators left [[Fused silica\|silica]] |
+| 16 | [[Etch-free single-shot through-glass drilling]] | Lasers and processing | Not plausible | Passes | **2.03** | 2.03 | 1 | Incumbent sells the same via range; no work since June 2025 |
+
+## First-run result (horizon about 2030)
+
+None of the 16 candidates passed the debate: every one was withdrawn by its scout or rejected by its critic. The table ranks the failed candidates by how close they came. A candidate would be satisfactory only at 3.5 or more overall, with no gating score of 2 or lower, and only if it also passed the hard rules.
 
 | Rank | Candidate | Lane | Weighted | Lowest gating score | Outcome | Main reason |
 |---|---|---|---|---|---|---|
@@ -38,30 +78,30 @@ A candidate would be satisfactory only at 3.5 or more overall, with no gating sc
 ## Application notes by lane
 
 **Power electronics**
-- [[Proton-helium implant of SiC wafers against bipolar degradation]] - Rejected: already on the market (hard rule 1)
-- [[Edge splitting against motor-cable overvoltage]] - Withdrawn: no demonstrated advantage over products on sale
-- [[Double-gate silicon IGBT]] - Rejected: no believable path to 2030 (hard rule 2)
-- [[Charge-balanced lateral GaN for 3.3-10 kV]] - Withdrawn: too early, no 2030 path (hard rule 2)
+- [[Proton-helium implant of SiC wafers against bipolar degradation]] - first run: Rejected: already on the market (hard rule 1); 2030s: Plausible on merit, market rule fails
+- [[Edge splitting against motor-cable overvoltage]] - first run: Withdrawn: no demonstrated advantage over products on sale; 2030s: Not plausible, market rule passes
+- [[Double-gate silicon IGBT]] - first run: Rejected: no believable path to 2030 (hard rule 2); 2030s: Doubtful, market rule passes
+- [[Charge-balanced lateral GaN for 3.3-10 kV]] - first run: Withdrawn: too early, no 2030 path (hard rule 2); 2030s: Doubtful, market rule passes
 
 **Sensing, imaging and displays**
-- [[Perovskite direct-conversion X-ray flat panels]] - Rejected: already offered for evaluation (hard rule 1)
-- [[Ge-on-Si single-photon arrays on a 300 mm image-sensor line]] - Withdrawn: no usable uncooled application by 2030 (hard rule 2)
-- [[Lead-free InAs quantum-dot SWIR image sensor]] - Withdrawn: worse than incumbents, no 2030 path (hard rule 2)
+- [[Perovskite direct-conversion X-ray flat panels]] - first run: Rejected: already offered for evaluation (hard rule 1); 2030s: Plausible on merit (static, non-medical, small panels), market rule fails
+- [[Ge-on-Si single-photon arrays on a 300 mm image-sensor line]] - first run: Withdrawn: no usable uncooled application by 2030 (hard rule 2); 2030s: Doubtful, market rule passes
+- [[Lead-free InAs quantum-dot SWIR image sensor]] - first run: Withdrawn: worse than incumbents, no 2030 path (hard rule 2); 2030s: Doubtful, market rule passes
 
 **Lasers and laser processing**
-- [[Roll-to-roll laser structuring of battery electrodes]] - Withdrawn: already on the market (hard rule 1)
-- [[Multipass parametric amplifier with idler rejection]] - Withdrawn: no measured advantage over a product, no 2030 path (hard rule 2)
-- [[Etch-free single-shot through-glass drilling]] - Withdrawn: holes cannot be [[Via metallisation|metal-filled]], no 2030 path (hard rule 2)
+- [[Roll-to-roll laser structuring of battery electrodes]] - first run: Withdrawn: already on the market (hard rule 1); 2030s: Doubtful (unsold deep-channel variant), market rule fails
+- [[Multipass parametric amplifier with idler rejection]] - first run: Withdrawn: no measured advantage over a product, no 2030 path (hard rule 2); 2030s: Doubtful, market rule passes
+- [[Etch-free single-shot through-glass drilling]] - first run: Withdrawn: holes cannot be [[Via metallisation|metal-filled]], no 2030 path (hard rule 2); 2030s: Not plausible, market rule passes
 
 **Integrated photonics**
-- [[Permanent phase trimming by over-driving suspended heaters]] - Withdrawn: advantage did not survive, no 2030 path (hard rule 2)
-- [[Stepped-slab all-silicon modulator]] - Withdrawn: patented prior art, advantage did not survive
-- [[Membrane InP laser-modulator on silicon at 0.5 V]] - Withdrawn: no measured advantage over the purchasable incumbent
+- [[Permanent phase trimming by over-driving suspended heaters]] - first run: Withdrawn: advantage did not survive, no 2030 path (hard rule 2); 2030s: Doubtful, market rule passes
+- [[Stepped-slab all-silicon modulator]] - first run: Withdrawn: patented prior art, advantage did not survive; 2030s: Not plausible, market rule passes (unverifiable)
+- [[Membrane InP laser-modulator on silicon at 0.5 V]] - first run: Withdrawn: no measured advantage over the purchasable incumbent; 2030s: Plausible (64 Gb/s optical I/O chiplet only), market rule passes
 
 **Optics and beam shaping for laser systems**
-- [[Individually gated multi-beam matrix for ultrashort-pulse machining]] - Withdrawn: market rule not passed, no advantage at equal power
-- [[All-fibre hollow-core delivery for single-mode kW lasers]] - Withdrawn: fibre already on sale, no civilian demand
-- [[All-silica nanostructured UV laser coatings]] - Withdrawn: no multi-shot or lifetime advantage
+- [[Individually gated multi-beam matrix for ultrashort-pulse machining]] - first run: Withdrawn: market rule not passed, no advantage at equal power; 2030s: Doubtful, market rule fails
+- [[All-fibre hollow-core delivery for single-mode kW lasers]] - first run: Withdrawn: fibre already on sale, no civilian demand; 2030s: Plausible on merit (product class, links well over 100 m), market rule fails
+- [[All-silica nanostructured UV laser coatings]] - first run: Withdrawn: no multi-shot or lifetime advantage; 2030s: Not plausible, market rule passes
 
 ## Glossary
 

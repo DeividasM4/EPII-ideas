@@ -4,10 +4,13 @@ aliases: ["suspended-heater-thermal-trimming"]
 lane: "Integrated photonics"
 score: 2.79
 verdict: "Withdrawn: advantage did not survive, no 2030 path (hard rule 2)"
+verdict_2030s: "Doubtful"
+score_2030s: 3.0
+market_rule: "Passes"
 ---
 # Permanent phase trimming by over-driving suspended heaters
 
-> [!failure] Did not pass the debate
+> [!failure] Did not pass the first-run debate (horizon about 2030)
 > Withdrawn by the scout (hard rules 2 and 5). Not a recommended innovation.
 
 > [!summary] In one sentence
@@ -17,7 +20,7 @@ verdict: "Withdrawn: advantage did not survive, no 2030 path (hard rule 2)"
 
 **Key number:** 2π of permanent phase in 111 s at 40 mW; bias power reduced from 0.29-2.32 mW to 0.10-0.16 mW per switch on five dies.
 
-**Rank:** 4 of 16 failed candidates, weighted score 2.79 - see [[Evaluation Matrix]] and [[Lessons]]
+**Rank:** first run 4 of 16 failed candidates, weighted score 2.79 - see [[Evaluation Matrix]] and [[Lessons]]. Under the 2030s horizon: rank 6 of 16, score 3.00, critic "Doubtful", market rule "Passes" - see [[Evaluation Matrix 2030s]]
 
 ## How it works
 Fabrication variations give every interferometer on a photonic chip a random phase error. Today it is cancelled by a thermo-optic phase shifter that stays powered for the life of the product; trimming means correcting the error once, permanently. Many foundry processes offer a [[Suspended heater|suspended heater]], in which the substrate under the waveguide is removed so that heater and waveguide sit on a thermally isolated oxide bridge. The observation is that this isolation lets the waveguide reach 300-400 °C at only 30-40 mW, and at those temperatures the waveguide's effective index changes permanently. The authors' hypothesis is that hydrogen leaves the [[PECVD oxide]] cladding ([primary](https://arxiv.org/abs/2506.13578)).
@@ -38,6 +41,11 @@ The promise was trimming with no added mask, implant, material or external tool.
 
 ## What would have to change to reopen it
 The findings name the gaps: drift at 85-125 °C and in damp heat is unmeasured; the effect depends on PECVD oxide hydrogen content, which no foundry controls (wafer 2 trimmed 20-30 % less than wafer 1); and the remaining differentiators, zero capital cost and use on diced or packaged chips, have no named use case and are not demonstrated on a packaged part. The scout's more durable message is a reliability design rule: waveguides in PECVD oxide are predicted to drift by more than 1 rad over years at 150 °C or more.
+
+## Under the 2030s horizon
+The timing objection is largely answered: no new tool, material, fab or standard is needed, and the missing retention test takes months. The critic adds that retention below about 100 °C is probably not what kills the method. What is left does not depend on the date: 0.2-2.3 mW saved per element with no hardware removed, laser trimming already on sale, and undercut heaters spreading, which shrinks the saving per element. A fabless user could apply it tomorrow, and in 18 months the folder records nobody doing so: technically possible, commercially unowned. **Critic: doubtful.** Market rule: passes.
+
+From `findings/suspended-heater-thermal-trimming/10-reassessment.md` and `11-reassessment-critique.md`; no new papers were read.
 
 ## Sources
 - [Primary, Opt. Express 33, 43542](https://doi.org/10.1364/OE.570940)

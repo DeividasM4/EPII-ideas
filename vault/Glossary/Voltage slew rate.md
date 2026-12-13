@@ -11,4 +11,5 @@ How fast a switched voltage rises or falls.
 **Typical values:** [[SiC]] edges of 33 to 50 ns.
 
 ## Appears in
+- [[Edge splitting against motor-cable overvoltage]]
 - [[Double-gate silicon IGBT]]

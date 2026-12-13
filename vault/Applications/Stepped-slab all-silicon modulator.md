@@ -4,10 +4,13 @@ aliases: ["stepped-slab-silicon-mzm"]
 lane: "Integrated photonics"
 score: 2.74
 verdict: "Withdrawn: patented prior art, advantage did not survive"
+verdict_2030s: "Not plausible"
+score_2030s: 2.74
+market_rule: "Passes (unverifiable)"
 ---
 # Stepped-slab all-silicon modulator
 
-> [!failure] Did not pass the debate
+> [!failure] Did not pass the first-run debate (horizon about 2030)
 > Withdrawn by the scout (hard rule 5; hard rule 1 compliance could not be established). Not a recommended innovation.
 
 > [!summary] In one sentence
@@ -17,7 +20,7 @@ verdict: "Withdrawn: patented prior art, advantage did not survive"
 
 **Key number:** 94 GHz EO bandwidth at -3 V with [[Half-wave voltage|Vπ]] 7.5 V and 4.5 dB on-chip loss; the step's own share is +11 to +13 GHz in the authors' simulation and about 2 GHz in Ciena's.
 
-**Rank:** 5 of 16 failed candidates, weighted score 2.74 - see [[Evaluation Matrix]] and [[Lessons]]
+**Rank:** first run 5 of 16 failed candidates, weighted score 2.74 - see [[Evaluation Matrix]] and [[Lessons]]. Under the 2030s horizon: rank 13 of 16, score 2.74, critic "Not plausible", market rule "Passes (unverifiable)" - see [[Evaluation Matrix 2030s]]
 
 ## How it works
 A Mach-Zehnder modulator splits light into two arms, shifts the phase in each with an electrical signal and recombines them. In silicon the phase shift comes from a reverse-biased p-n junction in the waveguide, the carrier-depletion modulator used in [[Silicon photonics|silicon photonic]] transceivers. Its speed is limited mainly by an RC time constant: the junction capacitance is charged through the resistance of the thin doped slab that connects the junction to the contacts. The paper's observation is that light sits in the rib, so the slab further out can be made thicker and more conductive. The authors use a staircase of 70 nm, 150 nm and 220 nm, formed from etch steps the platform already offers ([primary](https://arxiv.org/abs/2611.35453)).
@@ -37,6 +40,11 @@ The promise was about 100 GHz from a layout change with no added mask. What surv
 
 ## What would have to change to reopen it
 The findings list what is missing: a measured uniform-slab control device to show the step's real contribution; a reading of the Ciena and Marvell claims and the [[Freedom to operate|licence position]] (patents in force to about 2039-2040); a 400 Gb/s PAM4 demonstration with this device; and a named fab or adopter. It could be neither shown nor excluded that the geometry is already inside shipping Ciena or Marvell modulators. The preprint's own table lists better challengers.
+
+## Under the 2030s horizon
+The 2030 date was never among the withdrawal reasons, so the wider horizon changes nothing: criterion 3 improves on the calendar only, and a schedule without an owner is not a path. Prior art, the unmeasured contribution of the step, the 4.5 dB loss and the lack of any sourced need for about 100 GHz all stand. The critic's reading: if the step is worth having, the patent holders have had it since 2018 and it enters products silently; if it is not, nobody adopts it. Neither branch yields a candidate. **Critic: not plausible.** Market rule: passes only in the sense that nothing purchasable was found.
+
+From `findings/stepped-slab-silicon-mzm/10-reassessment.md` and `11-reassessment-critique.md`; no new papers were read.
 
 ## Sources
 - [Primary preprint (Fudan / Zhangjiang)](https://arxiv.org/abs/2611.35453)

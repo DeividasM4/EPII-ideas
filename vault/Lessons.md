@@ -4,7 +4,7 @@ aliases: ["Why candidates failed"]
 ---
 # Lessons
 
-Why the 16 candidates failed, grouped by cause. Everything here is taken from the "What the matrix says" section of the [[Evaluation Matrix]] and from the progress log `findings/INDEX.md`. A candidate can appear under more than one cause. Back to [[Home]].
+Why the 16 candidates failed, grouped by cause. Sections 1 to 6 describe the first run (horizon about 2030) and are taken from the "What the matrix says" section of the [[Evaluation Matrix]] and from the first-run progress log; section 7 covers the re-evaluation under the 2030s horizon. A candidate can appear under more than one cause. Back to [[Home]].
 
 ## 1. Already on the market (hard rule 1)
 
@@ -55,6 +55,16 @@ Per the matrix, these did not fail on a technicality: the advantage did not hold
 
 Low open-space scores cluster at the top of the ranking. The better the evidence for an idea, the more likely someone was already selling it. The three best-scoring candidates all failed on rule 1; the remaining thirteen all have a gating score of 2 or lower.
 
+## 7. What widening the horizon showed
+
+From the "Result" section of [[Evaluation Matrix 2030s]]. The user widened the horizon to "within the 2030s" and the same 16 findings were re-evaluated without new papers.
+
+- **The wider horizon was not the main constraint.** It lifts criterion 3 (time to industry) for twelve candidates, but only two had failed on time alone, [[Double-gate silicon IGBT]] and [[Charge-balanced lateral GaN for 3.3-10 kV]], and for both the critic still found no owner and no shown advantage.
+- **One candidate became plausible and is not on the market:** [[Membrane InP laser-modulator on silicon at 0.5 V]], narrowed to NTT's 64 Gb/s [[Optical IO chiplet|optical I/O chiplet]]. It has a named owner and a dated roadmap, but its advantage over rival link technologies is unmeasured, so it scores low.
+- **Three are plausible on merit but already purchasable:** [[Proton-helium implant of SiC wafers against bipolar degradation]] (still the only one above 3.5), [[Perovskite direct-conversion X-ray flat panels]] and [[All-fibre hollow-core delivery for single-mode kW lasers]]. The market rule was not changed, so they stay excluded.
+- **Eight are doubtful and four not plausible**, for reasons that have nothing to do with the date: no measured advantage over a product already on sale, or no buyer.
+- **No candidate meets the full standard.** The shortlist of what to watch is in [[Most Interesting Findings]].
+
 ## What happened to the lanes
 
-Per `findings/INDEX.md`, integrated photonics, lasers and laser processing, and sensing were each paused after three failures, and power electronics after four. The three optics and beam shaping candidates were all withdrawn.
+In the first run, per the progress log `findings/INDEX.md` as it stood then, integrated photonics, lasers and laser processing, and sensing were each paused after three failures, and power electronics after four. The three optics and beam shaping candidates were all withdrawn.

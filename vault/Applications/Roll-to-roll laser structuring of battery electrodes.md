@@ -4,10 +4,13 @@ aliases: ["laser-structured-battery-electrodes"]
 lane: "Lasers and laser processing"
 score: 2.89
 verdict: "Withdrawn: already on the market (hard rule 1)"
+verdict_2030s: "Doubtful (unsold deep-channel variant)"
+score_2030s: 3.0
+market_rule: "Fails"
 ---
 # Roll-to-roll laser structuring of battery electrodes
 
-> [!failure] Did not pass the debate
+> [!failure] Did not pass the first-run debate (horizon about 2030)
 > Withdrawn by the scout on hard rule 1. Not a recommended innovation.
 
 > [!summary] In one sentence
@@ -17,7 +20,7 @@ verdict: "Withdrawn: already on the market (hard rule 1)"
 
 **Key number:** In 27 Ah [[Coin cell and prismatic cell|prismatic cells]]: more than 30 % more capacity at [[C-rate|6C]] charge and more than 40 % longer cycle life at 0.5C; demonstrated at 0.061-0.091 m/min against a 50 m/min target.
 
-**Rank:** 3 of 16 failed candidates, weighted score 2.89 - see [[Evaluation Matrix]] and [[Lessons]]
+**Rank:** first run 3 of 16 failed candidates, weighted score 2.89 - see [[Evaluation Matrix]] and [[Lessons]]. Under the 2030s horizon: rank 5 of 16, score 3.00, critic "Doubtful (unsold deep-channel variant)", market rule "Fails" - see [[Evaluation Matrix 2030s]]
 
 ## How it works
 A lithium-ion electrode is a porous coating soaked with liquid electrolyte. The thicker and denser the coating, the more energy the cell stores, but the longer the ion path; if ions cannot get in fast enough, [[Lithium plating|lithium plating]] occurs on the anode. Laser structuring removes a small fraction of the coating in a pattern of lines or holes that reach down toward the foil, giving ions straight electrolyte-filled channels. An ultrashort-pulse laser is used because it evaporates material with almost no heat damage. The step sits after calendering and before slitting. What was new in 2023-2026 was scale: roll-to-roll processing of hundreds of metres of electrode and assembly into vehicle-size cells.
@@ -36,6 +39,11 @@ The original headline (3.6 times faster charging, three-fold cycle life, about $
 
 ## What would have to change to reopen it
 A deeper-channel, ultrashort-pulse variant remains unsold, but the scout judged it an optimisation of a marketed process and did not put it forward. The findings show what it lacks: any published result at 5 m/min or more, an industrial commitment, a comparison with current fast-charge cells, a cost model that covers the derived laser count, and the groove depth and laser type of the Chinese machines, which the debate did not establish.
+
+## Under the 2030s horizon
+Grooving in general is already industrial and needs no horizon. For the unsold deep-channel ultrashort-pulse variant, the longer horizon gives full credit for the thin cell-scale evidence, a pure maturity gap. It does not answer cost: the throughput gap is mostly laser power, and time can make such lasers purchasable but does not make them pay. The variant has no measured advantage over shallow grooving already sold or over fast-charge chemistry, which get the same years; if deeper channels prove worthwhile, the existing machine vendors are the likeliest to go deeper. **Critic: doubtful (deep-channel variant).** Market rule: fails.
+
+From `findings/laser-structured-battery-electrodes/10-reassessment.md` and `11-reassessment-critique.md`; no new papers were read.
 
 ## Sources
 - [Primary, Tancin et al., EES Batteries 2025](https://pubs.rsc.org/en/content/articlelanding/2025/eb/d5eb00149h)

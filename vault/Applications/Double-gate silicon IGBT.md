@@ -4,10 +4,13 @@ aliases: ["double-gate-igbt"]
 lane: "Power electronics"
 score: 2.45
 verdict: "Rejected: no believable path to 2030 (hard rule 2)"
+verdict_2030s: "Doubtful"
+score_2030s: 2.55
+market_rule: "Passes"
 ---
 # Double-gate silicon IGBT
 
-> [!failure] Did not pass the debate
+> [!failure] Did not pass the first-run debate (horizon about 2030)
 > Rejected by the critic after two rounds on hard rule 2. Not a recommended innovation.
 
 > [!summary] In one sentence
@@ -17,7 +20,7 @@ verdict: "Rejected: no believable path to 2030 (hard rule 2)"
 
 **Key number:** Turn-off loss -30%, reverse recovery -18%, total switching loss -16% in one 2800 V, 2100 A prototype (abstract only).
 
-**Rank:** 12 of 16 failed candidates, weighted score 2.45 - see [[Evaluation Matrix]] and [[Lessons]]
+**Rank:** first run 12 of 16 failed candidates, weighted score 2.45 - see [[Evaluation Matrix]] and [[Lessons]]. Under the 2030s horizon: rank 11 of 16, score 2.55, critic "Doubtful", market rule "Passes" - see [[Evaluation Matrix 2030s]]
 
 ## How it works
 An IGBT conducts with a dense plasma of electrons and holes stored in its drift layer. A dense plasma gives low conduction loss, but all of that charge has to be removed at every turn-off, which produces turn-off loss. In a conventional IGBT all trench gates are tied to one terminal. A double-gate IGBT wires a fraction of the trenches to a second terminal, the control gate. During conduction both gates are on; shortly before turn-off the control gate is switched off, the plasma thins out, and the main gate then has less charge to sweep out. Toshiba's version is also [[Reverse-conducting IGBT|reverse-conducting]] and housed in a press-pack ([Toshiba 2022 release](https://toshiba.semicon-storage.com/eu/company/news/2022/06/igbt-iegt-20220615-1.html)).
@@ -37,6 +40,11 @@ The promise was a chip that conducts like a slow IGBT and switches like a fast o
 
 ## What would have to change to reopen it
 The scout conceded that samples by 2030 need a company commitment by about 2028. The critic's remaining risks are the list of what would have to be shown: the saving at equal dV/dt, short-circuit behaviour with the control gate off, fail-safe driver behaviour, the net valve-loss saving, and an industrial owner. The debate saw the double gate as "at best the second step" for new chip generations, after the single-gate desaturation pulse.
+
+## Under the 2030s horizon
+The first-run rejection was on time alone, and on time the candidate now passes: commitment about 2031, samples 2032-2033, first HVDC valves 2037-2039, with no slack. What the horizon does not supply is a reason to take that route. The increment is the difference between 48% and 31% turn-off saving over a driver-only method, where switching loss is the minor term, and it needs a new chip, housing contact, driver and safety case. Nine years of demonstrations have produced no owner, and a valve maker choosing at that date will also weigh [[SiC]]. **Critic: doubtful.** Market rule: passes.
+
+From `findings/double-gate-igbt/10-reassessment.md` and `11-reassessment-critique.md`; no new papers were read.
 
 ## Sources
 - [Primary, PCIM 2024 (abstract only)](https://www.tib.eu/en/search/id/vde:566262067)

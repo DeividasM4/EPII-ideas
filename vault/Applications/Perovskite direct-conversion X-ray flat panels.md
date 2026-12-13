@@ -4,10 +4,13 @@ aliases: ["perovskite-direct-xray-fpd"]
 lane: "Sensing, imaging and displays"
 score: 2.97
 verdict: "Rejected: already offered for evaluation (hard rule 1)"
+verdict_2030s: "Plausible on merit (static, non-medical, small panels)"
+score_2030s: 3.08
+market_rule: "Fails"
 ---
 # Perovskite direct-conversion X-ray flat panels
 
-> [!failure] Did not pass the debate
+> [!failure] Did not pass the first-run debate (horizon about 2030)
 > Rejected by the critic on hard rule 1. Not a recommended innovation.
 
 > [!summary] In one sentence
@@ -17,7 +20,7 @@ verdict: "Rejected: already offered for evaluation (hard rule 1)"
 
 **Key number:** [[X-ray sensitivity|Charge sensitivity]] 2.24 x 10^4 µC Gy⁻¹ cm⁻² against about 20 for amorphous selenium; DQE(0) 75.3 % against 78-80 % for commercial CsI panels.
 
-**Rank:** 2 of 16 failed candidates, weighted score 2.97 - see [[Evaluation Matrix]] and [[Lessons]]
+**Rank:** first run 2 of 16 failed candidates, weighted score 2.97 - see [[Evaluation Matrix]] and [[Lessons]]. Under the 2030s horizon: rank 3 of 16, score 3.08, critic "Plausible on merit (static, non-medical, small panels)", market rule "Fails" - see [[Evaluation Matrix 2030s]]
 
 ## How it works
 A [[Flat-panel detector|flat-panel detector]] is a glass plate carrying a matrix of thin-film transistors, covered by a layer that turns X-rays into charge. Today's mainstream is indirect conversion: a scintillator turns X-rays into light, which spreads sideways and blurs the image. In direct conversion a thick semiconductor absorbs the X-ray and a field drives the charge straight to the pixel electrode.
@@ -42,6 +45,11 @@ The debate stopped at the REJECT, so these points were not answered. The critic'
 
 ## What would have to change to reopen it
 The deciding point is the market rule, and the matrix says the candidate would still fall short without it. The findings list what is missing: a ruling on whether evaluation units count as on the market, the legal status of lead in perovskite detectors in the EU for 2028-2030, lag, ghosting and stress data at panel level, and area scaling without cracking and film defects.
+
+## Under the 2030s horizon
+On merit, time was a main obstacle and the credit is deserved: area scaling, stress qualification and medical clearance are what years address, with movement shown (fracture rate 83 % to 9 %). The claim is narrowed to static, high-resolution, non-medical and small-area panels; dynamic uses are removed. Not answered: against CsI the only measured gain is resolution, lag is unmeasured (the critic reads it as unknown), and no file shows that industrial inspection equipment escapes the lead restriction. **Critic: plausible on merit, for that narrowed use only.** Market rule: fails (CapeSym offers panels for evaluation).
+
+From `findings/perovskite-direct-xray-fpd/10-reassessment.md` and `11-reassessment-critique.md`; no new papers were read.
 
 ## Sources
 - [Primary, Han et al., Nature Communications 2026](https://doi.org/10.1038/s41467-026-79831-9)
