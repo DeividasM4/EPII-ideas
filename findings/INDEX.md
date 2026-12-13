@@ -11,7 +11,7 @@
 | Integrated photonics | *(lane paused after three failures)* | | | | |
 | Lasers and laser processing | `laser-structured-battery-electrodes` | Roll-to-roll ultrafast-laser structuring of battery electrodes | **Withdrawn** (already on the market: Suzhou Tianhong Laser sells electrode grooving machines) | 1 | UNSATISFIED |
 | Lasers and laser processing | `bessel-tsl-glass-drilling` | Etch-free single-shot laser drilling of through-glass holes (Bessel TSL) | **Withdrawn** (holes cannot be metal-filled; LPKF etch process already reaches 5 um vias) | 1 | UNSATISFIED |
-| Lasers and laser processing | `multipass-opa` | Multipass optical parametric amplifier with idler rejection and re-timing on every pass | In debate | 1 | - |
+| Lasers and laser processing | `multipass-opa` | Multipass optical parametric amplifier with idler rejection and re-timing on every pass | In debate | 1 | UNSATISFIED |
 | Power electronics | `multi-kv-resurf-gan` | Charge-balanced lateral GaN transistors for 3.3-10 kV | **Withdrawn** (no believable 2030 path: seven small devices, no industrial programme) | 1 | UNSATISFIED |
 | Power electronics | `sic-defect-pinning-implant` | High-energy H+/He+ implantation of SiC epi wafers to stop bipolar degradation | **Rejected** (already on the market: paid proton-implant contract service launched 30 Nov 2026 by Tokyo Electron Device / SHI-ATEX / ITES) | 1 | REJECT |
 | Power electronics | `double-gate-igbt` | Double-gate silicon IGBTs with a separately timed control gate | **Rejected** (not on the market, but no believable route to industrial use by 2030; research-only activity, gain unproven at equal dV/dt) | 2 | REJECT |
