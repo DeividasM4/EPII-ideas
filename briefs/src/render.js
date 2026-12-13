@@ -39,10 +39,10 @@ const { chromium } = require('playwright');
       format: 'A4',
       printBackground: true,
       displayHeaderFooter: true,
-      margin: { top: '15mm', bottom: '17mm', left: '16mm', right: '16mm' },
+      margin: { top: '12mm', bottom: '15mm', left: '14mm', right: '14mm' },
       headerTemplate: '<span></span>',
       footerTemplate:
-        '<div style="width:100%;margin:0 16mm;padding-top:1.5mm;border-top:0.5pt solid #c9ced3;' +
+        '<div style="width:100%;margin:0 14mm;padding-top:1.5mm;border-top:0.5pt solid #c9ced3;' +
         'font-family:Helvetica,Arial,sans-serif;font-size:7pt;color:#5b6570;display:flex;justify-content:space-between;">' +
         '<span>' + esc(footer) + '</span>' +
         '<span>Page <span class="pageNumber"></span> of <span class="totalPages"></span></span></div>',
