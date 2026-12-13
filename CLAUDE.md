@@ -17,13 +17,17 @@ Find about 5 photonics / electronics innovations from the research literature th
 ## Pipeline
 
 ### 1. Assign lanes
-Give each scout a different lane so candidates do not overlap. Default lanes (adjust to the user's stated focus):
+Give each scout a different lane so candidates do not overlap. Lanes chosen by the user:
 
-- Integrated photonics and optical interconnects (materials, modulators, on-chip lasers, packaging)
-- Lasers and laser-based manufacturing / processing
-- Power electronics and wide/ultrawide-bandgap devices
-- Semiconductor manufacturing, metrology and advanced packaging
-- Sensing, imaging and displays (detectors, LiDAR, spectrometers, micro-LED)
+1. **Optics and beam shaping for laser systems** - anything that goes into a laser system other than the source itself: beam shapers, metasurface and freeform optics, coatings, isolators, modulators, beam delivery, scanners, diagnostics.
+2. **Integrated photonics** - optical interconnects, modulators, on-chip lasers, photonic packaging.
+3. **Lasers and laser processing** - laser sources and laser-based manufacturing / materials processing.
+4. **Power electronics** - wide and ultrawide-bandgap devices, converters, passives.
+5. **Sensing, imaging and displays** - detectors, LiDAR, spectrometers, micro-LED.
+
+Reserve lanes if more candidates are needed: semiconductor manufacturing / metrology / advanced packaging; RF and mm-wave electronics; photonic or electronic materials processes.
+
+Decisions fixed by the user: the market rule is applied strictly as written in hard rule 1; "implementable" is judged for industry in general (any capable company or foundry), not for one specific company.
 
 Launch scouts in parallel. Each writes `findings/<slug>/00-proposal.md` using `templates/proposal.md`.
 
