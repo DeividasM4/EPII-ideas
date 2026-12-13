@@ -8,7 +8,7 @@
 | Integrated photonics | `suspended-heater-thermal-trimming` | In-situ permanent phase trimming of silicon photonic circuits by over-driving suspended heaters | **Withdrawn** (no retention data at operating temperature; ~1 mW saving; Femtum sells laser trimming for the same job) | 1 | UNSATISFIED |
 | Integrated photonics | *(third scout running)* | | | | |
 | Lasers and laser processing | `laser-structured-battery-electrodes` | Roll-to-roll ultrafast-laser structuring of battery electrodes | **Withdrawn** (already on the market: Suzhou Tianhong Laser sells electrode grooving machines) | 1 | UNSATISFIED |
-| Lasers and laser processing | *(replacement scout running)* | | | | |
+| Lasers and laser processing | `bessel-tsl-glass-drilling` | Etch-free single-shot laser drilling of through-glass holes (Bessel TSL) | In debate | 1 | - |
 | Power electronics | `multi-kv-resurf-gan` | Charge-balanced lateral GaN transistors for 3.3-10 kV | **Withdrawn** (no believable 2030 path: seven small devices, no industrial programme) | 1 | UNSATISFIED |
 | Power electronics | `sic-defect-pinning-implant` | High-energy H+/He+ implantation of SiC epi wafers to stop bipolar degradation | **Rejected** (already on the market: paid proton-implant contract service launched 30 Nov 2026 by Tokyo Electron Device / SHI-ATEX / ITES) | 1 | REJECT |
 | Power electronics | *(third scout running)* | | | | |
