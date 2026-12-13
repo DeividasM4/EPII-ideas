@@ -6,7 +6,7 @@ What changed in the scoring: criterion 3 (time to industry) now runs from 1 = af
 
 ## Result
 
-- **The wider horizon was not the main constraint.** It lifts criterion 3 for eleven candidates, but only two of the sixteen (the double-gate IGBT and the multi-kV GaN transistor) had failed on time alone, and for both the critic still found no owner and no shown advantage.
+- **The wider horizon was not the main constraint.** It lifts criterion 3 for twelve candidates, but only two of the sixteen (the double-gate IGBT and the multi-kV GaN transistor) had failed on time alone, and for both the critic still found no owner and no shown advantage.
 - **One candidate is now plausible and not on the market: the membrane InP laser-modulator**, narrowed to NTT's 64 Gb/s optical I/O chiplet. It has a named owner and a dated roadmap, but its advantage over rival link technologies is unmeasured, so it scores low (gating score 2 on improvement).
 - **Three are plausible on merit but already purchasable:** the SiC implant (still the only one above 3.5), the perovskite X-ray panel and hollow-core kilowatt delivery. These are the most interesting findings if "on the market" is read less strictly.
 - **Eight are doubtful and four not plausible**, for reasons that have nothing to do with the date: no measured advantage over a product already on sale, or no buyer.
