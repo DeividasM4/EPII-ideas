@@ -1,63 +1,104 @@
 # High-energy light-ion implantation (H+ / He+) of SiC epitaxial wafers to stop bipolar degradation - final summary
 
-- **Slug:** `sic-defect-pinning-implant` | **Lane:** Power electronics (device process / reliability) | **Debate rounds:** 1 (critique only, no scout reply) | **Critic's last verdict:** REJECT | **Outcome: REJECTED** on hard rule 1 (the implant is offered as a paid contract service by its originators)
+- **Slug:** `sic-defect-pinning-implant` | **Lane:** Power electronics (device process / reliability) | **Debate rounds:** 3 | **Critic's last verdict:** SATISFIED
+
+Judged under the rules as changed on 13 December 2026: hard rule 1 writes a candidate off only if it is sold for production use; the horizon is the 2030s. The round 1 REJECT was made under the earlier wording of rule 1 and was not carried over by the critic.
+
+Reading key: sources marked *(abstract)* or *(search extract)* were not opened in full by scout or critic. The two Mitsubishi papers that underlie the main device result ([KEM 1021, 7](https://www.scientific.net/KEM.1021.7), [SSP 376, 33](https://www.scientific.net/SSP.376.33)) were read by nobody in this debate; the folder relies on a Mitsubishi-authored trade article and the company's technical journal.
 
 ## Claim after debate
-Rejected; the claim stands as proposed and was not revised, since the debate stopped at the critique. As proposed: one MeV-class proton or helium implant into a standard SiC epitaxial wafer before device processing (about 0.96 MeV H+ or 3.6 MeV He+ for a 10 µm layer) suppresses the stacking-fault growth behind bipolar degradation, with expanded stacking-fault density reaching zero under some conditions after 425 A/cm2 pulsed stress for 2 h ([JSAP Rev. 2025](https://doi.org/10.11470/jsaprev.250424)).
+A blanket proton implant (about 1 MeV, 10^12 to 10^14 cm-2) into the SiC epitaxial wafer before device processing forms a carrier-recombination ("lifetime-killer") layer near the substrate. Mitsubishi Electric has added it, alongside a buffer layer, to its 750 / 1200 V automotive trench MOSFET chips, which are at sample stage ([Giho Vol. 100 No. 3, 2026](https://www.giho.mitsubishielectric.co.jp/giho/pdf/2026/2603104.pdf)). In its tests the layer reduced early body-diode degraders to about 3% of 823 chips after 2 minutes at 420 A/cm2, against an unspecified control, and cut reverse-recovery charge by 58% in one example ([EEPower / Bodo's, 2025](https://eepower.com/technical-articles/next-gen-sic-mosfet-si-rc-igbt-bare-dies-and-transfer-mold-power-modules-high-power-density-high-efficiency-scalability-for-e-mobility/)).
+
+The candidate is production use of this step by at least one SiC maker in automotive trench MOSFETs during the 2030s. Adoption by other makers is possible but unsupported. Its margin over a heavier buffer layer, its long-term reliability, its side effects and its cost are open.
+
+Terms: *bipolar degradation* is the slow rise of on-resistance and forward voltage when the MOSFET's built-in body diode conducts, caused by stacking faults growing from basal plane dislocations (line defects inherited from the substrate). A *buffer layer* is a heavily doped epitaxial layer above the substrate in which injected holes recombine before reaching those dislocations.
 
 ## Replaces / complements
-Would complement recombination-enhancing buffer layers and low-defect substrates plus body-diode screening, and could remove the need for SBD-embedded MOSFET cells in new designs.
+Complements, does not replace, the recombination-enhancing buffer layer: Mitsubishi's structure drawing shows both ([Giho 2026](https://www.giho.mitsubishielectric.co.jp/giho/pdf/2026/2603104.pdf), Fig. 4). It sits beside the other countermeasures in production: low-defect substrates with body-diode screening, and MOSFETs with an embedded Schottky diode ([3.3 kV module](https://vde-verlag.de/proceedings-en/566262085.html)). The proposal's idea that it could remove the need for embedded Schottky diodes at 3.3 kV was dropped.
 
 ## Advantage that survived scrutiny
-- The critic confirmed the 2022 diode result against the full text: 4-inch wafer, 10 µm epitaxy, doses 10^12 to 10^16 cm-2, 212.5 A/cm2 for 2 h, current-voltage curve almost unchanged at 10^12 cm-2, cost expected "similar to" aluminium implantation ([Sci. Rep. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9637098/)).
-- Tool availability, flagged as unverified by the scout, was resolved in the candidate's favour: SHI-ATEX runs a proton and helium line at 260-2400 keV for 6 / 8 / 12-inch wafers ([SHI-ATEX PDF](https://www.shi-atex.com/wp/wp-content/uploads/2025/08/SHI-ATEX_Business_introduction.pdf)).
-- The critic stated the candidate "does not fail on technical grounds".
+- **A volume maker chose to add it.** Mitsubishi lists the proton layer as one of three features of its 4th-generation automotive trench chips (1200 V / 8.9 mΩ, 750 V / 6.4 mΩ, 5 mm x 5 mm), "under development, to be released to the market in sequence" ([Giho 2026](https://www.giho.mitsubishielectric.co.jp/giho/pdf/2026/2603104.pdf), read in full by scout and critic).
+- **Large-sample screening result.** About 4,000 chips: 1270 unimplanted, 880 / 844 / 823 at 1x10^12 / 10^13 / 10^14 H+/cm2. Stress: continuous body-diode current, 420 A/cm2, 150 °C, gate at 0 V, 2 minutes. Degraded means on-resistance up by more than 3%. At 1x10^14 cm-2 about 3% degraded, "roughly 1/4th" of the unimplanted value. Forward characteristics unaffected ([EEPower 2025](https://eepower.com/technical-articles/next-gen-sic-mosfet-si-rc-igbt-bare-dies-and-transfer-mold-power-modules-high-power-density-high-efficiency-scalability-for-e-mobility/), confirmed by the critic).
+- **Softer reverse recovery.** Recovery charge down 58%, recovery surge voltage down 96%, at 760 V, 380 A, 150 °C; one example waveform, not a distribution (same article; repeated as a purpose of the layer in Giho 2026). This is the one documented benefit that a buffer layer is not reported to give.
+- **Research base.** PiN diodes on a 4-inch wafer: few expanded stacking faults after 212.5 A/cm2 pulsed stress for 2 h at 10^12 to 10^16 cm-2, current-voltage curve almost unchanged at 10^12 cm-2; three stressed diodes per condition ([Sci. Rep. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9637098/), read in full). Helium and backside results in the originators' review ([JSAP Rev. 2025](https://doi.org/10.11470/jsaprev.250424), read in full by the scout; abstract only by the critic).
+- **Fit with manufacturing.** Blanket, maskless implant after epitaxy and before the 1600 °C-class activation anneal the process already has. A commercial line handles protons and helium at 260-2400 keV on 6 / 8 / 12-inch wafers ([SHI-ATEX PDF](https://www.shi-atex.com/wp/wp-content/uploads/2025/08/SHI-ATEX_Business_introduction.pdf), read by the critic). Effective doses are low by implant standards.
+- **Process order established.** Implant after device fabrication degrades the diode; implant into the substrate before epitaxy does not work ([JSAP Rev. 2025](https://doi.org/10.11470/jsaprev.250424)).
 
 ## Advantage that did not survive
-- **Not on the market.** On 30 November 2026 Tokyo Electron Device, SHI-ATEX and ITES began providing the "Zero SSF contract platform service", built on SHI-ATEX's proton implantation (SF-KHII), with paid sample evaluation and a quotation form ([TED release](https://www.teldevice.co.jp/pro_info/2026/press_261130.php); [service page](https://www.inrevium.com/general/sic-latent-defect-visualization)). SHI had advertised SF-KHII irradiation services since February 2026 ([SHI notice](https://www.shi.co.jp/english/info/2026/6kgpsq0000003yy1.html)). The proposal's statement that no service page exists was wrong.
-- **"Any SiC fab could adopt it."** SHI-ATEX lists patent JP 2024-018648 A under SF-KHII ([patent list](https://www.shi-atex.com/research/)); a licence or design-around would be needed. Claim scope was not checked.
-- **Depth of evidence.** The 2022 result rests on three stressed diodes per condition. The Mitsubishi study of about 4,000 MOSFET chips was not opened by scout or critic.
+- **"Standard production step across SiC makers."** Withdrawn. No second device maker with implanted MOSFET lots was found by scout or critic.
+- **A margin over the incumbent.** The control chips' structure is not stated anywhere public; about 12% of them degraded in 2 minutes, so the baseline may not be the production buffer process. The fourfold figure is a ratio within one experiment, not a demonstrated gain over the incumbent. No buffer-only versus buffer-plus-implant comparison exists. For hole recombination alone a heavier buffer is a real substitute ([AIP Advances 12, 035310](https://doaj.org/article/74c7f98bbffa4936a660ce7e2ceb5b0a), *search extract*; [ISPSD 2018](https://ieeexplore.ieee.org/document/8393699), *search extract*).
+- **"Dislocation pinning" and "zero stacking faults".** The industrial variant is a lifetime-killer layer; the originators now think reduced carrier lifetime is "highly probable" the main effect ([JSAP Rev. 2025](https://doi.org/10.11470/jsaprev.250424)). The slug overstates. "Zero under certain conditions" is a small-sample diode result. Unipolar devices only.
+- **Elimination of the problem.** About 3% of implanted chips still degrade; screening presumably stays; the saving is unquantified.
+- **3.3 kV and above, and the 7.9 MeV backside route.** Dropped.
+- **The proposal's market check.** Wrong: it said no service existed (see Market status).
+- **"Any SiC fab could adopt it."** Unsupported (see licensing under Path to industry).
+- **Cost "similar to Al implantation".** An opinion of the originators ([Sci. Rep. 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9637098/)); no cost per wafer or throughput figure is public.
+- **Nissin / UT Austin diode figures** (-85% forward-voltage drift at 800 A/cm2; safe current raised from about 1100 to 1300 A/cm2, failing at 1400): repository records marked withdrawn and *search extracts* only ([record](https://scholarworks.sjsu.edu/faculty_rsca/6515/), [record](https://scholarworks.sjsu.edu/faculty_rsca/6719)); kept as indication, not as evidence.
 
 ## Path to industry and timeline
-Not tested in debate. The scout estimated TRL 4-5 and first products in 2029-2030. The service launch shows the originators are already commercialising; the critic notes it is framed as verification for device developers, with an intention to extend to mass-production process verification.
+- **Maturity.** One maker has the step in automotive chips at sample stage with market release announced and undated. Sample shipments of xEV trench bare dies were announced for 14 November 2024 ([release](https://www.mitsubishielectric.com/en/pr/2024/1112/?cid=rss), *search extract*), 21 January 2026 ([release](https://www.mitsubishielectric.com/en/pr/2026/0114-b/)) and late June 2026 for a 5th generation ([release](https://www.mitsubishielectric.co.jp/ja/pr/2026/0604_sd/)). None names protons. Mitsubishi's product table marks every automotive trench die "under development" ([product page](https://www.mitsubishielectric.co.jp/semiconductors/powerdevices/products/bare-die/), read by the critic).
+- **Timeline.** Production use by Mitsubishi within the 2030s is believable and could come early in the decade or before it; no date is published. Timing was never this candidate's problem.
+- **Not shown.** That the 5th generation keeps the proton layer. A trade report says it suppresses degradation from body-diode conduction ([MONOist, June 2026](https://monoist.itmedia.co.jp/mn/articles/2606/05/news066.html), garbled page, best reading, not checked by the critic); the release itself credits only "proprietary manufacturing process technology".
+- **Licensing.** JP 2024-018648 A is owned by SHI-ATEX alone (inventors Sakane, Kato, Harada), filed 29 July 2022, granted as JP 7513668 B2 on 9 July 2024, anticipated expiry 29 July 2042, with further Japanese divisionals (JP 7711274 B2, JP 7919505 B2, one pending); TW granted; EP, CN and US pending. Claim 1 as summarised: hydrogen-ion irradiation forming a region at least 1 µm thick with hydrogen above 10^15 cm-3; dependent claims cover dose 10^12 to 10^16 cm-2, placement in buffer or drift layer, and irradiation before the 1500 °C-plus anneal. Helium does not appear in the claims or the description ([Google Patents record](https://patents.google.com/patent/JP2024018648A/ja), database data, confirmed by the critic). No legal conclusion is drawn here. Whether Mitsubishi operates under a licence or on its own rights is not public. For other makers this is a single-licensor position through the whole horizon; the licensor also sells the service, so has a reason to license.
+- **Who else could adopt.** Makers with published wafer- or diode-level work on implantation against stacking-fault expansion (Toshiba; Fuji Electric / AIST authors; refs. 14-15 of the [JSAP review](https://doi.org/10.11470/jsaprev.250424)), or fab-light makers through the SHI-ATEX service. None has stated intent.
 
 ## Remaining risks (ranked)
-Open questions the critic recorded, not decisive for the verdict:
-1. Mechanism unresolved (dislocation pinning, carrier-lifetime reduction or carbon vacancies); dose windows depend on it.
-2. Thin statistics; no qualification-style reliability data on implanted product-grade die.
-3. Side effects reported by ITES (new nucleation sites, lasting luminescence loss), abstract only.
-4. Soitec SmartSiC as a rival delivering the same benefit.
-5. Licence position.
+The critic's list of unresolved risks, in its order, all conceded by the scout.
+1. **Advantage over the incumbent not demonstrated.** Unspecified control; no comparison with a heavier buffer; the distinct extra (lower recovery charge) rests on one waveform.
+2. **No reliability data.** Nothing beyond a 2-minute stress on implanted MOSFETs; nothing public on blocking leakage, HTRB, gate oxide, threshold stability or yield. Known effects at the working dose (1x10^14 cm-2): higher body-diode differential resistance; a partner in the verification service reports new stacking-fault nucleation sites and unrecovered luminescence loss after proton implantation ([MSF 1190, 1](https://www.scientific.net/MSF.1190.1), *abstract*). The link between short over-stress tests and field life is itself unsettled ([Fraunhofer IISB notice](https://www.iisb.fraunhofer.de/en/press_media/press_releases/pressearchiv/archiv_2026/BD-Hasan-ICSCRM-20261.html), cited by the critic, not opened by the scout).
+3. **Single sponsor.** One maker, and not shown that its next generation keeps the step. If Mitsubishi drops it, the folder contains no other industrial path.
+4. **Benefit capped in the target device.** In trench cells, dislocations form at deep p+ implants above the layer; a study of commercial 1.2 kV parts (ten per vendor, 100 h at rated current) found trench parts from two vendors degrading for this reason ([Micromachines 15, 177](https://pmc.ncbi.nlm.nih.gov/articles/PMC10892601/), read in full; the critic notes its percentages are soft).
+5. **Single licensor to 2042** for hydrogen, with divisionals; Mitsubishi's position unknown.
+6. **Cost and throughput unpublished.**
+7. **Narrow window under rule 1.** The claim is, in effect, that Mitsubishi completes a launch it has already announced. The day those chips ship in volume the candidate is on the market. This makes it believable for the 2030s and also the least novel kind of finding.
+8. **Primary evidence unopened.** See the reading key at the top.
+9. **Rivals.** Heavier buffers, embedded Schottky diodes, low-defect substrates, and Soitec SmartSiC, which reports no visible bipolar degradation in 1200 V PiN diodes after 600 s at 2250 A/cm2 against about 500 mV drift on reference material ([PCIM 2025 record](https://www.vde-verlag.de/proceedings-en/566541201.html), cited by the critic; [EEPower article](https://eepower.com/technical-articles/fighting-bipolar-degradation-with-high-performance-sic-substrates/)); Wolfspeed reports no bipolar degradation at 10 kV by an unstated method ([release](https://www.wolfspeed.com/company/news-events/news/wolfspeed-introduces-industrys-first-commercially-available-10000v-silicon-carbide-power-mosfet/)).
 
 ## Market status
-On the market as a paid contract service, which hard rule 1 names explicitly. Limits recorded by the critic: no price, wafer diameter or volume is published; the TED page loaded with corrupted encoding, so wording was taken from the [Nikkei copy](https://www.nikkei.com/article/DGXZRSP715943_Q6A131C2000000/) and the service page; no SiC device on sale was found that declares the implant. Soitec SmartSiC was judged a different product (the implant is a by-product of layer transfer) and not a ground for rejection by itself.
+Not sold for production use, as far as public sources show. Rule 1 as now written is passed, with two disclosures.
 
-**Nearest surviving narrower claim:** none identified in the debate.
+- **Verification service (disclosed).** On 30 November 2026 Tokyo Electron Device, SHI-ATEX and ITES launched the "Zero SSF contract platform service", described as a "BPD suppression verification contract service". Flow: order intake by Tokyo Electron Device (requirements, schedule, price, NDA), proton implantation by SHI-ATEX (SF-KHII, a registered mark), UV stress and defect mapping by ITES, a report. For wafers after epitaxy and before metallisation. Terms: paid; customer's samples evaluated for a fee; enquiry by web form; no price, wafer size, volume or customer published; no statement about processing production wafers ([TED release](https://www.teldevice.co.jp/pro_info/2026/press_261130.php), page partly garbled; [Nikkei copy](https://www.nikkei.com/article/DGXZRSP715943_Q6A131C2000000/); [service page](https://www.inrevium.com/general/sic-latent-defect-visualization)). SHI has advertised SF-KHII among its irradiation services since at least 3 February 2026 ([SHI notice](https://www.shi.co.jp/english/info/2026/6kgpsq0000003yy1.html)); a conference page says the group supports "from R&D to mass production" ([IIT 2026 partners](https://www.iitvillach2026.com/partners/), read by the critic). No customer or production volume was found.
+- **Engineering samples (disclosed).** Mitsubishi Electric's automotive trench SiC-MOSFET bare dies, sample shipments from November 2024, January 2026 and June 2026 as listed above; all "under development" on the product table.
+- **Residual limit.** Silent use of the step inside parts already shipping in volume cannot be excluded from public sources.
+- **Nearest products that are on the market, and why they are different.** Soitec SmartSiC is a bonded substrate in which a hydrogen implant is a by-product of layer transfer; MOSFETs with embedded Schottky diodes avoid body-diode conduction by cell design; buffer-layer epitaxy is the incumbent the implant is added to.
 
 ## Inputs for the evaluation matrix
 | Criterion | Scout's evidence (not a score) |
 |---|---|
-| 1. Improvement / usefulness | Stacking-fault expansion suppressed in PiN diodes (zero under some conditions at 425 A/cm2, 2 h); -85% forward-voltage drift at 800 A/cm2 (Nissin / UT Austin record). Scout: a reliability and cost-of-quality gain, no like-for-like against a modern buffer layer |
-| 2. Replacement difficulty | Blanket maskless implant on the incoming epi wafer, no design change; works only after epitaxy and before device processing |
-| 3. Time to industry | Paid contract service launched 30 November 2026; scout's product estimate was 2029-2030 |
-| 4. Development cost | Existing SHI-ATEX tandem line handles 6 / 8 / 12-inch wafers; the 7.9 MeV backside variant needs a tandem accelerator; no cost figure in folder |
-| 5. Unit price at volume | Authors expect cost "similar to Al implantation"; not a costed figure; service price not published |
-| 6. Manufacturability | One implant followed by the existing 1600 °C anneal; front-side energy grows with epitaxial thickness |
-| 7. Evidence quality | Three stressed diodes per condition (2022); about 4,000 MOSFET chips at Mitsubishi Electric from an abstract only; mechanism unresolved |
-| 8. Incumbent's own roadmap | Buffer layers, screening and SBD-embedded MOSFETs in production; Wolfspeed reports no bipolar degradation at 10 kV; SmartSiC in customer qualification |
-| 9. Market size and pull | Buyers are SiC device makers; problem grows with voltage class; no market size or saving quantified |
-| 10. Open space | Originator holds patent and trademark and sells the service; SmartSiC is a rival route |
-| 11. Supply chain and regulation | no evidence in folder |
+| 1. Improvement / usefulness | Early body-diode degraders about 3% of 823 chips at 1x10^14 cm-2, "about 1/4" of an unspecified control, after 2 min at 420 A/cm2; recovery charge -58% in one waveform. No demonstrated margin over a heavier buffer; residual degraders remain; benefit capped in trench cells by defects above the layer. A reliability and cost-of-quality gain of unquantified size |
+| 2. Replacement difficulty | Additive blanket implant on the incoming epi wafer, no design change, used together with the existing buffer; must be done after epitaxy and before the activation anneal |
+| 3. Time to industry | One maker has it in automotive chips at sample stage, market release announced, undated; paid verification service since 30 November 2026; tools exist |
+| 4. Development cost | Existing commercial 260-2400 keV proton line for 6 / 8 / 12-inch wafers; no new tool class for 750 / 1200 V epitaxy; no development cost figure in folder |
+| 5. Unit price at volume | No public cost per wafer or throughput. Originators' opinion: similar to aluminium implantation. Low doses. Rival is a few more micrometres of buffer in an epitaxy step already present; neither is costed |
+| 6. Manufacturability | One implant plus the existing anneal; about 4,000 chips processed by a volume maker; dose window bounded on both sides and unpublished; yield data not public |
+| 7. Evidence quality | One large-sample manufacturer test (2-minute stress, unspecified control) known from a Mitsubishi-authored article and the company journal; underlying papers unopened; three diodes per condition in the 2022 paper; equipment-maker replication known from search extracts only; no life-test, leakage, gate-oxide or yield data; mechanism leaning to lifetime reduction |
+| 8. Incumbent's own roadmap | Heavier buffers remove degradation in some reports (search extracts); screening and embedded Schottky diodes in production; SmartSiC in customer qualification; Wolfspeed reports none at 10 kV. No evidence the incumbent has hit a limit |
+| 9. Market size and pull | Buyers are SiC MOSFET makers; first use is automotive traction inverter chips; no market size or saving quantified; no second maker has stated intent |
+| 10. Open space | Originator sells a verification service and holds the patent; one device maker about to launch. Little room left before first production use; beyond that maker, nobody is visibly industrialising it, which may reflect weak demand as much as open space |
+| 11. Supply chain and regulation | Single licensor (SHI-ATEX) for hydrogen to 2042 with divisionals, foreign family partly pending; MeV implantation outside Mitsubishi available through one named service; automotive qualification required; no materials or export constraint identified in folder |
 
 ## Sources
-- Primary: https://doi.org/10.11470/jsaprev.250424 (critic could load only the abstract: https://www.jstage.jst.go.jp/article/jsaprev/2025/0/2025_250424/_article/-char/en)
+Read in full by scout or critic:
+- https://doi.org/10.11470/jsaprev.250424 (scout in full; critic abstract only: https://www.jstage.jst.go.jp/article/jsaprev/2025/0/2025_250424/_article/-char/en)
 - https://pmc.ncbi.nlm.nih.gov/articles/PMC9637098/
-- https://iopscience.iop.org/article/10.35848/1882-0786/acb585 (abstract only)
-- Mitsubishi Electric: https://www.scientific.net/KEM.1021.7 ; https://www.scientific.net/SSP.376.33 (full texts not opened)
-- Nissin / UT Austin: https://scholarworks.sjsu.edu/faculty_rsca/6515/ ; https://scholarworks.sjsu.edu/faculty_rsca/6719
-- https://compoundsemiconductor.net/article/124281/SiC_Enhancing_reliability_with_ion_implantation
-- Side effects and mechanism: https://www.scientific.net/MSF.1190.1 ; https://www.scientific.net/MSF.1190.49 (abstracts via search)
-- Service: https://www.teldevice.co.jp/pro_info/2026/press_261130.php ; https://www.nikkei.com/article/DGXZRSP715943_Q6A131C2000000/ ; https://www.inrevium.com/general/sic-latent-defect-visualization ; https://www.shi.co.jp/english/info/2026/6kgpsq0000003yy1.html ; https://www.iitvillach2026.com/partners/
-- SHI-ATEX: https://www.shi-atex.com/wp/wp-content/uploads/2025/08/SHI-ATEX_Business_introduction.pdf ; https://www.shi-atex.com/research/
-- SmartSiC: https://eepower.com/technical-articles/fighting-bipolar-degradation-with-high-performance-sic-substrates/ ; https://www.vde-verlag.de/proceedings-en/566541201.html ; https://www.eejournal.com/industry_news/stmicroelectronics-and-soitec-cooperate-on-sic-substrate-manufacturing-technology/
-- Wolfspeed: https://www.wolfspeed.com/company/news-events/news/wolfspeed-introduces-industrys-first-commercially-available-10000v-silicon-carbide-power-mosfet/
+- https://www.giho.mitsubishielectric.co.jp/giho/pdf/2026/2603104.pdf
+- https://eepower.com/technical-articles/next-gen-sic-mosfet-si-rc-igbt-bare-dies-and-transfer-mold-power-modules-high-power-density-high-efficiency-scalability-for-e-mobility/
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC10892601/ (also https://mdpi.com/2072-666X/15/2/177)
+- https://patents.google.com/patent/JP2024018648A/ja
+- Mitsubishi releases and product table: https://www.mitsubishielectric.com/en/pr/2026/0114-b/ ; https://www.mitsubishielectric.co.jp/ja/pr/2026/0604_sd/ ; https://us.mitsubishielectric.com/en/pr/global/2026/0604_sd/ ; https://www.mitsubishielectric.co.jp/semiconductors/powerdevices/products/bare-die/
+- Service: https://www.teldevice.co.jp/pro_info/2026/press_261130.php (partly garbled) ; https://www.nikkei.com/article/DGXZRSP715943_Q6A131C2000000/ ; https://www.inrevium.com/general/sic-latent-defect-visualization ; https://www.shi.co.jp/english/info/2026/6kgpsq0000003yy1.html ; https://www.iitvillach2026.com/partners/
+- SHI-ATEX: https://www.shi-atex.com/wp/wp-content/uploads/2025/08/SHI-ATEX_Business_introduction.pdf ; https://www.shi-atex.com/research/ ; https://www.shi-atex.com/research/patent.php ; https://www.shi-atex.com/service/radiation/index.php
+- https://compoundsemiconductor.net/article/124281/SiC_Enhancing_reliability_with_ion_implantation (text partly loaded)
+- https://eepower.com/technical-articles/fighting-bipolar-degradation-with-high-performance-sic-substrates/
+- https://www.wolfspeed.com/company/news-events/news/wolfspeed-introduces-industrys-first-commercially-available-10000v-silicon-carbide-power-mosfet/
+
+Abstract or search extract only:
+- Mitsubishi papers: https://www.scientific.net/KEM.1021.7 ; https://www.scientific.net/SSP.376.33
+- https://iopscience.iop.org/article/10.35848/1882-0786/acb585 (abstract)
+- Nissin / UT Austin: https://scholarworks.sjsu.edu/faculty_rsca/6515/ ; https://scholarworks.sjsu.edu/faculty_rsca/6719 (repository records marked withdrawn)
+- Side effects and mechanism: https://www.scientific.net/MSF.1190.1 ; https://www.scientific.net/MSF.1190.49
+- Buffer layers: https://doaj.org/article/74c7f98bbffa4936a660ce7e2ceb5b0a ; https://ieeexplore.ieee.org/document/8393699
+- https://www.mitsubishielectric.com/en/pr/2024/1112/?cid=rss ; https://monoist.itmedia.co.jp/mn/articles/2606/05/news066.html (garbled) ; https://www.giho.mitsubishielectric.co.jp/giho/pdf/2017/1707103.pdf
+- https://vde-verlag.de/proceedings-en/566262085.html ; https://www.vde-verlag.de/proceedings-en/566541201.html ; https://www.eejournal.com/industry_news/stmicroelectronics-and-soitec-cooperate-on-sic-substrate-manufacturing-technology/
+- https://www.iisb.fraunhofer.de/en/press_media/press_releases/pressearchiv/archiv_2026/BD-Hasan-ICSCRM-20261.html (cited by the critic)
+- Older patent art: https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12628394
