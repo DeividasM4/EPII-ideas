@@ -1,6 +1,6 @@
 # EPII-ideas
 
-Search for photonics / electronics research results that could realistically be implemented in industry by ~2030, stress-tested through an author-vs-critic debate and ranked in an evaluation matrix.
+Search for photonics / electronics research results that could realistically be implemented in industry within the 2030s, stress-tested through an author-vs-critic debate and ranked in an evaluation matrix.
 
 ## How it works
 

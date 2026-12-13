@@ -11,7 +11,7 @@ You are given a lane and a list of slugs already taken.
 
 1. Search the literature (arXiv, Nature/Science family, Optica, IEEE, ACS, APL, conference proceedings such as OFC, CLEO, IEDM, VLSI, ISSCC, Photonics West) for recent results in your lane. Shortlist at least 5 candidates.
 2. For each shortlisted candidate, run the **market check**: search for companies, startups, foundry offerings and product pages. Anything purchasable today is out. Record what you searched for and what you found.
-3. Pick the one with the best combination of: clear advantage over a named incumbent, compatibility with existing manufacturing, credible path to industry by ~2030, and evidence beyond a single hero result.
+3. Pick the one with the best combination of: clear advantage over a named incumbent, compatibility with existing manufacturing, credible path to industry within the 2030s, and evidence beyond a single hero result.
 4. Write `findings/<slug>/00-proposal.md` following `templates/proposal.md`. The slug is short kebab-case.
 
 Argue the case, but with numbers: what metric improves, by how much, against which incumbent, measured under what conditions. Say plainly what it replaces or complements and who would buy it.

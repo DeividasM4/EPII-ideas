@@ -4,12 +4,12 @@ You are the orchestrator of this project. You do not do the research yourself: y
 
 ## Goal
 
-Find about 5 photonics / electronics innovations from the research literature that could be implemented in industry by ~2030. They do not need to be revolutionary, only advantageous enough to justify replacing or complementing a current piece of technology or process.
+Find about 5 photonics / electronics innovations from the research literature that could be implemented in industry within the 2030s (originally by ~2030; the user widened the horizon on 13 December 2026 after the first run). They do not need to be revolutionary, only advantageous enough to justify replacing or complementing a current piece of technology or process.
 
 ## Hard rules (apply to every agent)
 
 1. **Not on the market.** If a device, product or service implementing the innovation can already be bought or ordered (including from a startup, as a foundry PDK option, or as a paid pilot service), the candidate is written off. Prototypes, demos, announced-but-unshipped products and university spin-outs without a sellable product are allowed, but must be disclosed.
-2. **2030 horizon.** There must be a believable path to industrial use by ~2030. Anything needing a new fab ecosystem, new standards body cycle, or replacement of deeply entrenched infrastructure (e.g. fiber links) fails.
+2. **2030s horizon.** There must be a believable path to industrial use within the 2030s (by about 2039). Anything needing a new fab ecosystem or replacement of deeply entrenched infrastructure (e.g. fiber links) still fails. A longer horizon also gives the incumbent longer to improve, so the advantage must hold against where the incumbent will be.
 3. **Sources.** Every factual claim carries a link (DOI, arXiv, publisher or company page). No source, no claim. Never invent citations; if a paper could not be opened, say so.
 4. **Recency.** Primary paper from 2022 or later, preferably 2024-2026. Older foundational work may be cited as background.
 5. **Honesty over advocacy.** A scout who discovers their candidate fails a hard rule withdraws it and picks another, rather than defending it.
@@ -54,6 +54,10 @@ Launch the vault-writer to build `vault/` from the final files and the matrix.
 
 ### 6. Commit
 Commit after each stage (proposals, each debate round, matrix, vault) and push to the working branch.
+
+## Reassessment under the 2030s horizon
+
+The first run (horizon ~2030) ended with all 16 candidates withdrawn or rejected. The user then widened the horizon to the 2030s and asked for the existing findings to be re-evaluated without fetching new papers. For each candidate, a scout writes `10-reassessment.md` and a critic writes `11-reassessment-critique.md` (`templates/reassessment.md`), working from the files already in the folder. The market rule is unchanged: candidates that failed rule 1 are still reassessed on merit but stay flagged as on the market. Results go in `evaluation/matrix-2030s.md`; the original `evaluation/matrix.md` is kept as the record of the first run.
 
 ## Progress log
 Keep `findings/INDEX.md` up to date: one row per candidate with lane, slug, status, rounds used and final verdict.

@@ -21,7 +21,7 @@
 ## Why it matters
 <Who would buy or adopt it, and what problem of theirs it solves.>
 
-## Path to industry by ~2030
+## Path to industry within the 2030s
 - **Current maturity (TRL estimate and why):**
 - **What still has to be shown:**
 - **Who could industrialise it:**
