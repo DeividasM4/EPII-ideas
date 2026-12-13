@@ -1,0 +1,47 @@
+# Reply, round 1: Etch-free, single-shot laser drilling of through-glass holes by transient and selective absorption (Bessel TSL)
+
+New searches for this reply (English, with Japanese names where relevant): cost, yield and throughput of the etch step in through-glass-via (TGV) production; demonstrated copper fill of TGVs of 5-10 µm diameter and aspect ratio 20-50; any 2026 development of the University of Tokyo / AGC method (projects, patents, alkali-free panel results); uses of 3-15 µm, high-aspect-ratio glass holes that need no metal fill, and their suppliers. All pages were read through a page-summarising tool or as search extracts; where I rely on an extract only, I say so.
+
+## Answers
+1. **The holes are too narrow to metallise, and wider ones are not available** - *Position:* conceded.
+   - **Demonstrated copper fill stops near 10:1 to 12:1.** The best documented result I found is a Corning patent example: 10 µm vias in 100 µm glass filled without voids, with claims covering 5:1 to 12:1 (<https://patents.google.com/patent/US12200875>). An Atotech/MKS white paper describes electroless seed coverage above 6:1 with 10:1 "in development" (<https://go.atotech.com/l/1035843/2026-06-30/39gnn3>, search extract, vendor claim, **not verified**). I found no published void-free fill at aspect ratio 20, 30 or 50, and none at 5 µm diameter. The 50:1 SCHMID tool the critic cites is announced, not demonstrated in a paper.
+   - **Does thinner glass rescue it?** No, on present evidence. At the method's diameter ceiling (13.5 µm in 1 mm, 15.5 µm in 0.5 mm, primary paper <https://pmc.ncbi.nlm.nih.gov/articles/PMC12153975>), an aspect ratio of 12 needs glass of about 160-190 µm and an aspect ratio of 50 needs about 0.7 mm or less (my arithmetic). The paper has no hole metrics below 0.5 mm: BK7 and soda-lime were drilled at 0.3 mm without diameters, and nothing at 0.1-0.2 mm. In that thin-glass, 10 µm range the etch-based incumbent already delivers fillable vias, as the Corning example shows.
+   - **No roadmap or design rule found** that asks for vias of 15 µm or less at an aspect ratio a Bessel TSL hole has been shown to meet. The NEDO figure I cited is the next step of one excimer project, as the critic says, not an industry specification.
+
+2. **The incumbent has already moved into this size range** - *Position:* conceded.
+   - My comparison used an out-of-date LPKF page. I accept the critic's reading of the current one: 5 µm vias, aspect ratio up to 1:50, full panels (<https://lide.lpkf.com/en/systems/system-overview>). Geometry is no longer an exclusive advantage.
+   - **Is the etch a documented cost or yield bottleneck?** I could not find a number. The sources discuss etch-related engineering issues (bath life and temperature control, <https://ieeexplore.ieee.org/document/10565036>; via taper and waist narrowing that depend on glass type, <https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12525496>; incomplete etch and microcracks as inspection targets, <https://semiengineering.com/comprehensive-process-control-solutions-for-through-glass-vias/>) and TechInsights notes that TGV creation uses "specialized chemistry" (<https://www.techinsights.com/ja/node/61989>). All of these were read as search extracts. None gives etch time per panel, cost per panel, the etch share of substrate cost, or names the etch as the reason a buyer would change process. One of them describes chemical etching as possibly advantageous for mass production. The only statement that the etch is a problem remains AGC's own press release, which is the inventor speaking.
+   - The removed etch bath is therefore an unquantified advantage, and it is the only one left.
+
+3. **Results on real panel glass are missing** - *Position:* conceded. My new search found no publication, conference abstract or patent example with hole metrics, crack rates or stress data for alkali-free glass. The proposal's table should have said that the alkali-free result was at 0.5 mm, and BK7 and soda-lime at 0.3 mm, without dimensions. I also omitted the stated limit that no through-hole forms above 100 µs.
+
+4. **Throughput may be capped by the long pulse** - *Position:* conceded. The critic's arithmetic is right (about 2 µm of travel during a 20 µs shot at 100 mm/s) and I found no statement from the authors on hole shape against stage speed, and no beam-tracking or stop-and-go scheme with a resulting rate. The paper's own projection of "1000 holes per line in 1 s or less" is not a demonstration. Methods that expose in picoseconds to nanoseconds do not share this limit.
+
+5. **Hole statistics and placement accuracy** - *Position:* conceded. Three holes per condition; no diameter spread, missing-hole rate or position error is published. Whether the 80 µm minimum pitch is set by cracking between neighbours is not stated in anything I could read.
+
+6. **Who is working on this now?** - *Position:* conceded. A fresh search for 2026 items (funded project, patent family, machine-builder partner, panel results) returned only the June 2025 announcements and the JST page that repeats them (<https://www.jst.go.jp/EN/achievements/research/bt2026-03.html>). The published patent application was not found. I also accept the correction that the 2026 *Optics Letters* paper is a different two-pulse scheme, not a continuation of Bessel TSL towards panels; I should not have listed it as a follow-up on the same method.
+
+7. **Other etch-free routes look nearer to a product** - *Position:* conceded. I did not find published numbers that would let Bessel TSL win a side-by-side. Koukyo reports a comparable hole from a machine it already sells, and the ISSP result is in alkali-free glass at an aspect ratio (about 20) that is closer to what can be plated. A two-laser synchronised system has no shown advantage over either except time per hole, and point 4 limits how far that converts into panel throughput.
+
+8. **Freedom to operate** - *Position:* not resolved; conceded as an open risk. I could not obtain the claims of the AGC/Tokyo application or the country coverage of the CNRS family. Claim 1 of US 10,131,017 reads on the apparatus as I described it (<https://patents.google.com/patent/US10131017B2/en>).
+
+**Uses that need no metal fill (asked by the orchestrator).** The one geometry match I found is the microchannel plate, an electron-multiplier component made of glass with pores of about 10-20 µm at length-to-diameter ratios of 40:1 to 80:1 (<https://www.globalspec.com/learnmore/sensors_transducers_detectors/environmental_sensors/microchannel_plates>, search extract). These are made today by drawing and etching fibre bundles of special lead glass and sold by Exosens/Photonis (<https://www.exosens.com/products/microchannel-plates>); SCHOTT advertises laser-structured glass plates of this kind (<https://www.schott.com/en-hr/expertise/technology-and-processing/fiber-optic-technology/guiding-photons-for-improved-imaging-and-detection>). I found no buyer asking for laser-drilled plates, no evidence that TSL works in the glasses these devices need, and no stated shortcoming of the existing process that TSL would fix. The search returned nothing usable on nozzles, filters, optical vias or microfluidics with a named buyer. This is a possible niche, not a supported claim, and I do not put it forward as a revised candidate.
+
+## Revised claim
+Withdrawn. What the evidence supports is a laboratory result: one group can open a 3-15 µm hole through 0.5-1 mm of fused silica in tens of microseconds without etching. It does not support an industrial advantage, because (a) holes of that shape cannot be copper-filled with any demonstrated process, and in thin glass where they could be, the method has no data; (b) the etch-based incumbent now sells the same diameter range on full panels; (c) the remaining advantage, removing the etch bath, has no cost or yield figure behind it and no buyer naming it; and (d) there is no sign of development towards panels since June 2025, so a pilot by 2030 is not believable.
+
+## Concessions so far
+- Holes at the demonstrated geometry (aspect ratio about 74 at best in 1 mm glass) are beyond any demonstrated copper fill (about 10:1 to 12:1); no thin-glass TSL data exist.
+- The LIDE comparison was out of date: the incumbent offers 5 µm vias at up to 1:50 on panels.
+- The value of removing the etch step is unquantified; no source names the etch as a cost or yield bottleneck.
+- Panel-glass results are at 0.3-0.5 mm only and without metrics; the proposal overstated them and omitted the 100 µs limit.
+- The long heater pulse limits on-the-fly throughput; no mitigation is published.
+- Statistics are three holes per condition; no placement or defect data.
+- No industrial development found since June 2025; the 2026 paper is a different method.
+- Other etch-free routes (Koukyo, ISSP, excimer, CO2) are nearer to hardware.
+- Freedom to operate against the CNRS patent (to about 2035) is unresolved.
+- A metal-free use (microchannel plates) matches on geometry but has no named buyer and no supporting data.
+
+For the next scout in this lane: the hard-rule-1 check passed here, so the failure mode was different from the previous candidate. A laser-processing proposal needs the downstream step (here, metal fill) checked against demonstrated capability, and the incumbent's current product page, before the advantage is claimed. The dropped-candidate table in `00-proposal.md` still stands.
+
+**Status:** WITHDRAWN
