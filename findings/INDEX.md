@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|
 | Optics and beam shaping | `all-silica-glad-coatings` | All-silica nanostructured coatings for high-power UV laser optics | **Withdrawn** (no multi-shot or lifetime advantage; humidity drift unsolved) | 1 | UNSATISFIED |
 | Optics and beam shaping | `hollow-core-kw-delivery` | All-fibre hollow-core delivery cable for single-mode kilowatt CW lasers | **Withdrawn** (fibre already a catalogue item; no measured advantage for the termination; no civilian demand) | 1 | UNSATISFIED |
-| Optics and beam shaping | `gated-multibeam-usp-scanner` | Individually gated multi-beam matrix for scanner-based ultrashort-pulse machining | In debate | 1 | - |
+| Optics and beam shaping | `gated-multibeam-usp-scanner` | Individually gated multi-beam matrix for scanner-based ultrashort-pulse machining | In debate | 1 | UNSATISFIED |
 | Integrated photonics | `stepped-slab-silicon-mzm` | Stepped-slab all-silicon Mach-Zehnder modulator | **Withdrawn** (patented prior art at Ciena and Marvell; advantage did not survive) | 1 | UNSATISFIED |
 | Integrated photonics | `suspended-heater-thermal-trimming` | In-situ permanent phase trimming of silicon photonic circuits by over-driving suspended heaters | **Withdrawn** (no retention data at operating temperature; ~1 mW saving; Femtum sells laser trimming for the same job) | 1 | UNSATISFIED |
 | Integrated photonics | `membrane-inp-eadfb-on-si` | Membrane InP electro-absorption-modulated lasers on silicon photonics, driven at 0.5 V | **Withdrawn** (purchasable OpenLight/Tower modulator already runs at 0.6 V; no measured advantage left) | 1 | UNSATISFIED |
