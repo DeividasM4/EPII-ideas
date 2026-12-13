@@ -20,3 +20,9 @@ Search for photonics / electronics research results that could realistically be 
 | `findings/<slug>/` | One folder per candidate: proposal, debate rounds, final summary |
 | `evaluation/` | Scoring criteria and the final matrix |
 | `vault/` | Compact Obsidian vault (open this folder as a vault) |
+
+## Status (13 December 2026)
+
+16 candidates were proposed and debated across five lanes. **None passed**: each was withdrawn by its scout or rejected by its critic. See `findings/INDEX.md` for the reason in each case and `evaluation/matrix.md` for the ranking of near-misses. The closest was the SiC proton/helium implant (3.71 / 5), which failed only because a paid service for it launched two weeks before the debate.
+
+Open `vault/` in Obsidian and start at `Home.md` for the compact version with a linked glossary.
