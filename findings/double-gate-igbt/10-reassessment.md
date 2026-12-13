@@ -1,0 +1,63 @@
+# Reassessment under the 2030s horizon: Double-gate silicon IGBTs with a separately timed control gate
+
+- **Slug:** `double-gate-igbt` | **First-run outcome:** REJECTED by the critic in round 2 on hard rule 2 (no believable path to industrial use by ~2030). Hard rule 1 was passed: nothing with two gates is for sale or sampling.
+
+Worked only from the files in this folder. No new sources and no new claims.
+
+## Claim under the wider horizon
+High-voltage (4.5-6.5 kV) silicon IGBT / IEGT chips with a second, separately timed gate, in press-packs or modules for modular multilevel converters (HVDC and STATCOM), introduced with a new chip generation designed for very low on-state voltage: samples in the early 2030s, converter trials in the mid-2030s, first fielded valves in the second half of the decade. Drives and traction stay out of the claim. The double gate is the second step after single-gate desaturation drive, as conceded in the first run; the wider horizon is what gives a second step time to arrive.
+
+## Objections from the first run
+| Objection | Does a 2030s horizon answer it? (yes / partly / no) | Why |
+|---|---|---|
+| Fielded use in HVDC by 2030 not believable; samples by 2030 need a commitment by about 2028 | yes | This is the ground of the rejection and it is purely time. The critic's own wording ties it to the date: "a second step that follows a first step not yet taken does not arrive by 2030". A commitment as late as about 2031 still leaves time for samples and HVDC design-in before 2039. The one precedent in the folder, Infineon's RCDC, took about a year from paper to engineering samples once a company committed ([EE Power](https://eepower.com/new-industry-products/igbt-and-diode-on-single-chip-deliver-enhanced-reliability/)). |
+| The single-gate desaturation pulse takes the market first (31% against 48% turn-off saving on the same 1.2 kV chips, no new chip or housing, [PCIM 2025 abstract](https://www.tib.eu/en/search/id/vde:566541106)) | partly | The critic answered this "for the 2030 horizon, yes". Over thirteen years the first step can be taken and a second can follow, so sequencing stops being fatal. The underlying question does not go away: once the single-gate pulse has taken 31 points, the second gate must pay for a new chip, a second gate contact and a two-output driver with the remaining difference, and the scout found no source giving a buyer's reason to do so. |
+| Base reverse-conducting chip is not a product and needed a new backside structure for short-circuit capability ([ISPSD 2024](https://toshiba.semicon-storage.com/content/dam/toshiba-ss-v3/master/en/company/technical-review/pdf/ISPSD2024_Gejosan.pdf)) | yes | Chip qualification is a matter of years, and Toshiba's ISPSD 2026 title on short-circuit protection in double-gate IGBTs shows the fault case being worked on ([contents](https://www.proceedings.com/content/085/085857webtoc.pdf), title only). |
+| No qualified two-output driver; fail-safe behaviour undocumented; valve makers own the gate unit and its safety case | partly | A university showed a double-gate driver with 6.5 kV isolation in 2026 ([PCIM 2026 contents](https://www.proceedings.com/content/086/086051webtoc.pdf), title only). Time allows a product to follow, but no driver maker or converter maker is involved, and that is about ownership, not the calendar. |
+| No company has committed; Toshiba's 2022 aim of commercialisation "in and beyond 2025" not visibly met; its 2026 launches are single-gate; demonstrated since 2017 without a product | partly | More years give more chances for a commitment and research is alive at Toshiba (2026). But nine years of demonstrations without an owner is a fact about demand that extra years do not explain, and the critic read it that way. |
+| Turn-off saving never shown at equal dV/dt; Toshiba's own 1200 V paper says it comes from higher dV/dt, vanishes at high gate resistance and becomes a penalty below the single-gate ceiling ([JJAP 2021](https://toshiba.semicon-storage.com/content/dam/toshiba-ss-v3/master/en/company/technical-review/pdf/JJAP_SBBD02_en.pdf)); Mitsubishi's 26% "at fixed dV/dt" unverified | no | Nothing to do with time. It is the reason drives and traction were removed, and they stay removed. For modular multilevel converters the scout argued higher dV/dt is usable; the critic called that reasonable but unsourced. Still unsourced. |
+| System-level value unquantified; from switching loss alone a low single-digit share of HVDC valve loss; benefit would have to be taken as lower on-state voltage, which no source quantifies for a double-gate device | no | Nothing to do with time. The only loss calculation for a modular multilevel converter in the folder (up to 70% lower switching loss, up to twice the output power, [PCIM 2025 record](https://www.tib.eu/en/search/id/vde:566541125)) is a TCAD simulation of desaturation control in general, which supports the single-gate rival as much as this candidate. |
+| "No increase in conduction loss" and turn-on gain did not survive (conduction loss rises during the control-gate lead time; 50% turn-on figure needed a third gate) | no | Not time-dependent. Concessions stand. |
+| Evidence at realistic power is one press-pack prototype from one company, abstract only; temperature, on-state voltage, device count unknown | partly | Time allows more data; the folder has none beyond 2024 at kiloampere level. |
+
+## What has to happen, and by when
+| Milestone | Needed by | Who could do it | Evidence in folder that it is under way |
+|---|---|---|---|
+| Equal-dV/dt comparison, or a valve maker's statement of the dV/dt a submodule accepts | 2028 | Toshiba, Mitsubishi Electric, University of Rostock | None obtained. The two documents that might contain it (PCIM 2024 full text, Mitsubishi ISPSD 2024 abstract) were not opened by either side. |
+| Loss budget for one submodule with a double-gate chip designed for low on-state voltage, against the same chip with single-gate desaturation drive | 2028-2029 | Rostock group; a device maker with a valve maker | Simulation for desaturation control in general exists (PCIM 2025); nothing specific to a second gate. Toshiba's 2026 title on multi-gate control for conduction loss may concern the excluded back-gate variant (critic's inference). |
+| Single-gate desaturation drive adopted in a high-voltage converter (the "first step") | about 2030 | Driver makers; Infineon described such a driver for its RCDC in 2016 ([EE Power](https://eepower.com/technical-articles/control-method-for-a-reverse-conducting-igbt/)) | A single-gate active-clamping driver in a 2026 Rostock dissertation ([abstract](https://www.ief.uni-rostock.de/storages/uni-rostock/Alle_IEF/IEF/News/2026/Abstract_Vishwas_Acharya_Nayampalli.pdf)). No product use found. |
+| A device maker commits to a double-gate chip and housing | about 2031 | Toshiba, Mitsubishi Electric, Infineon, Minebea, Hitachi Energy | None. Research papers at Toshiba (2026) and Infineon (2025, on hybrid Si/SiC switches). |
+| Qualified reverse-conducting chip, press-pack or module with second gate contact, two-output driver with defined fail-safe behaviour; samples | 2032-2033 | The committed maker plus a driver supplier | University driver poster (2026); Toshiba short-circuit paper (2026) |
+| Converter-level trial in a submodule; design-in for a project | 2034-2036 | Valve makers (Toshiba Energy Systems, TMEIC, Hitachi Energy, Siemens Energy were named by the critic as absent) | None |
+| First fielded valves | 2037-2039 | Same | None |
+
+The dates work. The first two rows cost little, need no company commitment, and decide whether the rest is worth doing.
+
+## What the longer horizon makes worse
+- **SiC climbs into the voltage class.** In 2026 the folder records 3.3 kV SiC modules in production and a 6.5 kV SiC die sampling at 55 A with no module, on a roadmap that names 10 kV ([NoMIS Power](https://www.powersystemsdesign.com/articles/nomis-power-demonstrates-6-5-kv-sic-mosfet-advancing-a-high-voltage-roadmap-to-10-kv-and-20-kv-sic-igbts/97/23851)). The scout found no SiC press-pack at kiloampere ratings, which is why HVDC was the remaining niche. A product arriving in the late 2030s gives SiC ten more years to reach that niche than a product arriving in 2030 would have.
+- **The single-gate route gets better and cheaper first.** It runs on qualified chips and housings and only needs a driver. By the time a double-gate chip is qualified, the comparison will be against a tuned single-gate desaturation drive, not against today's plain single-gate device, so the increment to be paid for is the 48-against-31 difference at most, measured so far only at 1.2 kV.
+- **Silicon roadmap risk.** The Rohm / Toshiba / Mitsubishi Electric integration talks ([EE Times Japan](https://eetimes.itmedia.co.jp/ee/articles/2603/27/news118.html)) could reshuffle or cancel high-voltage silicon programmes; the proposal noted this cuts both ways.
+- **Slow-switching application.** The claim's only remaining application is the one where switching loss is the minor term. That does not change with time.
+
+## Market rule
+Unchanged, and passed. Scout and critic, over two rounds, found no double-gate IGBT, module, press-pack or matching driver orderable or sampling; the newest 4.5 / 6.5 kV driver on the market (10 December 2026) is single-channel ([EE Journal](https://www.eejournal.com/industry_news/power-integrations-launches-first-compact-plug-and-play-gate-driver-for-high-voltage-railway-applications/)). Disclosed: full-size prototype at Toshiba (2024); gap noted in the first run that neither side saw Toshiba's complete parametric list.
+
+## Changes to the matrix inputs
+| Criterion | First-run evidence | Under the 2030s horizon |
+|---|---|---|
+| 1. Improvement / usefulness | Turn-off -30%, total switching loss -16% in one press-pack prototype; saving tied to higher dV/dt; net HVDC valve saving low single digits from switching loss | Unchanged. The relevant comparison becomes double gate against single-gate desaturation drive, which narrows the increment |
+| 2. Replacement difficulty | New chip, second gate contact, two-output driver, new protection logic; "system change, not a drop-in" | Unchanged in kind; the long design-in of HVDC equipment now fits in the horizon |
+| 3. Time to industry | No commitment; samples and trials at best by 2030; fielded use by 2030 conceded as not believable | Main change. Samples in the early 2030s and fielded use in the late 2030s are feasible if a maker commits by about 2031; no commitment exists |
+| 4. Development cost | Same silicon process in kind; new RC chip, housing and driver to qualify; no cost figure | Unchanged |
+| 5. Unit price at volume | no evidence in folder | no evidence in folder |
+| 6. Manufacturability | Standard trench IGBT steps plus second gate pad and runner; backside redesign needed | Unchanged; time removes the redesign as an obstacle |
+| 7. Evidence quality | One kiloampere prototype, abstract only; 1.2 kV chips elsewhere; no reliability or converter data | Unchanged |
+| 8. Incumbent's own roadmap | Single-gate desaturation pulse gives 31% on existing chips; 3.3 kV SiC in production, 6.5 kV SiC die sampling; no kiloampere SiC press-pack found | Worse. Both the single-gate route and high-voltage SiC gain more from the extra years than the candidate does |
+| 9. Market size and pull | HVDC and STATCOM valve makers named; no customer statement or market figure | Unchanged |
+| 10. Open space | Nobody industrialising; shown since 2017 without a product, read by the critic as lack of an owner | Unchanged |
+| 11. Supply chain and regulation | Silicon, existing lines; long design-in; basic patent expired | Unchanged; long design-in is no longer disqualifying |
+
+## Summary
+The rejection was on time, and on time alone the candidate now passes: a known device structure on existing silicon lines, with live research at two or three makers, has a believable route to HVDC valves by the late 2030s. What the wider horizon does not supply is a reason to take that route. The saving has never been shown at equal dV/dt, its worth in a slow-switching valve is a low single-digit percentage unless a lower on-state voltage is also delivered, a cheaper single-gate method collects most of the gain first, and nobody has claimed ownership in nine years. It stands as a narrow, second-step candidate with a weak advantage score, not as a strong one.
+
+**Status:** STANDS-NARROWED (HVDC / STATCOM submodules only, as a second step after single-gate desaturation drive, fielded late 2030s; net advantage still unquantified)
