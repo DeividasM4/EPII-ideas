@@ -28,3 +28,5 @@ Search for photonics / electronics research results that could realistically be 
 **Re-evaluation (horizon widened to the 2030s, same findings, no new papers):** `evaluation/matrix-2030s.md`. One candidate is plausible and not on the market (membrane InP laser-modulator, narrowed, 2.45 / 5); three are plausible on merit but already purchasable (SiC proton/helium implant 3.71, perovskite X-ray panels 3.08, hollow-core kW delivery 3.00); eight are doubtful and four not plausible. No candidate meets the full standard.
 
 `findings/INDEX.md` lists every candidate with both outcomes. Open `vault/` in Obsidian and start at `Home.md` for the compact version with a linked glossary.
+
+**Follow-up (same day):** the market rule was relaxed (written off only if sold for production use) and the SiC implant was debated in full: the critic was satisfied after three rounds on a narrowed claim, score 3.34 / 5 (addendum in `evaluation/matrix-2030s.md`). Shareable PDF briefs for the two findings taken further are in `briefs/`: `membrane-inp-laser-modulator.pdf` and `sic-proton-implant.pdf` (HTML sources and render script in `briefs/src/`). No further scouting is planned.

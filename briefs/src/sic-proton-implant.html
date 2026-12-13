@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Proton-implanted recombination layer in SiC wafers: technology watch brief</title>
+<meta name="brief-footer" content="Proton-implanted recombination layer in SiC wafers · technology watch brief · 13 December 2026 · not a recommendation">
+<style>
+  :root {
+    --ink: #1b2126;
+    --muted: #5b6570;
+    --rule: #c9ced3;
+    --soft: #f3f5f6;
+    --accent: #0b5c6b;
+    --accent-mid: #6fa3ad;
+    --accent-tint: #e3eef0;
+  }
+  @page { size: A4; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, "Liberation Sans", sans-serif;
+    font-size: 8.2pt;
+    line-height: 1.35;
+    color: var(--ink);
+  }
+  @media screen {
+    body { max-width: 178mm; margin: 12mm auto; }
+  }
+  h1 { font-size: 19pt; line-height: 1.15; margin: 0 0 2mm; letter-spacing: -0.2pt; }
+  h2 {
+    font-size: 10.6pt; margin: 3.4mm 0 1.3mm; padding-top: 1.1mm;
+    border-top: 1.4pt solid var(--accent); color: var(--accent);
+    break-after: avoid; page-break-after: avoid;
+  }
+  h3 { font-size: 9.3pt; margin: 3mm 0 1mm; break-after: avoid; }
+  p { margin: 0 0 1.7mm; orphans: 3; widows: 3; }
+  ul { margin: 0 0 2mm; padding-left: 4.2mm; }
+  li { margin-bottom: 0.9mm; }
+  a { color: var(--accent); text-decoration: none; overflow-wrap: anywhere; }
+  sup.r { font-size: 6.6pt; line-height: 0; color: var(--accent); font-weight: 600; }
+  sup.r a { text-decoration: none; }
+  .kicker { font-size: 7.6pt; letter-spacing: 0.9pt; text-transform: uppercase; color: var(--muted); margin-bottom: 1.5mm; }
+  .sub { font-size: 10.3pt; color: var(--muted); margin: 0 0 3.5mm; }
+  .status {
+    border: 1pt solid var(--accent); border-left-width: 4pt; background: var(--accent-tint);
+    padding: 2.4mm 3.2mm; margin: 0 0 3.5mm; font-size: 9.4pt;
+  }
+  .status b.lab { text-transform: uppercase; letter-spacing: 0.6pt; font-size: 7.8pt; color: var(--accent); display: block; margin-bottom: 0.6mm; }
+  .summary p { font-size: 9.1pt; line-height: 1.4; }
+  .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2.5mm; margin: 2.5mm 0 0; }
+  .fact { border-top: 1pt solid var(--rule); padding-top: 1.4mm; }
+  .fact .n { font-size: 13pt; font-weight: 650; line-height: 1.1; }
+  .fact .l { font-size: 7.7pt; color: var(--muted); line-height: 1.3; margin-top: 0.6mm; }
+  table { border-collapse: collapse; width: 100%; margin: 1mm 0 2mm; font-size: 7.45pt; line-height: 1.27; }
+  th, td { text-align: left; vertical-align: top; padding: 0.9mm 1.5mm; border-bottom: 0.5pt solid var(--rule); }
+  thead th { background: var(--soft); border-bottom: 1pt solid var(--ink); font-size: 7.8pt; font-weight: 650; }
+  thead { display: table-header-group; }
+  tr { break-inside: avoid; page-break-inside: avoid; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .tag { font-size: 7.1pt; color: var(--muted); }
+  figure { margin: 1.5mm 0 2mm; break-inside: avoid; page-break-inside: avoid; }
+  figcaption { font-size: 7.3pt; color: var(--muted); margin-top: 1mm; }
+  svg { display: block; width: 100%; height: auto; }
+  figure.f1 svg { width: 66%; margin: 0 auto; }
+  svg text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, "Liberation Sans", sans-serif; fill: var(--ink); }
+  .keep { break-inside: avoid; page-break-inside: avoid; }
+  .twocol th { width: 50%; }
+  .twocol td ul { margin: 0; }
+  .sc { display: flex; align-items: center; gap: 2mm; }
+  .sc b { width: 6.5mm; flex: none; }
+  .bar { display: block; height: 2.3mm; width: 22mm; background: #e6e9ec; border-radius: 1mm; flex: none; }
+  .bar i { display: block; height: 100%; background: var(--accent); border-radius: 1mm; }
+  tr.total td { border-top: 1pt solid var(--ink); border-bottom: none; font-weight: 650; }
+  .box { border: 0.6pt solid var(--rule); background: var(--soft); padding: 2mm 3mm; margin: 2mm 0 2.5mm; }
+  .box h3 { margin-top: 0; color: var(--accent); }
+  dl.gloss { margin: 0; columns: 4; column-gap: 4.5mm; font-size: 7.1pt; line-height: 1.3; }
+  dl.gloss div { break-inside: avoid; margin-bottom: 0.9mm; }
+  dl.gloss dt { font-weight: 650; display: inline; }
+  dl.gloss dd { display: inline; margin: 0; }
+  ol.src { font-size: 6.4pt; line-height: 1.23; padding-left: 4.5mm; margin: 0; columns: 3; column-gap: 8mm; }
+  ol.src li { margin-bottom: 0.7mm; break-inside: avoid; }
+  .note { font-size: 7.6pt; color: var(--muted); }
+  .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm; margin: 1.5mm 0 0; }
+  .duo .box { margin: 0; font-size: 7.6pt; line-height: 1.3; padding: 1.6mm 2.6mm; }
+  .duo ul { margin: 0; padding-left: 3.4mm; }
+  .duo li { margin-bottom: 0.6mm; }
+  .duo h3 { margin-bottom: 0.8mm; }
+  h1 { font-size: 18pt; }
+  dl.gloss.inl { columns: 1; font-size: 7.3pt; }
+  dl.gloss.inl div { display: inline; margin: 0; }
+  dl.gloss.inl div::after { content: '  '; white-space: pre; }
+</style>
+</head>
+<body>
+
+<!-- ============ 1. Title, status, summary ============ -->
+<div class="kicker">Technology watch brief · power electronics · 13 December 2026</div>
+<h1>A proton-implanted recombination layer in SiC wafers</h1>
+<p class="sub">One extra implant on the silicon carbide (SiC) wafer, meant to stop power MOSFETs degrading in use.</p>
+
+<div class="status">
+  <b class="lab">Status: credible near-term technique with open questions, not a recommendation</b>
+  The only one of 16 candidates whose adversarial review ended with the critic <b>satisfied</b>, after three rounds, and only on a <b>narrowed claim</b>: production use by at least one maker (Mitsubishi Electric) in 750 / 1200&nbsp;V automotive trench MOSFETs during the 2030s. Weighted score <b>3.34 / 5</b>, just under the project's 3.5 threshold.
+</div>
+
+<div class="summary">
+<p>Researchers in Nagoya and the irradiation company SHI-ATEX showed from 2022 that implanting protons at about 1&nbsp;MeV into a SiC wafer suppresses the defect growth behind "bipolar degradation".<sup class="r"><a href="#s6">6</a></sup> Mitsubishi Electric has since added such a layer, alongside its existing buffer layer, to automotive trench MOSFET chips that are at sample stage; in its own test of about 4,000 chips the share that degraded fell to about 3%, roughly a quarter of the unimplanted value, but the make-up of the comparison chips is not public.<sup class="r"><a href="#s1">1</a>,<a href="#s2">2</a></sup> The claim that it would become standard across makers was withdrawn. Whether the step beats simply making the buffer layer heavier, how it behaves over years, and what it costs are all open.</p>
+</div>
+
+<div class="duo">
+  <div class="box">
+    <h3>Disclosed: what can already be bought or sampled</h3>
+    <ul>
+      <li><b>Paid verification service.</b> On 30&nbsp;November 2026 Tokyo Electron Device, SHI-ATEX and ITES launched the "Zero SSF contract platform service": a customer's wafers are proton-implanted, stressed with UV light and mapped, and a report comes back. Paid; no price, wafer size, volume or customer published; no statement about processing production wafers.<sup class="r"><a href="#s8">8</a>,<a href="#s9">9</a></sup> SHI has advertised the implant among its irradiation services since at least February 2026.<sup class="r"><a href="#s10">10</a></sup></li>
+      <li><b>Engineering samples.</b> Mitsubishi Electric announced sample shipments of automotive trench SiC-MOSFET chips for November 2024, January 2026 and June 2026. No release names protons; the product table marks every such chip "under development".<sup class="r"><a href="#s12">12</a>,<a href="#s13">13</a>,<a href="#s14">14</a>,<a href="#s15">15</a></sup></li>
+      <li><b>Why it is still a candidate.</b> First rejected because the paid service existed. The project's market rule was then relaxed (13&nbsp;December 2026): a candidate is written off only if sold for <i>production</i> use. Silent use inside parts already shipping cannot be excluded.</li>
+    </ul>
+  </div>
+  <div class="box">
+    <h3>The critic's three unresolved risks, and the patent</h3>
+    <ul>
+      <li><b>Advantage over the incumbent is undemonstrated.</b> The only large test has an unspecified control; no comparison with a heavier buffer layer exists.</li>
+      <li><b>Single sponsor.</b> One maker, and it is not shown that its next chip generation keeps the step. If Mitsubishi drops it, the review found no other industrial path.</li>
+      <li><b>Narrow window.</b> The day those chips ship in volume the technique is simply on the market: the least novel kind of finding.</li>
+      <li><b>Single licensor to about 2042.</b> SHI-ATEX alone owns the patent (granted in Japan, expiry anticipated 29&nbsp;July 2042). Whether Mitsubishi holds a licence is not public.<sup class="r"><a href="#s7">7</a></sup></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============ 2. What it is ============ -->
+<h2>What it is and how it works</h2>
+<p>Every SiC MOSFET contains a <b>body diode</b>, a built-in p-n junction that conducts whenever current flows in reverse, for example during the dead time of an inverter. While it conducts, positive charge carriers (holes) are injected into the crystal and recombine with electrons. If that happens at a <b>basal plane dislocation</b> (a line defect lying in the wafer plane, inherited from the substrate), the released energy lets the defect spread into a <b>stacking fault</b>, a planar defect. Stacking faults raise the on-resistance and forward voltage. This slow drift is called <b>bipolar degradation</b>; it is hard to detect at the start of life, so it costs yield and screening time.<sup class="r"><a href="#s5">5</a></sup></p>
+<p>Devices are built in a layer grown on the substrate by <b>epitaxy</b>. The established countermeasure is a <b>buffer layer</b>, also called a recombination-enhancing layer: a heavily doped epitaxial layer just above the substrate in which injected holes recombine before they reach the dislocations. The technique here adds a second such barrier by <b>MeV implantation</b>: after epitaxy and before any device processing, the whole wafer is implanted, without a mask, with protons at about 1&nbsp;MeV (dose 10<sup>12</sup> to 10<sup>14</sup>&nbsp;cm<sup>-2</sup>), so that they stop near the boundary between a 10&nbsp;µm epitaxial layer and the substrate. The high-temperature anneal the process already contains (1600&nbsp;°C class) then repairs most of the damage. What remains acts as a carrier-recombination, or "lifetime-killer", layer.<sup class="r"><a href="#s1">1</a>,<a href="#s5">5</a>,<a href="#s6">6</a></sup> The first industrial use is in a <b>trench MOSFET</b>, whose gate sits in etched trenches, giving dense cells.</p>
+
+<figure class="f1">
+<svg viewBox="0 3 700 240" role="img" aria-label="Schematic wafer cross-sections with a buffer layer only and with an added proton-implanted recombination layer">
+  <defs>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="5" height="5" fill="#e3eef0"/><line x1="0" y1="0" x2="0" y2="5" stroke="#6fa3ad" stroke-width="1.6"/>
+    </pattern>
+    <marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1b2126"/></marker>
+  </defs>
+
+  <!-- ===== Left: buffer only ===== -->
+  <text x="165" y="13" text-anchor="middle" font-size="11.5" font-weight="650">Buffer layer only</text>
+  <text x="165" y="26" text-anchor="middle" font-size="9.5" style="fill:#5b6570">some holes get through and feed a dislocation</text>
+  <!-- device region -->
+  <rect x="40" y="36" width="250" height="24" fill="#1b2126"/>
+  <text x="165" y="52" text-anchor="middle" font-size="9.5" style="fill:#fff">device cells with body diode (p-type)</text>
+  <!-- drift -->
+  <rect x="40" y="60" width="250" height="100" fill="#f3f5f6" stroke="#c9ced3"/>
+  <!-- buffer -->
+  <rect x="40" y="160" width="250" height="18" fill="url(#hatch)" stroke="#6fa3ad"/>
+  <!-- substrate -->
+  <rect x="40" y="178" width="250" height="44" fill="#c9ced3"/>
+  <!-- BPD in substrate -->
+  <line x1="150" y1="204" x2="232" y2="190" stroke="#1b2126" stroke-width="1.6"/>
+  <!-- stacking fault expanding upward -->
+  <polygon points="232,190 214,66 274,66" fill="#0b5c6b" opacity="0.28"/>
+  <line x1="232" y1="190" x2="214" y2="66" stroke="#0b5c6b" stroke-width="1"/>
+  <line x1="232" y1="190" x2="274" y2="66" stroke="#0b5c6b" stroke-width="1"/>
+  <!-- holes -->
+  <g stroke="#1b2126" stroke-width="1.1">
+    <line x1="105" y1="66" x2="105" y2="160" marker-end="url(#ah)"/>
+    <line x1="135" y1="66" x2="135" y2="160" marker-end="url(#ah)"/>
+    <line x1="185" y1="66" x2="197" y2="190" marker-end="url(#ah)"/>
+  </g>
+  <g fill="#fff" stroke="#1b2126" stroke-width="1.1"><circle cx="105" cy="72" r="4.5"/><circle cx="135" cy="72" r="4.5"/><circle cx="185" cy="72" r="4.5"/></g>
+  <g font-size="12" font-weight="650" text-anchor="middle"><text x="105" y="173">×</text><text x="135" y="173">×</text></g>
+  <!-- labels -->
+  <text x="46" y="76" font-size="9.5">holes</text>
+  <text x="46" y="120" font-size="9.5">drift layer</text>
+  <text x="46" y="132" font-size="9.5">(epitaxial)</text>
+  <text x="294" y="100" font-size="9.5" font-weight="650">stacking</text>
+  <text x="294" y="112" font-size="9.5" font-weight="650">fault grows</text>
+  <text x="294" y="173" font-size="9.5">buffer</text>
+  <text x="46" y="216" font-size="9.5">substrate</text>
+  <text x="140" y="216" font-size="9.5">basal plane dislocation</text>
+  <text x="165" y="238" text-anchor="middle" font-size="9.5" style="fill:#5b6570">× = hole recombines harmlessly</text>
+
+  <line x1="350" y1="6" x2="350" y2="244" stroke="#c9ced3" stroke-dasharray="2 3"/>
+
+  <!-- ===== Right: buffer + implanted layer ===== -->
+  <text x="525" y="13" text-anchor="middle" font-size="11.5" font-weight="650">Buffer plus proton-implanted layer</text>
+  <text x="525" y="26" text-anchor="middle" font-size="9.5" style="fill:#5b6570">intended effect: holes recombine before the substrate</text>
+  <rect x="400" y="36" width="250" height="24" fill="#1b2126"/>
+  <text x="525" y="52" text-anchor="middle" font-size="9.5" style="fill:#fff">device cells with body diode (p-type)</text>
+  <rect x="400" y="60" width="250" height="100" fill="#f3f5f6" stroke="#c9ced3"/>
+  <!-- implanted layer -->
+  <rect x="400" y="142" width="250" height="18" fill="#0b5c6b"/>
+  <rect x="400" y="160" width="250" height="18" fill="url(#hatch)" stroke="#6fa3ad"/>
+  <rect x="400" y="178" width="250" height="44" fill="#c9ced3"/>
+  <line x1="510" y1="204" x2="592" y2="190" stroke="#1b2126" stroke-width="1.6"/>
+  <g stroke="#1b2126" stroke-width="1.1">
+    <line x1="465" y1="66" x2="465" y2="141" marker-end="url(#ah)"/>
+    <line x1="495" y1="66" x2="495" y2="141" marker-end="url(#ah)"/>
+    <line x1="545" y1="66" x2="545" y2="141" marker-end="url(#ah)"/>
+  </g>
+  <g fill="#fff" stroke="#1b2126" stroke-width="1.1"><circle cx="465" cy="72" r="4.5"/><circle cx="495" cy="72" r="4.5"/><circle cx="545" cy="72" r="4.5"/></g>
+  <g font-size="12" font-weight="650" text-anchor="middle" style="fill:#fff"><text x="465" y="155" style="fill:#fff">×</text><text x="495" y="155" style="fill:#fff">×</text><text x="545" y="155" style="fill:#fff">×</text></g>
+  <!-- defect near top, out of reach -->
+  <line x1="584" y1="70" x2="626" y2="64" stroke="#1b2126" stroke-width="1.6"/>
+  <text x="605" y="84" font-size="9" text-anchor="middle">defects formed</text>
+  <text x="605" y="95" font-size="9" text-anchor="middle">here are out</text>
+  <text x="605" y="106" font-size="9" text-anchor="middle">of its reach</text>
+  <text x="406" y="120" font-size="9.5">drift layer</text>
+  <text x="654" y="149" font-size="9.5" font-weight="650">implanted</text>
+  <text x="654" y="160" font-size="9.5" font-weight="650">layer</text>
+  <text x="654" y="174" font-size="9.5">buffer</text>
+  <text x="406" y="216" font-size="9.5">substrate</text>
+  <text x="500" y="216" font-size="9.5">dislocation stays dormant</text>
+  <text x="525" y="238" text-anchor="middle" font-size="9.5" style="fill:#5b6570">one blanket implant after epitaxy, before device processing</text>
+</svg>
+<figcaption><b>Figure 1.</b> Original schematic drawn for this brief from text descriptions in the review files; illustrative, not to scale, not a reproduction of any published drawing. The right panel shows the intended effect, not a measured one: about 3% of implanted chips still degraded in the maker's test.</figcaption>
+</figure>
+
+<!-- ============ 3. Why it matters ============ -->
+<h2>Why it matters</h2>
+<p>The buyers are SiC MOSFET makers. Bipolar degradation forces them to buy low-defect substrates and grow thick buffer layers, to run current-stress screening on finished chips, or to spend chip area on a Schottky diode embedded in each cell so that the body diode never turns on. The proton step is attractive because it is additive: one maskless implant on the incoming wafer, no change to the device design, on equipment that exists (a commercial line handles protons and helium at 260 to 2400&nbsp;keV on 6, 8 and 12-inch wafers).<sup class="r"><a href="#s11">11</a></sup> Mitsubishi reports a second benefit, a smaller and softer reverse recovery when the diode switches off, which a buffer layer is not reported to give.<sup class="r"><a href="#s1">1</a>,<a href="#s2">2</a></sup></p>
+<p><b>Cautions.</b> The industry already ships parts it calls reliable using buffers, screening and embedded Schottky diodes. For hole recombination alone, a heavier buffer, grown in a step the wafer already has and needing no outside vendor or licence, is a real substitute. About 3% of implanted chips still degraded in a two-minute test, so screening presumably stays, and the saving is unquantified. Other routes exist too: Soitec's SmartSiC bonded substrate reports no visible bipolar degradation in 1200&nbsp;V PiN diodes after 600&nbsp;s at 2250&nbsp;A/cm<sup>2</sup> (record cited by the critic),<sup class="r"><a href="#s20">20</a></sup> and Wolfspeed reports none at 10&nbsp;kV by an unstated method.<sup class="r"><a href="#s21">21</a></sup></p>
+
+<!-- ============ 4. Key numbers ============ -->
+<h2>Key numbers</h2>
+<p class="note">Product: Mitsubishi's 4th-generation automotive trench chips, 1200&nbsp;V / 8.9&nbsp;mΩ and 750&nbsp;V / 6.4&nbsp;mΩ, 5&nbsp;mm × 5&nbsp;mm, "under development, to be released to the market in sequence".<sup class="r"><a href="#s1">1</a></sup> The two Mitsubishi papers behind the main result<sup class="r"><a href="#s3">3</a>,<a href="#s4">4</a></sup> were opened by nobody in the review; figures come from a Mitsubishi-authored trade article and the company journal.</p>
+<table>
+  <thead>
+    <tr><th style="width:15%">Quantity</th><th style="width:28%">With the proton layer, as reported</th><th style="width:28%">Conditions and quality of evidence</th><th style="width:29%">Incumbent or alternative beside it</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><b>Chips degrading under body-diode stress</b></td>
+      <td>About 3% of 823 chips at 1×10<sup>14</sup> protons/cm<sup>2</sup>, "roughly 1/4th" of the unimplanted value<sup class="r"><a href="#s2">2</a></sup></td>
+      <td>About 4,000 chips: 1270 unimplanted; 880 / 844 / 823 at 10<sup>12</sup> / 10<sup>13</sup> / 10<sup>14</sup>&nbsp;cm<sup>-2</sup>. Continuous 420&nbsp;A/cm<sup>2</sup>, 150&nbsp;°C, gate at 0&nbsp;V, <b>2&nbsp;minutes</b>; degraded = on-resistance up more than 3%. Results at the two lower doses are not printed.</td>
+      <td><b>Control unspecified.</b> Its figure is not printed (the ratio implies roughly 12%), and it is not stated whether those chips had the production buffer. No buffer-only versus buffer-plus-implant comparison exists.</td>
+    </tr>
+    <tr>
+      <td><b>Reverse recovery</b></td>
+      <td>Recovery charge down 58%; recovery surge voltage down 96%<sup class="r"><a href="#s2">2</a></sup></td>
+      <td>760&nbsp;V, 380&nbsp;A, 150&nbsp;°C. <b>One example waveform</b>, not a distribution.</td>
+      <td>A buffer layer is not reported to give this benefit.</td>
+    </tr>
+    <tr>
+      <td><b>Effect on normal behaviour</b></td>
+      <td>Forward characteristics unaffected; body-diode differential resistance higher at 1×10<sup>14</sup>&nbsp;cm<sup>-2</sup><sup class="r"><a href="#s2">2</a></sup></td>
+      <td>Same article. <b>Nothing public</b> on blocking leakage, high-temperature reverse bias, gate oxide, threshold stability, yield, or any stress longer than 2&nbsp;minutes.</td>
+      <td>A partner in the verification service reports new stacking-fault nucleation sites and unrecovered luminescence loss after proton implantation (<b>abstract only</b>).<sup class="r"><a href="#s18">18</a></sup></td>
+    </tr>
+    <tr>
+      <td><b>Research diodes</b></td>
+      <td>Few expanded stacking faults at 10<sup>12</sup> to 10<sup>16</sup>&nbsp;cm<sup>-2</sup>; current-voltage curve almost unchanged at 10<sup>12</sup>&nbsp;cm<sup>-2</sup><sup class="r"><a href="#s6">6</a></sup></td>
+      <td>PiN diodes, 4-inch wafer, 212.5&nbsp;A/cm<sup>2</sup> pulsed for 2&nbsp;h. Paper read in full; <b>three stressed diodes per condition</b>.</td>
+      <td>Unimplanted diodes showed many. Heavier buffers: one study reports no degradation with a 1×10<sup>19</sup>&nbsp;cm<sup>-3</sup>, 3&nbsp;µm buffer (<b>search extract only</b>).<sup class="r"><a href="#s19">19</a></sup></td>
+    </tr>
+    <tr>
+      <td><b>Limit in trench devices</b></td>
+      <td>Dislocations also form at deep p-type implants near the top of the cell, above the layer<sup class="r"><a href="#s17">17</a></sup></td>
+      <td>Study of commercial 1.2&nbsp;kV parts, ten per vendor, 100&nbsp;h at rated current, read in full; the critic notes its percentages are soft.</td>
+      <td>Trench parts from two vendors degraded for this reason. Caps the benefit in the target device by an unknown amount.</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- ============ 5. Survived / did not ============ -->
+<h2>What survived scrutiny, and what did not</h2>
+<table class="twocol">
+  <thead><tr><th>Survived</th><th>Did not survive</th></tr></thead>
+  <tbody>
+    <tr>
+      <td><b>A volume maker chose to add it.</b> Mitsubishi lists the proton layer as one of three features of its 4th-generation automotive trench chips; the article was read in full by author and critic.<sup class="r"><a href="#s1">1</a></sup></td>
+      <td><b>"Standard production step across SiC makers": withdrawn.</b> No second device maker with implanted MOSFET lots was found by either side.</td>
+    </tr>
+    <tr>
+      <td><b>A large-sample screening result,</b> accurately characterised: about 4,000 chips, two-minute over-stress, about 3% still degrading at the highest dose.</td>
+      <td><b>A margin over the incumbent.</b> The fourfold figure is a ratio within one experiment against an unspecified control, not a demonstrated gain over the production buffer process.</td>
+    </tr>
+    <tr>
+      <td><b>Softer reverse recovery,</b> the one documented benefit a buffer is not reported to give (one waveform).</td>
+      <td><b>"Dislocation pinning" and "zero stacking faults".</b> The industrial variant is a lifetime-killer layer; the originators now think reduced carrier lifetime is "highly probable" the main effect.<sup class="r"><a href="#s5">5</a></sup> "Zero under certain conditions" is a small-sample diode result. Unipolar devices only.</td>
+    </tr>
+    <tr>
+      <td><b>Fit with manufacturing.</b> Blanket implant after epitaxy and before the existing anneal; a commercial line exists. The process order is established: implanting after device fabrication, or into the substrate before epitaxy, does not work.<sup class="r"><a href="#s5">5</a></sup></td>
+      <td><b>3.3&nbsp;kV and above, and the 7.9&nbsp;MeV backside route: dropped,</b> along with the idea that it could remove the need for embedded Schottky diodes at 3.3&nbsp;kV.</td>
+    </tr>
+    <tr>
+      <td><b>Not sold for production use,</b> as far as public sources show; the relaxed market rule is passed with the two disclosures on page 1.</td>
+      <td><b>The original market check</b> (it said no service existed); <b>"any SiC fab could adopt it"</b> (single licensor); <b>cost "similar to aluminium implantation"</b> (the originators' opinion;<sup class="r"><a href="#s6">6</a></sup> no cost per wafer or throughput is public).</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- ============ 6. Who and timeline ============ -->
+<h2>Who is involved, and the timeline</h2>
+<p><b>Originators:</b> Nagoya Institute of Technology, Nagoya University and SHI-ATEX (Sumitomo Heavy Industries group), which holds the patent and runs the implant line; the method carries the registered mark "SF-KHII". <b>Only device maker shown using it:</b> Mitsubishi Electric. <b>Verification service:</b> Tokyo Electron Device (orders), SHI-ATEX (implant), ITES (stress and defect mapping). <b>Could adopt:</b> makers with published wafer- or diode-level work on such implants (Toshiba; Fuji Electric / AIST authors); none has stated intent.<sup class="r"><a href="#s5">5</a></sup></p>
+
+<figure>
+<svg viewBox="0 0 700 142" role="img" aria-label="Timeline from 2022 research results to the undated production release and the 2042 patent expiry">
+  <defs>
+    <marker id="ah2" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#8a949e"/></marker>
+  </defs>
+  <line x1="24" y1="34" x2="445" y2="34" stroke="#8a949e" stroke-width="1.2"/>
+  <line x1="445" y1="34" x2="500" y2="34" stroke="#8a949e" stroke-width="1.2" stroke-dasharray="3 3"/>
+  <line x1="500" y1="34" x2="688" y2="34" stroke="#8a949e" stroke-width="1.2" marker-end="url(#ah2)"/>
+  <g stroke="#8a949e" stroke-width="1"><line x1="125" y1="30" x2="125" y2="38"/><line x1="602" y1="30" x2="602" y2="38"/></g>
+  <text x="125" y="24" font-size="9" text-anchor="middle" style="fill:#5b6570">2023</text>
+  <text x="602" y="24" font-size="9" text-anchor="middle" style="fill:#5b6570">2039: end of horizon</text>
+  <circle cx="50" cy="34" r="6.5" fill="#0b5c6b" stroke="#fff" stroke-width="2"/>
+  <circle cx="200" cy="34" r="6.5" fill="#0b5c6b" stroke="#fff" stroke-width="2"/>
+  <circle cx="310" cy="34" r="6.5" fill="#0b5c6b" stroke="#fff" stroke-width="2"/>
+  <circle cx="420" cy="34" r="6.5" fill="#0b5c6b" stroke="#fff" stroke-width="2"/>
+  <circle cx="530" cy="34" r="6" fill="#fff" stroke="#0b5c6b" stroke-width="2.2"/>
+  <circle cx="664" cy="34" r="4" fill="#8a949e"/>
+  <g font-size="10.5" font-weight="650" text-anchor="middle">
+    <text x="50" y="14">2022</text><text x="200" y="14">2024</text><text x="310" y="14">2025</text><text x="420" y="14">2026</text><text x="530" y="14">undated</text><text x="664" y="14">2042</text>
+  </g>
+  <g font-size="9.1">
+    <text x="20" y="58" font-weight="650">Research result</text>
+    <text x="20" y="70">First diode paper;</text>
+    <text x="20" y="82">patent filed 29 Jul</text>
+
+    <text x="158" y="58" font-weight="650">Patent, first samples</text>
+    <text x="158" y="70">Patent granted 9 Jul;</text>
+    <text x="158" y="82">Mitsubishi samples</text>
+    <text x="158" y="94">14 Nov (search</text>
+    <text x="158" y="106">extract only)</text>
+
+    <text x="272" y="58" font-weight="650">Maker's results</text>
+    <text x="272" y="70">Mitsubishi papers</text>
+    <text x="272" y="82">(two, unopened);</text>
+    <text x="272" y="94">trade article (Sep);</text>
+    <text x="272" y="106">originators' review</text>
+
+    <text x="380" y="58" font-weight="650">Samples and service</text>
+    <text x="380" y="70">Samples 21 Jan and</text>
+    <text x="380" y="82">late Jun (5th gen.);</text>
+    <text x="380" y="94">company journal</text>
+    <text x="380" y="106">names the layer (Mar);</text>
+    <text x="380" y="118">verification service</text>
+    <text x="380" y="130">30 Nov</text>
+
+    <text x="496" y="58" font-weight="650">Production release</text>
+    <text x="496" y="70">Announced "in sequence",</text>
+    <text x="496" y="82">no date. Not shown that</text>
+    <text x="496" y="94">the 5th generation</text>
+    <text x="496" y="106">keeps the proton layer</text>
+
+    <text x="630" y="58" font-weight="650">Patent expiry</text>
+    <text x="630" y="70">Anticipated</text>
+    <text x="630" y="82">29 Jul 2042</text>
+  </g>
+  <circle cx="24" cy="126" r="4.5" fill="#0b5c6b"/><text x="33" y="129.5" font-size="8.6">happened</text>
+  <circle cx="100" cy="126" r="4" fill="#fff" stroke="#0b5c6b" stroke-width="1.8"/><text x="109" y="129.5" font-size="8.6">announced, not dated; time axis not to scale after 2026</text>
+</svg>
+<figcaption><b>Figure 2.</b> Dates as recorded in the review files.<sup class="r"><a href="#s1">1</a>,<a href="#s2">2</a>,<a href="#s6">6</a>,<a href="#s7">7</a>,<a href="#s8">8</a>,<a href="#s12">12</a>,<a href="#s13">13</a>,<a href="#s14">14</a></sup> <b>What would have to happen next:</b> Mitsubishi releases the chips for production with the layer still in them; life-test and side-effect data are published; for anything wider, a second maker takes a licence. The review judged production use by Mitsubishi within the 2030s believable.</figcaption>
+</figure>
+
+<!-- ============ 7. Scorecard ============ -->
+<div class="keep">
+<h2>Scorecard</h2>
+<p class="note">After-debate scores from the project's matrix, 1 to 5 (5 favourable), weighted by the weights shown. Satisfactory means 3.5 or more and no gating criterion (*) at 2 or lower. The debate lowered this candidate from 3.71 to 3.34 (criteria 1, 2, 7, 11 lowered; 10 raised under the relaxed rule).</p>
+<table>
+  <thead>
+    <tr><th style="width:3.5%">#</th><th style="width:21%">Criterion</th><th class="num" style="width:6.5%">Weight</th><th style="width:19%">Score (of 5)</th><th>Basis given in the matrix</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>1</td><td>Improvement / usefulness&nbsp;*</td><td class="num">5</td><td><div class="sc"><b>3</b><span class="bar"><i style="width:60%"></i></span></div></td><td>About fourfold fewer degraded chips, but against an unspecified control; no comparison with a heavier buffer layer. Softer reverse recovery is the one documented extra</td></tr>
+    <tr><td>2</td><td>Replacement difficulty&nbsp;*</td><td class="num">5</td><td><div class="sc"><b>4</b><span class="bar"><i style="width:80%"></i></span></div></td><td>Blanket implant with no device redesign, but every other maker would need a licence from a single patent holder</td></tr>
+    <tr><td>3</td><td>Time to industry&nbsp;*</td><td class="num">4</td><td><div class="sc"><b>5</b><span class="bar"><i style="width:100%"></i></span></div></td><td>Mitsubishi lists the layer as a feature of automotive trench chips now sampling</td></tr>
+    <tr><td>4</td><td>Development cost</td><td class="num">3</td><td><div class="sc"><b>4</b><span class="bar"><i style="width:80%"></i></span></div></td><td>Existing implant line handles 6/8/12-inch wafers</td></tr>
+    <tr><td>5</td><td>Unit price at volume</td><td class="num">3</td><td><div class="sc"><b>3</b><span class="bar"><i style="width:60%"></i></span></div></td><td>No public cost per wafer or throughput</td></tr>
+    <tr><td>6</td><td>Manufacturability</td><td class="num">4</td><td><div class="sc"><b>4</b><span class="bar"><i style="width:80%"></i></span></div></td><td>One implant plus the existing anneal</td></tr>
+    <tr><td>7</td><td>Evidence quality</td><td class="num">4</td><td><div class="sc"><b>3</b><span class="bar"><i style="width:60%"></i></span></div></td><td>Largest study used a 2-minute stress test with an unspecified control; the papers themselves could not be opened; no field-life or side-effect data</td></tr>
+    <tr><td>8</td><td>Incumbent's own roadmap</td><td class="num">3</td><td><div class="sc"><b>2</b><span class="bar"><i style="width:40%"></i></span></div></td><td>Buffer layers, screening and Schottky-embedded MOSFETs are in production; not shown that Mitsubishi's next generation keeps the step</td></tr>
+    <tr><td>9</td><td>Market size and pull</td><td class="num">3</td><td><div class="sc"><b>3</b><span class="bar"><i style="width:60%"></i></span></div></td><td>750/1200&nbsp;V automotive MOSFETs at one maker; no second adopter found</td></tr>
+    <tr><td>10</td><td>Open space</td><td class="num">2</td><td><div class="sc"><b>2</b><span class="bar"><i style="width:40%"></i></span></div></td><td>Not sold for production use; a verification service and sample shipments exist; one sponsor</td></tr>
+    <tr><td>11</td><td>Supply chain and regulation</td><td class="num">2</td><td><div class="sc"><b>2</b><span class="bar"><i style="width:40%"></i></span></div></td><td>SHI-ATEX is sole patent owner, expiry about 2042</td></tr>
+    <tr class="total"><td></td><td>Weighted score</td><td class="num">38</td><td><div class="sc"><b>3.34</b><span class="bar"><i style="width:66.8%"></i></span></div></td><td>Just under the 3.5 threshold. Lowest gating score: 3.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<!-- ============ 8. Open questions ============ -->
+<h2>Open questions, and what evidence would settle them</h2>
+<table>
+  <thead><tr><th style="width:3.5%"></th><th style="width:49%">Open question</th><th>Evidence that would settle it</th></tr></thead>
+  <tbody>
+    <tr><td>1</td><td><b>Does it beat a heavier buffer layer?</b> The control in the only large test is unspecified, and about 12% of control chips failing in two minutes suggests the baseline may not be the production process.</td><td>Buffer-only against buffer-plus-implant on the same wafers (degraded fraction, on-resistance, recovery charge); the wafer structures in the unopened Mitsubishi paper;<sup class="r"><a href="#s3">3</a></sup> or Mitsubishi's stated reason for adding the step.</td></tr>
+    <tr><td>2</td><td><b>Does the sponsor keep it?</b> The release for Mitsubishi's 5th-generation chips credits only "proprietary manufacturing process technology".<sup class="r"><a href="#s14">14</a></sup> A trade report on it was read from a garbled page and not checked by the critic.<sup class="r"><a href="#s16">16</a></sup></td><td>Any Mitsubishi source stating that the 5th generation keeps the proton layer, and a production release date.</td></tr>
+    <tr><td>3</td><td><b>Is it reliable over years, and what are the side effects?</b> Nothing beyond a two-minute stress is public. The link between short over-stress tests and field life is itself unsettled (notice cited by the critic).<sup class="r"><a href="#s22">22</a></sup></td><td>Body-diode operating-life data of hundreds of hours or more on implanted MOSFETs; blocking leakage, high-temperature reverse bias, gate-oxide, threshold and yield data; a statement on whether screening is kept.</td></tr>
+    <tr><td>4</td><td><b>Will anyone else adopt it, and on what terms?</b> One licensor through the whole horizon, who also sells the service and so has a reason to license. Helium is absent from the patent's claims and description; no legal conclusion is drawn.<sup class="r"><a href="#s7">7</a></sup></td><td>A named second maker with implanted MOSFET lots; published licence terms; whether Mitsubishi operates under a licence or on its own rights.</td></tr>
+    <tr><td>5</td><td><b>How much is the benefit capped in trench cells,</b> where dislocations form above the layer? <b>And what does it cost?</b></td><td>The location of fault origins in the implanted chips that still degraded (the second unopened Mitsubishi paper);<sup class="r"><a href="#s4">4</a></sup> cost per wafer and throughput against extra buffer epitaxy.</td></tr>
+  </tbody>
+</table>
+<p><b>The critic's view of the most likely failure:</b> a quiet one. Mitsubishi finds that buffer tuning and screening do the job, or that the implant brings a leakage or yield penalty, and the step is absent from the generation that actually ramps, with no other maker willing to take a licence for an unquantified gain.</p>
+
+<!-- ============ 9. Glossary, method, sources ============ -->
+<div class="box keep">
+  <dl class="gloss inl"><div><dt style="color:var(--accent)">Glossary.</dt></div>
+    <div><dt>Basal plane dislocation (BPD).</dt> <dd>A line defect lying in the wafer plane, inherited from the substrate.</dd></div>
+    <div><dt>Bipolar degradation.</dt> <dd>Slow rise of on-resistance and forward voltage when the body diode conducts.</dd></div>
+    <div><dt>Body diode.</dt> <dd>The p-n junction built into every MOSFET; conducts in reverse.</dd></div>
+    <div><dt>Buffer layer.</dt> <dd>Heavily doped epitaxial layer above the substrate where holes recombine; also "recombination-enhancing layer".</dd></div>
+    <div><dt>Embedded Schottky diode.</dt> <dd>A diode built into each cell so the body diode never turns on; costs chip area.</dd></div>
+    <div><dt>Epitaxy.</dt> <dd>Growing a crystal layer on the substrate; devices are built in this layer.</dd></div>
+    <div><dt>Lifetime killer.</dt> <dd>A region made so that carriers recombine quickly in it.</dd></div>
+    <div><dt>MeV implantation.</dt> <dd>Shooting ions (here protons) into the wafer at about a million electron-volts so they stop micrometres deep.</dd></div>
+    <div><dt>Reverse recovery charge.</dt> <dd>Charge that must be removed when the diode switches off; less means lower loss and surge.</dd></div>
+    <div><dt>Stacking fault.</dt> <dd>A planar crystal defect; grows from a BPD when carriers recombine there.</dd></div>
+    <div><dt>Trench MOSFET.</dt> <dd>MOSFET with its gate in etched trenches, giving dense cells.</dd></div>
+    <div><dt>Unipolar device.</dt> <dd>One that conducts with a single carrier type, such as a MOSFET.</dd></div>
+  </dl>
+</div>
+
+<div class="keep" style="margin:2mm 0 0">
+  <p style="margin:0"><b style="color:var(--accent)">How this was assessed.</b> This finding came from literature scouting followed by an adversarial author-versus-critic review carried out by AI agents under an orchestrator, with sources checked where they could be opened; where a source was read only as an abstract or search extract, or not opened at all, this brief says so. The brief restates the review record as of 13&nbsp;December 2026 and adds no new research; it is not a recommendation to invest, buy or build.</p>
+</div>
+
+<h2>Sources <span style="font-weight:400;font-size:7.6pt;color:#5b6570">as cited in the review files; notes in bold say what the reviewing agents could actually read</span></h2>
+<ol class="src">
+  <li id="s1">Mitsubishi Denki Giho Vol. 100 No. 3 (2026), company technical journal. Read in full by author and critic. <a href="https://www.giho.mitsubishielectric.co.jp/giho/pdf/2026/2603104.pdf">https://www.giho.mitsubishielectric.co.jp/giho/pdf/2026/2603104.pdf</a></li>
+  <li id="s2">EEPower / Bodo's Power Systems, Mitsubishi-authored article (September 2025). Read; confirmed by the critic. <a href="https://eepower.com/technical-articles/next-gen-sic-mosfet-si-rc-igbt-bare-dies-and-transfer-mold-power-modules-high-power-density-high-efficiency-scalability-for-e-mobility/">https://eepower.com/technical-articles/next-gen-sic-mosfet-si-rc-igbt-bare-dies-and-transfer-mold-power-modules-high-power-density-high-efficiency-scalability-for-e-mobility/</a></li>
+  <li id="s3">Mitsubishi paper, Key Eng. Mater. 1021, 7 (2025). <b>Not opened by anyone.</b> <a href="https://www.scientific.net/KEM.1021.7">https://www.scientific.net/KEM.1021.7</a></li>
+  <li id="s4">Mitsubishi paper, Solid State Phenom. 376, 33 (2025). <b>Not opened by anyone.</b> <a href="https://www.scientific.net/SSP.376.33">https://www.scientific.net/SSP.376.33</a></li>
+  <li id="s5">Originators' review, JSAP Review 2025, 250424. Read in full by the author; <b>abstract only by the critic.</b> <a href="https://doi.org/10.11470/jsaprev.250424">https://doi.org/10.11470/jsaprev.250424</a></li>
+  <li id="s6">First diode result, Sci. Rep. 12, 18790 (2022). Read in full. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9637098/">https://pmc.ncbi.nlm.nih.gov/articles/PMC9637098/</a></li>
+  <li id="s7">Patent JP 2024-018648 A, Google Patents record. <b>Database data, not a legal opinion.</b> <a href="https://patents.google.com/patent/JP2024018648A/ja">https://patents.google.com/patent/JP2024018648A/ja</a></li>
+  <li id="s8">Tokyo Electron Device release, 30 November 2026. <b>Page partly garbled</b>; wording taken from the Nikkei copy: <a href="https://www.nikkei.com/article/DGXZRSP715943_Q6A131C2000000/">https://www.nikkei.com/article/DGXZRSP715943_Q6A131C2000000/</a> <a href="https://www.teldevice.co.jp/pro_info/2026/press_261130.php">https://www.teldevice.co.jp/pro_info/2026/press_261130.php</a></li>
+  <li id="s9">Verification service page. <a href="https://www.inrevium.com/general/sic-latent-defect-visualization">https://www.inrevium.com/general/sic-latent-defect-visualization</a></li>
+  <li id="s10">SHI notice, 3 February 2026. <a href="https://www.shi.co.jp/english/info/2026/6kgpsq0000003yy1.html">https://www.shi.co.jp/english/info/2026/6kgpsq0000003yy1.html</a></li>
+  <li id="s11">SHI-ATEX business introduction (PDF). Read by the critic. <a href="https://www.shi-atex.com/wp/wp-content/uploads/2025/08/SHI-ATEX_Business_introduction.pdf">https://www.shi-atex.com/wp/wp-content/uploads/2025/08/SHI-ATEX_Business_introduction.pdf</a></li>
+  <li id="s12">Mitsubishi release, samples from 14 November 2024. <b>Search extract only.</b> <a href="https://www.mitsubishielectric.com/en/pr/2024/1112/?cid=rss">https://www.mitsubishielectric.com/en/pr/2024/1112/?cid=rss</a></li>
+  <li id="s13">Mitsubishi release, samples from 21 January 2026. <a href="https://www.mitsubishielectric.com/en/pr/2026/0114-b/">https://www.mitsubishielectric.com/en/pr/2026/0114-b/</a></li>
+  <li id="s14">Mitsubishi release, 5th-generation samples, June 2026 (Japanese). <a href="https://www.mitsubishielectric.co.jp/ja/pr/2026/0604_sd/">https://www.mitsubishielectric.co.jp/ja/pr/2026/0604_sd/</a></li>
+  <li id="s15">Mitsubishi bare-die product table. Read by the critic. <a href="https://www.mitsubishielectric.co.jp/semiconductors/powerdevices/products/bare-die/">https://www.mitsubishielectric.co.jp/semiconductors/powerdevices/products/bare-die/</a></li>
+  <li id="s16">MONOist, 5 June 2026. <b>Garbled page, best reading; not checked by the critic.</b> <a href="https://monoist.itmedia.co.jp/mn/articles/2606/05/news066.html">https://monoist.itmedia.co.jp/mn/articles/2606/05/news066.html</a></li>
+  <li id="s17">Micromachines 15, 177: commercial 1.2 kV parts. Read in full. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10892601/">https://pmc.ncbi.nlm.nih.gov/articles/PMC10892601/</a></li>
+  <li id="s18">Mater. Sci. Forum 1190, 1: side effects. <b>Abstract only.</b> <a href="https://www.scientific.net/MSF.1190.1">https://www.scientific.net/MSF.1190.1</a></li>
+  <li id="s19">AIP Advances 12, 035310: buffer layers. <b>Search extract only.</b> <a href="https://doaj.org/article/74c7f98bbffa4936a660ce7e2ceb5b0a">https://doaj.org/article/74c7f98bbffa4936a660ce7e2ceb5b0a</a></li>
+  <li id="s20">PCIM 2025 record, Soitec SmartSiC. <b>Cited by the critic.</b> <a href="https://www.vde-verlag.de/proceedings-en/566541201.html">https://www.vde-verlag.de/proceedings-en/566541201.html</a></li>
+  <li id="s21">Wolfspeed release, 10 kV MOSFET. <a href="https://www.wolfspeed.com/company/news-events/news/wolfspeed-introduces-industrys-first-commercially-available-10000v-silicon-carbide-power-mosfet/">https://www.wolfspeed.com/company/news-events/news/wolfspeed-introduces-industrys-first-commercially-available-10000v-silicon-carbide-power-mosfet/</a></li>
+  <li id="s22">Fraunhofer IISB notice, ICSCRM 2026. <b>Cited by the critic; not opened by the author.</b> <a href="https://www.iisb.fraunhofer.de/en/press_media/press_releases/pressearchiv/archiv_2026/BD-Hasan-ICSCRM-20261.html">https://www.iisb.fraunhofer.de/en/press_media/press_releases/pressearchiv/archiv_2026/BD-Hasan-ICSCRM-20261.html</a></li>
+</ol>
+
+</body>
+</html>
