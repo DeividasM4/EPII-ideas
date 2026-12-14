@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Membrane InP laser-modulators on silicon photonics: technology watch brief</title>
-<meta name="brief-footer" content="Membrane InP laser-modulators on silicon photonics · technology watch brief · 13 December 2026 · not a recommendation">
+<meta name="brief-footer" content="Membrane InP laser-modulators on silicon photonics · technology watch brief · 13 December 2026, revised 14 December 2026 · not a recommendation">
 <style>
   :root {
     --ink: #1b2126;
@@ -86,7 +86,7 @@
 <body>
 
 <!-- ============ 1. Title, status, summary ============ -->
-<div class="kicker">Technology watch brief · integrated photonics · 13 December 2026</div>
+<div class="kicker">Technology watch brief · integrated photonics · 13 December 2026 · revised 14 December 2026</div>
 <h1>Membrane InP laser-modulators on silicon photonics</h1>
 <p class="sub">A thin indium-phosphide laser and modulator, built on a silicon photonics chip by NTT, that can be switched with about half a volt.</p>
 
@@ -103,7 +103,7 @@
 <h2>What it is and how it works</h2>
 <p>Optical data links need a light source and a way to switch the light on and off very fast. A <b>distributed-feedback (DFB) laser</b> is a semiconductor laser with a built-in grating that makes it emit a single, stable wavelength. An <b>electro-absorption modulator (EAM)</b> is a short piece of semiconductor whose optical absorption changes with the applied voltage, so it works as a fast shutter. Put one after the other and you have an EA-DFB (also called an EML), the standard high-speed transmitter in data-centre optics.</p>
 <p>The laser and modulator material, InP, has to be added to the silicon photonics chip. <b>Heterogeneous integration</b> means bonding that InP material onto a finished silicon photonics wafer and processing it there, instead of attaching separately made laser chips. Products of this kind exist today; in them, as in a conventional EML, the diode is <i>vertical</i>: p-contact on top, absorber in the middle, n-contact below, in a ridge ("mesa") roughly 2&nbsp;µm tall.</p>
-<p>NTT's version differs in two ways, as NTT describes the process.<sup class="r"><a href="#s3">3</a></sup> First, it is <b>thin</b>: an InP quantum-well layer is bonded directly to the oxide above a silicon waveguide, etched into islands, and more InP is then regrown around the islands and doped from the sides. The result is a film about 230&nbsp;nm thick, the "<b>membrane</b>", with a <b>lateral junction</b> (p-region, absorber and n-region side by side). NTT states the film is thin enough to survive the thermal-expansion mismatch with silicon during regrowth, so the step is done at wafer scale. Second, a sideways diode in a thin film has a small junction area, hence a <b>small capacitance</b>, and the light is tightly confined between oxide and air. Low capacitance together with a strong change in absorption per volt is what makes a low drive voltage possible.</p>
+<p>NTT's version differs in two ways. The structure and process described here come from a 2021 NTT paper on a modulator-only device, the one full-text paper on the membrane device read for this brief;<sup class="r"><a href="#s22">22</a></sup> NTT's own summary describes the same approach.<sup class="r"><a href="#s3">3</a></sup> First, it is <b>thin</b>. An InP wafer carrying the quantum-well layer is bonded to the oxide above a silicon waveguide and its substrate is removed; the well layer is patterned into a core 600&nbsp;nm wide; InP is regrown around the core to give a film 230&nbsp;nm thick, the "<b>membrane</b>"; and the two sides are doped, one by silicon ion implantation and the other by zinc diffusion. The result is a <b>lateral junction</b> (n-region, core and p-region side by side). Second, such a diode has a <b>small capacitance</b>. The authors give two reasons for the design: the membrane is thinner than the critical thickness for growing InP on a silicon substrate, which is what allows the regrowth step and, by the same process, integration with a laser; and the low capacitance let a simple lumped electrode without termination reach about 50&nbsp;GHz, where a conventional vertical-junction InP modulator on silicon needs a travelling-wave electrode.<sup class="r"><a href="#s22">22</a></sup> Low capacitance together with a strong change in absorption per volt is what makes a low drive voltage possible, although the 2021 device itself still needed about 2&nbsp;V.</p>
 
 <figure class="f1">
 <svg viewBox="0 0 700 262" role="img" aria-label="Schematic cross-sections of a conventional vertical-junction InP device and NTT's lateral-junction membrane device on silicon photonics">
@@ -148,38 +148,48 @@
   <!-- divider -->
   <line x1="350" y1="6" x2="350" y2="250" stroke="#c9ced3" stroke-dasharray="2 3"/>
 
-  <!-- ===== Right: membrane ===== -->
+  <!-- ===== Right: membrane (after Hiraki et al. 2021, Fig. 1(a)) ===== -->
   <text x="535" y="14" text-anchor="middle" font-size="11.5" font-weight="650">NTT membrane: thin, lateral junction</text>
-  <text x="535" y="28" text-anchor="middle" font-size="9.5" fill="#5b6570" style="fill:#5b6570">bonded and regrown InP film on a silicon photonics wafer</text>
+  <text x="535" y="28" text-anchor="middle" font-size="9.5" style="fill:#5b6570">2021 modulator-only device; dimensions from the paper</text>
   <rect x="390" y="222" width="290" height="24" fill="#c9ced3"/>
-  <rect x="390" y="172" width="290" height="50" fill="#f3f5f6" stroke="#c9ced3"/>
-  <rect x="507" y="186" width="56" height="16" fill="#8a949e"/>
-  <!-- membrane: p | core | n -->
-  <rect x="420" y="160" width="88" height="12" fill="#e3eef0" stroke="#6fa3ad"/>
-  <rect x="508" y="160" width="54" height="12" fill="#0b5c6b"/>
-  <rect x="562" y="160" width="88" height="12" fill="url(#hatch)" stroke="#6fa3ad"/>
-  <!-- contacts -->
-  <rect x="424" y="150" width="34" height="10" fill="#1b2126"/>
-  <rect x="612" y="150" width="34" height="10" fill="#1b2126"/>
+  <rect x="390" y="160" width="290" height="62" fill="#f3f5f6" stroke="#c9ced3"/>
+  <!-- silicon waveguide, 220 x 440 nm, 100 nm below the membrane -->
+  <rect x="517" y="172" width="36" height="18" fill="#8a949e"/>
+  <!-- membrane, 230 nm: n-InP | InP with buried MQW core | p-InP -->
+  <rect x="420" y="142" width="88" height="18" fill="url(#hatch)" stroke="#6fa3ad"/>
+  <rect x="508" y="142" width="54" height="18" fill="#f3f5f6" stroke="#6fa3ad"/>
+  <rect x="511" y="146" width="48" height="10" fill="#0b5c6b"/>
+  <rect x="562" y="142" width="88" height="18" fill="#e3eef0" stroke="#6fa3ad"/>
+  <!-- contacts: metal on InGaAs, on top of the doped regions -->
+  <rect x="424" y="137" width="34" height="5" fill="#6fa3ad"/>
+  <rect x="424" y="127" width="34" height="10" fill="#1b2126"/>
+  <rect x="612" y="137" width="34" height="5" fill="#6fa3ad"/>
+  <rect x="612" y="127" width="34" height="10" fill="#1b2126"/>
   <!-- field arrow -->
-  <line x1="498" y1="150" x2="572" y2="150" stroke="#1b2126" stroke-width="1.2" marker-end="url(#ah)" marker-start="url(#ah)" stroke-dasharray="3 2"/>
+  <line x1="498" y1="134" x2="572" y2="134" stroke="#1b2126" stroke-width="1.2" marker-end="url(#ah)" marker-start="url(#ah)" stroke-dasharray="3 2"/>
   <!-- labels -->
-  <text x="441" y="143" text-anchor="middle" font-size="9.5">p-contact</text>
-  <text x="629" y="143" text-anchor="middle" font-size="9.5">n-contact</text>
-  <text x="535" y="84" text-anchor="middle" font-size="9.5">absorber / laser core (quantum wells)</text>
-  <line x1="535" y1="88" x2="535" y2="146" stroke="#1b2126" stroke-width="0.7"/>
-  <text x="452" y="116" text-anchor="middle" font-size="9.5">p-InP (regrown)</text>
-  <line x1="472" y1="120" x2="486" y2="159" stroke="#1b2126" stroke-width="0.7"/>
-  <text x="618" y="116" text-anchor="middle" font-size="9.5">n-InP (regrown)</text>
-  <line x1="598" y1="120" x2="584" y2="159" stroke="#1b2126" stroke-width="0.7"/>
-  <text x="535" y="56" text-anchor="middle" font-size="9.5" fill="#5b6570" style="fill:#5b6570">air above the film</text>
-  <text x="654" y="170" font-size="10" font-weight="650">~230 nm</text>
-  <text x="396" y="184" font-size="9.5">oxide</text>
-  <text x="568" y="198" font-size="9.5">silicon waveguide</text>
+  <text x="535" y="62" text-anchor="middle" font-size="9.5" style="fill:#5b6570">air above the film</text>
+  <text x="535" y="88" text-anchor="middle" font-size="9.5">quantum-well core, 600 nm wide,</text>
+  <text x="535" y="99" text-anchor="middle" font-size="9.5">buried in the InP layer</text>
+  <line x1="535" y1="103" x2="535" y2="145" stroke="#1b2126" stroke-width="0.7"/>
+  <text x="441" y="109" text-anchor="middle" font-size="9.5">metal on</text>
+  <text x="441" y="120" text-anchor="middle" font-size="9.5">InGaAs</text>
+  <text x="629" y="109" text-anchor="middle" font-size="9.5">metal on</text>
+  <text x="629" y="120" text-anchor="middle" font-size="9.5">InGaAs</text>
+  <text x="482" y="120" text-anchor="middle" font-size="9.5">n-InP</text>
+  <line x1="482" y1="123" x2="482" y2="141" stroke="#1b2126" stroke-width="0.7"/>
+  <text x="588" y="120" text-anchor="middle" font-size="9.5">p-InP</text>
+  <line x1="588" y1="123" x2="588" y2="141" stroke="#1b2126" stroke-width="0.7"/>
+  <text x="654" y="155" font-size="10" font-weight="650">230 nm</text>
+  <line x1="510" y1="160" x2="510" y2="172" stroke="#1b2126" stroke-width="0.8" marker-end="url(#ah)" marker-start="url(#ah)"/>
+  <text x="504" y="170" text-anchor="end" font-size="9.5">100 nm oxide gap</text>
+  <text x="558" y="179" font-size="9.5">silicon waveguide,</text>
+  <text x="558" y="190" font-size="9.5">220 nm × 440 nm</text>
+  <text x="396" y="212" font-size="9.5">oxide (SiO₂)</text>
   <text x="396" y="238" font-size="9.5">silicon substrate</text>
   <text x="535" y="259" text-anchor="middle" font-size="9.5" fill="#5b6570" style="fill:#5b6570">field side to side; small junction area, low capacitance</text>
 </svg>
-<figcaption><b>Figure 1.</b> Original schematic drawn for this brief from the text descriptions in the source files; not to scale, and not a reproduction of any published device drawing. Dashed arrows show the direction of the electric field across the junction. Layer details beyond those named in the text (contact positions, widths) are illustrative only.</figcaption>
+<figcaption><b>Figure 1.</b> Left: original schematic drawn for this brief from the text descriptions in the source files; illustrative only. Right: redrawn for this brief after Fig. 1(a) of Hiraki et al. 2021 (CC BY 4.0),<sup class="r"><a href="#s22">22</a></sup> 2021 modulator-only device. Neither panel is to scale. Dashed arrows show the direction of the electric field across the junction.</figcaption>
 </figure>
 
 <p>The transmitter is meant for <b>co-packaged optics (CPO)</b>: optical engines mounted on the same package as a switch or processor chip instead of in pluggable modules at the edge of the board. In NTT's plan the membrane devices go into an optical chiplet for short package-to-package links.<sup class="r"><a href="#s9">9</a>,<a href="#s17">17</a></sup></p>
@@ -203,6 +213,12 @@
       <td>0.5&nbsp;V swing; 4 channels at 400 and 448&nbsp;Gb/s PAM4 each; 100&nbsp;µm modulators; O-band<sup class="r"><a href="#s1">1</a></sup></td>
       <td><b>Abstract only</b>; full paper not read by author or critic. Extinction ratio, TDECQ, equalisation, temperature, output power and where the 0.5&nbsp;V is measured are unknown.</td>
       <td>0.6&nbsp;V peak-to-peak with extinction ratio above 3.5&nbsp;dB (press release, March 2025).<sup class="r"><a href="#s6">6</a></sup> Other published figures: above 3.5&nbsp;dB at 2.0&nbsp;V differential for the 448G EAM;<sup class="r"><a href="#s7">7</a></sup> 2.25&nbsp;V peak-to-peak at 1.8&nbsp;dB (panel report).<sup class="r"><a href="#s5">5</a></sup> The three could not be reconciled.</td>
+    </tr>
+    <tr>
+      <td><b>Predecessor modulator</b><br><span class="tag">2021 device, full paper read</span></td>
+      <td>About 50&nbsp;GHz bandwidth; 112&nbsp;Gb/s PAM4 and 56&nbsp;Gb/s NRZ at 25 to 50&nbsp;°C; static extinction about 5.9&nbsp;dB (25&nbsp;°C) and 5.2&nbsp;dB (50&nbsp;°C) at 3&nbsp;V; on-chip loss under 4&nbsp;dB above 1590&nbsp;nm<sup class="r"><a href="#s22">22</a></sup></td>
+      <td><b>2021 device, full paper read.</b> Modulator only, light from an external laser; 300&nbsp;µm long, lumped unterminated electrode; 1570 to 1600&nbsp;nm; about 2&nbsp;V swing from the amplifier (possibly more at the device, the paper notes) with 1.7 to 2.5&nbsp;V bias.</td>
+      <td><b>Not the 2026 result and not an incumbent comparison.</b> It does not show the 0.5&nbsp;V drive (it needed about 2&nbsp;V), an integrated laser, O-band operation, anything above 50&nbsp;°C, or reliability or yield. Set beside the 2026 abstract it is context across different devices, not like-for-like.</td>
     </tr>
     <tr>
       <td><b>Junction capacitance</b></td>
@@ -355,7 +371,7 @@
     <tr><td>4</td><td>Development cost</td><td class="num">3</td><td><div class="sc"><b>3</b><span class="bar"><i style="width:60%"></i></span></div></td><td>A five-company national programme is carrying the cost</td></tr>
     <tr><td>5</td><td>Unit price at volume</td><td class="num">3</td><td><div class="sc"><b>3</b><span class="bar"><i style="width:60%"></i></span></div></td><td>Less InP per lane; no price data</td></tr>
     <tr><td>6</td><td>Manufacturability</td><td class="num">4</td><td><div class="sc"><b>2</b><span class="bar"><i style="width:40%"></i></span></div></td><td>Regrowth step non-standard; yield unstated</td></tr>
-    <tr><td>7</td><td>Evidence quality</td><td class="num">4</td><td><div class="sc"><b>2</b><span class="bar"><i style="width:40%"></i></span></div></td><td>Single laboratory, abstract only</td></tr>
+    <tr><td>7</td><td>Evidence quality</td><td class="num">4</td><td><div class="sc"><b>2</b><span class="bar"><i style="width:40%"></i></span></div></td><td>Single laboratory; one predecessor paper read in full (2021), headline 2026 result still abstract-only</td></tr>
     <tr><td>8</td><td>Incumbent's own roadmap</td><td class="num">3</td><td><div class="sc"><b>2</b><span class="bar"><i style="width:40%"></i></span></div></td><td>Incumbent ahead at 400G; its path in chip-to-chip links is undocumented</td></tr>
     <tr><td>9</td><td>Market size and pull</td><td class="num">3</td><td><div class="sc"><b>3</b><span class="bar"><i style="width:60%"></i></span></div></td><td>Narrowed to package-to-package optical I/O; still no named customer</td></tr>
     <tr><td>10</td><td>Open space</td><td class="num">2</td><td><div class="sc"><b>2</b><span class="bar"><i style="width:40%"></i></span></div></td><td>Only NTT pursues it; adjacent products move fast</td></tr>
@@ -403,7 +419,7 @@
 </div>
 
 <div class="keep" style="margin:2mm 0 0">
-  <p style="margin:0"><b style="color:var(--accent)">How this was assessed.</b> This finding came from literature scouting followed by an adversarial author-versus-critic review carried out by AI agents under an orchestrator, with sources checked where they could be opened; where a source was read only as an abstract, a third-party summary or a search excerpt, this brief says so. The brief restates the review record as of 13&nbsp;December 2026 and adds no new research; it is not a recommendation to invest, buy or build.</p>
+  <p style="margin:0"><b style="color:var(--accent)">How this was assessed.</b> This finding came from literature scouting followed by an adversarial author-versus-critic review carried out by AI agents under an orchestrator, with sources checked where they could be opened; where a source was read only as an abstract, a third-party summary or a search excerpt, this brief says so. One source<sup class="r"><a href="#s22">22</a></sup> was added by the reader after the review and read in full on 14&nbsp;December 2026; it did not change the verdict or the score. Otherwise the brief restates the review record as of 13&nbsp;December 2026; it is not a recommendation to invest, buy or build.</p>
 </div>
 
 <h2>Sources <span style="font-weight:400;font-size:7.6pt;color:#5b6570">as cited in the review files; notes in bold say what the reviewing agents could actually read</span></h2>
@@ -429,6 +445,7 @@
   <li id="s19">MONOist, NTT's 2023 generation roadmap. <b>Text partly garbled when read.</b> <a href="https://monoist.itmedia.co.jp/mn/spv/2309/07/news068_2.html">https://monoist.itmedia.co.jp/mn/spv/2309/07/news068_2.html</a></li>
   <li id="s20">NTT R&amp;D, article on the PEC-2 switch (2026); does not name the modulator type. <a href="https://www.rd.ntt/research/JN202602_38182.html">https://www.rd.ntt/research/JN202602_38182.html</a></li>
   <li id="s21">Semiconductor Today, OpenLight volume orders and 400G evaluation board (March 2026). <a href="https://www.semiconductor-today.com/news_items/2026/mar/openlight-tfc-230326.shtml">https://www.semiconductor-today.com/news_items/2026/mar/openlight-tfc-230326.shtml</a></li>
+  <li id="s22">Hiraki et al. (NTT; Waseda University), "50-GHz-Bandwidth Membrane InGaAsP Electro-Absorption Modulator on Si Platform", J. Lightwave Technol. 39 (16), 5300-5306 (2021), open access, CC BY 4.0. <b>2021 background; read in full, the only full-text paper on the membrane device. Added 14 December 2026.</b> <a href="https://doi.org/10.1109/JLT.2021.3082710">https://doi.org/10.1109/JLT.2021.3082710</a></li>
 </ol>
 
 </body>

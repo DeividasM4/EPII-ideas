@@ -45,6 +45,10 @@ Narrowed to the product NTT is actually building: membrane modulators and lasers
 
 From `findings/membrane-inp-eadfb-on-si/10-reassessment.md` and `11-reassessment-critique.md`; no new papers were read.
 
+## Added source (14 December 2026)
+
+After the review, one paper was added and read in full: Hiraki et al., "50-GHz-Bandwidth Membrane InGaAsP Electro-Absorption Modulator on Si Platform", *J. Lightwave Technol.* 39 (16), 5300-5306 (2021), [doi:10.1109/JLT.2021.3082710](https://doi.org/10.1109/JLT.2021.3082710). It is the only full-text paper on the membrane device in the record. It verifies the structure (600 nm quantum-well core buried in a 230 nm InP layer, lateral p-i-n junction, 100 nm above a 220 x 440 nm silicon waveguide) and the bond-then-regrow process, and reports about 50 GHz bandwidth and 112 Gb/s PAM4 at 25 to 50 °C. It is a modulator only, needed about 2 V of swing, and is not the 0.5 V result, so the verdict and score are unchanged. Notes: `findings/membrane-inp-eadfb-on-si/20-added-source-hiraki-2021.md`.
+
 ## Sources
 - [Primary, OFC 2026 Th4A.1 (abstract only)](https://opg.optica.org/abstract.cfm?uri=OFC-2026-Th4A.1)
 - [VLSI 2026 paper, third-party summary](https://www.simpletechtrend.com/en/post/ntt-membrane-iii-v-eam-silicon-photonics-vlsi2026-en)
