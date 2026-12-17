@@ -1,8 +1,8 @@
 # Transcript: Low-dose X-ray imaging with perovskite films
 
-Speaking notes for `main.pdf`, one section per slide. About 12 to 14 minutes at a normal pace.
+Speaking notes for `main.pdf`, one section per slide. About 17 to 19 minutes at a normal pace.
 
-Primary source: Z. Liu, J. Pang, Z. Zhou et al., "Ultralow-dose X-ray imaging enabled by vertically homogeneous perovskite films", *National Science Review* 13 (15), nwag391 (2026), [doi:10.1093/nsr/nwag391](https://doi.org/10.1093/nsr/nwag391), open access under CC BY 4.0. Numbers in this talk are as reported by its authors unless stated otherwise.
+Primary source: Z. Liu, J. Pang, Z. Zhou et al., "Ultralow-dose X-ray imaging enabled by vertically homogeneous perovskite films", *National Science Review* 13 (15), nwag391 (2026), [doi:10.1093/nsr/nwag391](https://doi.org/10.1093/nsr/nwag391), open access under CC BY 4.0. Numbers in this talk are as reported by its authors unless stated otherwise. Slides 12 to 14 (markets, cost, patents) are not from the paper; they come from a web search made for this talk in December 2026.
 
 ---
 
@@ -92,7 +92,7 @@ The figure of merit for an X-ray imager is detective quantum efficiency, or DQE.
 
 The chart plots DQE against dose. The grey points are commercial and published detectors as quoted in the paper: between 38 and 75 percent, at doses from about two microgray up to several hundred. The red point is this work: 71.6 percent at 40.6 nanogray. So the efficiency is in the same range as the best, at a dose more than fifty times lower than the nearest comparison point.
 
-Two cautions, which the footnotes carry. The comparison points come from other papers measured under other conditions. And the red point is a per-pixel dose, which I will explain on slide 12.
+Two cautions, which the footnotes carry. The comparison points come from other papers measured under other conditions. And the red point is a per-pixel dose, which I will explain on slide 15.
 
 On the right are images of a molar at three doses. At 25.9 nanogray per pixel you can still see the pulp cavity and the dentin. The last panel is a commercial dental unit at 18.2 microgray, and the authors point out that it loses detail in the root.
 
@@ -108,9 +108,51 @@ Against earlier perovskite panels, the argument is the most practical one. The m
 
 The box at the bottom is where the demand would come from: imaging where the patient gets many exposures or is especially sensitive. The authors name digital subtraction angiography, paediatric and prenatal CT, and dental imaging. They also suggest the same physics matters for photon-counting and particle detectors.
 
-## Slide 12. What still stands in the way
+## Slide 12. Markets and today's prices
 
-Now the problems, and the first is the most important.
+Before the problems, the commercial picture. I looked at three things: the market, the patents, and what it would cost to make. None of this is in the paper; it comes from a web search done for this talk.
+
+First the market. Flat-panel X-ray detectors are a business of about 2.3 to 2.4 billion dollars a year. Forecasts for 2030 range from 2.3 to 5 billion, depending on who is counting and what they include, so treat those as a range. About two-thirds is medical, and the rest is industrial inspection and security. China is about a third of revenue. In units it is roughly half a million detectors a year. That figure is my inference from one large maker's sales and its stated market share.
+
+The last bullet is why dose matters commercially. In the EU, the radiation protection directive requires appropriate equipment for children, for screening programmes and for interventional procedures. In the US, mammography has a hard cap of 3 milligray per exposure. Those are the segments where a lower-dose detector has a buyer.
+
+On the right are today's prices. A 43 centimetre wireless caesium iodide panel lists at about 37,500 dollars from a US dealer, which is about 20 dollars per square centimetre. A tethered system is about 17,500. Chinese listings for the same size are 3,000 to 9,000 dollars. These are retail prices, not what a system maker pays.
+
+And prices are falling. One large maker's average price per detector fell about 22 percent in a year, although part of that is a shift to smaller products. So a new detector cannot count on being cheaper. It has to be better on dose or image quality.
+
+## Slide 13. Where it could be made, and at what cost
+
+Where could this be manufactured? The pixel arrays under today's detectors are made on display-panel production lines. Those are in China, Taiwan, Korea and Japan, and there is one line in the United States. The detector makers are listed on the slide: Varex in the US, Trixell in France, Canon and Hamamatsu in Japan, Vieworks in Korea, and iRay and CareRay in China.
+
+The step this paper adds is undemanding. It needs solution baths and a tank of hot oil, in ordinary air, below 120 degrees. It does not need a vacuum coater. So in principle any of these makers could add it.
+
+In practice, I found no pilot line for perovskite flat panels anywhere. The main European project on the subject, called PEROXIS, ended in 2023. A medical detector also needs clearance: about five months at the US regulator and 13 to 18 months under the European rules.
+
+Now cost. Nobody has published a cost model for a perovskite X-ray panel, so the right-hand side is my own first estimate, and it only covers the chemicals. I took the paper's recipe for one growth bath and looked up catalogue prices. It comes to about 770 dollars, and most of that is one ingredient, formamidinium iodide.
+
+That bath contains 188 grams of perovskite. At the density the paper gives, that is 45 cubic centimetres, enough for about 900 square centimetres of half-millimetre film. So about 90 cents per square centimetre, or about 1,600 dollars of chemicals for a 43 centimetre panel.
+
+Please treat that as a rough sketch. It assumes every gram ends up in the film, which will not happen. It uses catalogue prices, which are far above bulk prices. And it leaves out the backplane, the oil, labour, sealing and testing. What it does show is that the chemicals are not obviously a barrier, when the panel they go into sells for tens of dollars per square centimetre at retail.
+
+## Slide 14. Freedom to operate: a first look
+
+Can anyone use this process? I should say first what this slide is. It is a search of one public patent database, not a legal opinion.
+
+The first row is the important one. The authors' university has filed a patent application on exactly this process: growing the film on a seed layer from an evaporating bath, and then annealing it immersed in anisole. It was filed in June 2025. It is pending, and so far it is visible only in China. The second row is two more applications from the same university on the specific recipes in the paper.
+
+So in China, if these are granted, you would need a licence from the university.
+
+The third row helps everyone else. A different Chinese university filed in 2020 on heating a perovskite film immersed in a solvent bath, and that application has lapsed. It is prior art that anyone can use, and it limits how broadly the new application can be granted.
+
+Then two patents that are not about the anneal at all. One, from KAUST in Saudi Arabia, covers growing perovskite by heating a solution to the point where its solubility drops, which is how this bath works. It is in force in the United States until 2036. The other, from Siemens Healthineers, covers a detector with a perovskite layer made of crystals between one and ten micrometres. Whether that applies depends on the grain size of these films, which I have not checked.
+
+The well-known Oxford patents are written around solar cells and thin layers, and they expire around 2033, so they are unlikely to matter here.
+
+My reading is this. Outside China, the anneal step itself may be free to use, because no foreign filing is visible yet. But an international filing made this year would only now be publishing, so that could change. The growth step and the detector stack need a proper legal opinion. And I found no spin-out company or licensee.
+
+## Slide 15. What still stands in the way
+
+Now the technical problems, and the first is the most important.
 
 The 40.6 nanogray is a per-pixel integration dose. The diagram shows why that differs from patient dose. The prototype reads the array one row at a time while the X-ray source stays on for the whole frame. Each row only integrates for one sixty-fourth of the frame, so each pixel sees a tiny dose. But the object is exposed the whole time, and the authors state that the dose for a full frame was 2.60 microgray, which is in the same range as today's panels. To turn the detector's sensitivity into a real saving for the patient, you need a backplane where every pixel integrates at once and stores its charge, with a short X-ray pulse. That backplane was not built here.
 
@@ -122,13 +164,13 @@ Fourth, the film contains lead, and the European exemption that allows lead in X
 
 Finally, this is one group's result, and they are not alone in the field. At least one company already offers perovskite panels for evaluation.
 
-So my reading is that the physics result is convincing and the process change is cheap. Whether it replaces anything depends on a readout that has not been demonstrated, and on lifetime data that does not exist yet.
+So my reading is that the physics result is convincing and the process change is cheap. The market is there, the chemicals are affordable and the process fits existing factories. Whether it replaces anything depends on a readout that has not been demonstrated, on lifetime data that does not exist yet, and, in China at least, on a licence.
 
-## Slide 13. Sources
+## Slide 16. Sources
 
 These are the sources. The paper and its supplementary file are open access under a Creative Commons licence, which is why the figures can be reproduced here with credit. The two charts, the detector schematics and the timing diagram were drawn for this talk.
 
-One thing to be clear about: the comparison numbers for other detectors are quoted from the paper, which takes them from the references listed. They were not checked against those references for this talk.
+Two things to be clear about. The comparison numbers for other detectors are quoted from the paper, which takes them from the references listed; they were not checked against those references for this talk. And the market, price and patent material is from a web search: market sizes are market-research estimates, the film cost is my own estimate, and the patent table is not legal advice.
 
 ---
 
@@ -137,7 +179,13 @@ One thing to be clear about: the comparison numbers for other detectors are quot
 - **Units.** Dose is in gray in air. 1 µGy = 1,000 nGy = 1,000,000 pGy. The paper writes this as Gy with a subscript "air".
 - **DQE.** Detective quantum efficiency at zero spatial frequency. 100 % would be an ideal detector limited only by photon statistics.
 - **PRNU and DSNU.** Photo-response non-uniformity and dark-signal non-uniformity: the pixel-to-pixel spread under illumination and in the dark.
-- **Likely question: "Is 40.6 nGy the patient dose?"** No. See slide 12. The authors say so themselves and give 2.60 µGy for the full frame.
+- **Likely question: "Is 40.6 nGy the patient dose?"** No. See slide 15. The authors say so themselves and give 2.60 µGy for the full frame.
 - **Likely question: "Why not just use a thinner film?"** A thinner film absorbs fewer X-rays. The authors calculate detection efficiency peaking at 89.7 % for 500 µm; thinner films lose absorption and thicker ones lose charge collection.
 - **Likely question: "What is the film made of?"** A mixed formamidinium and methylammonium lead iodide perovskite, grown on a thin seed layer.
 - **What was not verified.** Figures for other detectors (dose per frame, DQE, noise) are as quoted in the paper. The statement that a company offers perovskite panels for evaluation, and the status of the lead exemption, come from an earlier review in this project (`findings/perovskite-direct-xray-fpd/`), not from this paper.
+- **Cost arithmetic (slide 13).** One bath: 0.300 mol lead iodide (138 g, $147), 0.150 mol formamidinium iodide (26 g, $490), 0.150 mol methylammonium iodide (24 g, $124), 200 mL solvent ($11); total about $770. Product: 0.300 mol at 626.5 g/mol is 188 g; at 4.2 g/cm³ that is 44.7 cm³, or 895 cm² at 0.5 mm. $770 / 895 cm² is $0.86 per cm². A 43 x 43 cm panel is 1,849 cm², so about $1,590. With 99.999 % lead iodide, as the paper used, the bath is about $1,240 and the panel about $2,560.
+- **Unit estimate (slide 12).** iRay reports 105,500 detectors sold in 2023 and a 20.09 % unit share; 105,500 / 0.2009 is about 525,000. iRay's figure includes small dental sensors.
+- **Price fall (slide 12).** The 22 % is iRay's detector revenue divided by units for 2023 and 2024. The revenue figure came from a broker note seen only as a search result, so treat it as approximate.
+- **Likely question: "Do the authors have a company?"** None was found. The paper declares no competing interests. Unverified search results mention collaborations with iRay and with a Hangzhou backplane supplier.
+- **Patent caveats (slide 14).** Only Google Patents was searched; the Chinese, European and WIPO databases were not queried directly. Applications filed after about mid-2025 may not be published yet. The Siemens and Oxford claims were read from page summaries, not the full claim text. Patents of several detector makers (Trixell, Canon, Fujifilm, Vieworks, BOE) were not searched.
+- **Two sources disagree.** The earlier review in this project found CapeSym Imaging offering perovskite flat panels for evaluation (its product page was read). The market search for this talk saw CapeSym only as a crystal maker, from a search result. The slide keeps the earlier, directly read finding.

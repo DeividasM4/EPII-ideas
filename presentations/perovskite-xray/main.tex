@@ -7,7 +7,7 @@
   Extension=.otf, UprightFont=*-Regular, ItalicFont=*-Italic,
   BoldFont=*-SemiBold, BoldItalicFont=*-SemiBoldItalic]
 \usefonttheme[onlymath]{serif}
-\usepackage{graphicx,booktabs,tikz,pgfplots}
+\usepackage{graphicx,booktabs,array,tikz,pgfplots}
 \pgfplotsset{compat=1.18}
 \usetikzlibrary{arrows.meta,positioning,calc,patterns,decorations.pathmorphing}
 \graphicspath{{figures/}}
@@ -369,7 +369,7 @@ Fall time (ms) & 4.1 & \hl{1.8} \\
 \end{axis}
 \end{tikzpicture}
 \credit{Drawn for this talk from values quoted in Liu et al.\ [1]. The red point is a
-per-pixel integration dose; see slide 12.}
+per-pixel integration dose; see slide 15.}
 \column{0.50\textwidth}
 \centering
 \vspace{0.5mm}
@@ -423,7 +423,153 @@ also point to photon-counting and particle detectors, where photon numbers are l
 \end{frame}
 
 % =====================================================================
-% 12  OPEN ISSUES
+% 12  MARKETS AND PRICES
+% =====================================================================
+\begin{frame}{Markets and today's prices}
+\begin{columns}[T,onlytextwidth]
+\column{0.45\textwidth}
+\kicker{WHERE THE PANELS GO}
+\vspace{0.8mm}
+{\small
+\begin{itemize}\setlength{\itemsep}{1.4mm}
+  \item A market of about \hl{\$2.3--2.4\,bn} a year; forecasts for 2030 run from \$2.3 to
+        \$5.0\,bn [12,\,13].
+  \item About two-thirds medical, the rest industrial inspection and security. China is
+        a third of revenue [13].
+  \item Roughly half a million detectors a year, inferred from one maker's sales [12].
+  \item Dose rules bite where this helps most: children, screening and interventional
+        work in the EU; 3\,mGy per mammogram in the US [20].
+\end{itemize}}
+\column{0.51\textwidth}
+\kicker{WHAT A PANEL COSTS TODAY}
+\vspace{1.2mm}
+
+{\scriptsize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{41mm}rr@{}}
+\toprule
+\textbf{Product} & \textbf{Price} & \textbf{per cm$^2$} \\
+\midrule
+43\,cm wireless CsI panel, US list [15] & \$37\,500 & \$20 \\
+43\,cm tethered CsI system, US [15] & \$17\,500 & \$9.5 \\
+43\,cm wireless CsI, Chinese listings & \$3\,000--9\,000 & \$1.6--4.9 \\
+Selenium mammography detector & \$25\,000--65\,000 & -- \\
+Dental intraoral sensor & \$3\,000--7\,000 & -- \\
+\bottomrule
+\end{tabular}}
+
+\vspace{1.6mm}
+{\small
+\begin{itemize}\setlength{\itemsep}{1.2mm}
+  \item Prices are \hl{falling}: one maker's average fell about 22\,\% in a year, partly
+        product mix [12].
+  \item A newcomer must win on dose or image quality, not price alone.
+\end{itemize}}
+\credit{Market sizes are market-research figures. Prices are retail, not what system makers pay; the
+lower three rows were seen only as search results.}
+\end{columns}
+\end{frame}
+
+% =====================================================================
+% 13  MANUFACTURING AND COST
+% =====================================================================
+\begin{frame}{Where it could be made, and at what cost}
+\begin{columns}[T,onlytextwidth]
+\column{0.46\textwidth}
+\kicker{WHERE}
+\vspace{0.8mm}
+{\small
+\begin{itemize}\setlength{\itemsep}{1.4mm}
+  \item Sensor arrays already come off \hl{display-panel lines} [12]: China, Taiwan,
+        Korea, Japan, one line in the US.
+  \item Panel makers: Varex (US), Trixell (FR), Canon and Hamamatsu (JP), Vieworks (KR),
+        iRay and CareRay (CN) [14].
+  \item The new step is baths and hot oil in air, below 120\,$^\circ$C. No vacuum coater.
+  \item No perovskite flat-panel pilot line was found; the EU project PEROXIS ended in
+        2023 [21].
+  \item Clearance: about five months at the FDA, 13 to 18 months in the EU.
+\end{itemize}}
+\column{0.50\textwidth}
+\kicker{COST OF THE FILM: A FIRST ESTIMATE}
+\vspace{1.2mm}
+
+{\scriptsize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+\textbf{One growth bath, paper's recipe} & \textbf{Amount} & \textbf{Catalogue cost} \\
+\midrule
+Lead iodide & 138\,g & \$147 \\
+Formamidinium iodide & 26\,g & \$490 \\
+Methylammonium iodide & 24\,g & \$124 \\
+Solvent (GBL) & 200\,mL & \$11 \\
+\midrule
+Total, giving 188\,g of perovskite & & \textbf{about \$770} \\
+\bottomrule
+\end{tabular}}
+
+\vspace{1.6mm}
+\pinkbox{\begin{minipage}{0.92\linewidth}\small\raggedright
+188\,g is 45\,cm$^3$: about 900\,cm$^2$ of 0.5\,mm film.\\[0.4mm]
+\textbf{\color{burg}About \$0.9 per cm$^2$, or \$1\,600 for a 43\,cm panel.}
+\end{minipage}}
+
+\vspace{1.2mm}
+{\small A \hl{rough sketch}: it assumes full yield, uses catalogue prices, and leaves out
+the backplane, oil, labour, sealing and test.\par}
+\credit{Estimate made for this talk from catalogue prices [16] and the recipe and density in [1].
+No published cost model for perovskite X-ray panels was found.}
+\end{columns}
+\end{frame}
+
+% =====================================================================
+% 14  FREEDOM TO OPERATE
+% =====================================================================
+\begin{frame}{Freedom to operate: a first look}
+\vspace{-0.5mm}
+{\fontsize{6.6}{8.4}\selectfont
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{29mm}>{\raggedright\arraybackslash}p{45mm}>{\raggedright\arraybackslash}p{27mm}>{\raggedright\arraybackslash}p{36mm}@{}}
+\toprule
+\textbf{Owner} & \textbf{What it covers} & \textbf{Status} & \textbf{Reading} \\
+\midrule
+HUST and its Ezhou institute, CN120693040A (2025) [17]
+  & Growth on a seed layer from an evaporating bath, then annealing immersed in anisole
+  & Pending; China only
+  & \leavevmode\hl{The core process.} Licence needed in China if granted \\[0.6mm]
+HUST, CN120769680A and CN122227841A [17]
+  & The paper's recipes: diamine additive, polymer seed layer, two liquid anneals
+  & Pending; China only
+  & Same owner; recipe-level cover \\[0.6mm]
+Northwestern Polytechnical Univ., CN111628091A (2020) [18]
+  & Heating a perovskite film immersed in a solvent bath
+  & Lapsed
+  & Free prior art; limits how broad the HUST claim can be \\[0.6mm]
+KAUST, US10557214B2 [19]
+  & Growing perovskite by heating a solution to its inverse-solubility point
+  & In force to 2036; US
+  & \leavevmode\hl{Possible licence} in the US for the growth step \\[0.6mm]
+Siemens Healthineers, US9983319B2 [19]
+  & Detector with a perovskite layer over 10\,$\mu$m thick and 1--10\,$\mu$m crystals
+  & In force to about 2035; US, CN, JP, KR, DE
+  & Depends on the film's grain size; not checked \\[0.6mm]
+Oxford PV families [19]
+  & Photovoltaic devices; layers up to 100\,$\mu$m
+  & In force to about 2033
+  & Unlikely to apply \\
+\bottomrule
+\end{tabular}}
+
+\vspace{1.2mm}
+{\small
+\begin{itemize}\setlength{\itemsep}{1mm}
+  \item No filing outside China is visible yet, and no spin-out or licensee was found.
+  \item Outside China the anneal step may be \hl{free to use}; growth step and detector stack
+        need a legal opinion.
+\end{itemize}}
+\credit{Search of Google Patents only, December 2026; statuses as listed there. A landscape check,
+not a legal freedom-to-operate opinion.}
+\end{frame}
+
+% =====================================================================
+% 15  OPEN ISSUES
 % =====================================================================
 \begin{frame}{What still stands in the way}
 \begin{columns}[T,onlytextwidth]
@@ -463,14 +609,14 @@ also point to photon-counting and particle detectors, where photon numbers are l
 \end{frame}
 
 % =====================================================================
-% 13  SOURCES
+% 16  SOURCES
 % =====================================================================
 \begin{frame}{Sources}
-\vspace{-1mm}
-{\fontsize{6.2}{8}\selectfont
+\vspace{-1.5mm}
+{\fontsize{5.5}{6.7}\selectfont
 \begin{columns}[T,onlytextwidth]
 \column{0.48\textwidth}
-\begin{enumerate}\setlength{\itemsep}{0.4mm}
+\begin{enumerate}\setlength{\itemsep}{0.2mm}
   \item Z. Liu, J. Pang, Z. Zhou et al., ``Ultralow-dose X-ray imaging enabled by vertically
         homogeneous perovskite films'', \textit{Natl Sci Rev} 13, nwag391 (2026),
         doi:10.1093/nsr/nwag391, with Supplementary Data
@@ -479,30 +625,40 @@ also point to photon-counting and particle detectors, where photon numbers are l
   \item Y. C. Kim et al., printable perovskite X-ray imaging, \textit{Nature} 550, 87 (2017)
   \item S. Deumel et al., soft-sintered perovskite detector, \textit{Nat Electron} 4, 681 (2021)
   \item K. Sakhatskyi et al., single-crystal perovskite detectors, \textit{Nat Photon} 17, 510 (2023)
-\end{enumerate}
-\column{0.48\textwidth}
-\begin{enumerate}\setcounter{enumi}{6}\setlength{\itemsep}{0.4mm}
   \item Z. Song et al., perovskite flat-panel detector, \textit{Nat Commun} 14, 6865 (2023)
   \item Y. Liu et al., screen-printed perovskite CMOS array, \textit{Nat Commun} 15, 1588 (2024)
   \item CapeSym Imaging, product page: perovskite flat-panel imagers offered for evaluation
   \item RoHS exemption evaluation, Pack 21 final report (2023)
   \item \"Oko-Institut, RoHS exemption consultation 2026-1
 \end{enumerate}
+\column{0.48\textwidth}
+\begin{enumerate}\setcounter{enumi}{11}\setlength{\itemsep}{0.2mm}
+  \item iRay Technology, 2024 annual report summary (Frost \& Sullivan market figures, unit sales)
+  \item MarketsandMarkets, flat-panel X-ray detectors market 2026--2031 (market research)
+  \item Varex Imaging, Form 10-K for fiscal 2025
+  \item Maven Imaging, dealer price pages (2023, 2025)
+  \item Catalogue prices, December 2026: Thermo Fisher (lead iodide), TCI (organic iodides),
+        Sigma-Aldrich (solvent)
+  \item Patent applications CN120693040A, CN120769680A, CN122227841A (HUST)
+  \item Patent application CN111628091A (Northwestern Polytechnical University)
+  \item Patents US10557214B2 (KAUST), US9983319B2 (Siemens Healthineers), US11469338B2 (Oxford)
+  \item Directive 2013/59/Euratom, Art.\ 61; US 21 CFR 900.12(e)(5)(vi)
+  \item CORDIS, project PEROXIS (grant 871336)
+\end{enumerate}
 \end{columns}
 
-\vspace{2.5mm}
-{\color{grey}\textbf{Images:} bat, tooth, Poisson and noise panels --- Liu et al.\ [1], Figs.\ 1 and 4.
-Film photo, annealing comparison, process schematic and lifetime maps --- Liu et al.\ [1],
-Supplementary Figs.\ S20, S7, S4, S10. All reproduced under CC BY 4.0; main-text panels are
-cropped and enlarged from the published figures. Detector schematics, both charts and the
-timing diagram were drawn for this talk.}
+\vspace{0.8mm}
+{\color{grey}\textbf{Images:} from Liu et al.\ [1], Figs.\ 1 and 4 (cropped and enlarged) and
+Supplementary Figs.\ S4, S7, S10, S20, under CC BY 4.0. Schematics, charts and the timing diagram
+were drawn for this talk.}
 
-\vspace{1.5mm}
-{\color{grey}\textbf{Numbers:} all performance figures are as reported in [1] by its authors.
-Dose per frame, comparison detectors and their efficiencies are quoted from [1], which cites
-[2--8] and others for them; they were not re-checked against those papers.}
+\vspace{1mm}
+{\color{grey}\textbf{Numbers:} performance figures are as reported in [1]; figures for other
+detectors are quoted from [1] and were not re-checked. Market, price and patent findings come from
+a web search in December 2026; the film cost is this talk's own estimate and the patent table is
+not legal advice.}
 
-\vspace{1.5mm}
+\vspace{1mm}
 {\color{grey}{\color{burg}\textbf{AI disclosure}} $\cdot$ AI assistance was used to research, draft
 and design this presentation.}
 }
