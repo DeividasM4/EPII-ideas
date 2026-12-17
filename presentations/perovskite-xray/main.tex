@@ -1,0 +1,511 @@
+% Low-dose X-ray imaging with perovskite films
+% Build: latexmk -xelatex main.tex   (or: xelatex main.tex, twice)
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usepackage{fontspec}
+\setsansfont{FiraSans}[
+  Extension=.otf, UprightFont=*-Regular, ItalicFont=*-Italic,
+  BoldFont=*-SemiBold, BoldItalicFont=*-SemiBoldItalic]
+\usefonttheme[onlymath]{serif}
+\usepackage{graphicx,booktabs,tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,positioning,calc,patterns,decorations.pathmorphing}
+\graphicspath{{figures/}}
+
+% ---------- colours ----------
+\definecolor{burg}{HTML}{7B0040}      % burgundy
+\definecolor{acc}{HTML}{C8234A}     % accent red
+\definecolor{pale}{HTML}{F4E4EB}    % pale pink
+\definecolor{mid}{HTML}{C99AB0}     % muted pink
+\definecolor{ink}{HTML}{1E1E1E}
+\definecolor{grey}{HTML}{8A8A8A}
+\definecolor{lgrey}{HTML}{D9D9D9}
+
+% ---------- beamer look ----------
+\setbeamertemplate{navigation symbols}{}
+\setbeamercolor{normal text}{fg=ink,bg=white}
+\setbeamercolor{structure}{fg=burg}
+\setbeamercolor{frametitle}{fg=burg,bg=white}
+\setbeamerfont{frametitle}{series=\bfseries,size=\LARGE}
+\setbeamertemplate{itemize item}{\raisebox{0.15ex}{\tiny\color{burg}$\blacksquare$}}
+\setbeamertemplate{itemize subitem}{\raisebox{0.15ex}{\tiny\color{mid}$\blacksquare$}}
+\setlength{\leftmargini}{1.1em}
+\setbeamertemplate{enumerate item}{\color{burg}\insertenumlabel.}
+\setbeamersize{text margin left=9mm,text margin right=9mm}
+\setbeamertemplate{frametitle}{%
+  \vspace{5.5mm}%
+  \hspace*{-0.5mm}{\color{burg}\rule[-1.2mm]{1.1mm}{6.4mm}}\hspace{2.6mm}%
+  \insertframetitle\par\vspace{0.5mm}}
+\setbeamertemplate{footline}{%
+  \hspace*{9mm}\parbox{\dimexpr\paperwidth-18mm}{%
+    {\color{lgrey}\rule{\linewidth}{0.3pt}}\\[0.6mm]
+    {\scriptsize\color{grey}Low-dose perovskite X-ray imaging\hfill
+     {\color{burg}\bfseries\insertframenumber}\,/\,\inserttotalframenumber}}\vspace{3mm}}
+
+% ---------- helpers ----------
+\newcommand{\hl}[1]{{\color{acc}#1}}
+\newcommand{\credit}[1]{{\par\vspace{0.6mm}\fontsize{4.6}{5.6}\selectfont\color{grey}#1\par}}
+\newcommand{\figcap}[1]{{\par\vspace{0.8mm}\scriptsize\color{ink}#1\par}}
+\newcommand{\head}[1]{{\small\bfseries\color{burg}#1}}
+\newcommand{\kicker}[1]{{\scriptsize\bfseries\color{burg}#1}}
+\newcommand{\pinkbox}[1]{%
+  \tikz\node[fill=pale,rounded corners=1.5pt,inner xsep=6pt,inner ysep=5pt]{#1};}
+\newcommand{\Gy}{\mathrm{Gy_{air}}}
+
+\title{Low-dose X-ray imaging with perovskite films}
+\subtitle{Why depth uniformity sets the noise floor}
+\date{}
+
+\begin{document}
+
+% =====================================================================
+% 1  TITLE
+% =====================================================================
+{\setbeamercolor{background canvas}{bg=burg}\setbeamertemplate{footline}{}
+\begin{frame}[plain]
+\begin{tikzpicture}[remember picture,overlay]
+  \node[anchor=west,text width=74mm,align=left,text=white] at ($(current page.west)+(11mm,5mm)$)
+    {\fontsize{25}{29}\selectfont\bfseries Low-dose X-ray\\imaging with\\perovskite films};
+  \draw[white,line width=1.2pt] ($(current page.west)+(11mm,-17.5mm)$) -- ++(14mm,0);
+  \node[anchor=west,text=white] at ($(current page.west)+(11mm,-24mm)$)
+    {\normalsize Why depth uniformity sets the noise floor};
+  \node[anchor=west,text=white!80] at ($(current page.west)+(11mm,-30mm)$)
+    {\small Liquid-phase grown and annealed detector films};
+  \node[fill=white,rounded corners=2.5pt,inner sep=2.2mm,anchor=east]
+    (card) at ($(current page.east)+(-8mm,1mm)$)
+    {\begin{minipage}{62mm}\raggedleft
+       \includegraphics[width=\linewidth]{f4h-bat.jpg}\\[0.6mm]
+       {\fontsize{4.6}{5.6}\selectfont\color{grey}X-ray image of a bat, stitched from 55 frames of the
+        perovskite detector (inset: specimen) $\cdot$ Liu et al.\ [1], Fig.\ 4h, CC BY 4.0}
+     \end{minipage}};
+\end{tikzpicture}
+\end{frame}}
+
+% =====================================================================
+% 2  TODAY'S DETECTORS
+% =====================================================================
+\begin{frame}{Two ways to turn X-rays into charge}
+\begin{columns}[T,onlytextwidth]
+\column{0.56\textwidth}
+\centering
+\begin{tikzpicture}[x=1mm,y=1mm,font=\scriptsize,>={Stealth[length=1.6mm]}]
+  % ---- indirect ----
+  \node[font=\small\bfseries,text=burg] at (17,36.5) {Indirect};
+  \fill[mid!55] (2,20) rectangle (32,31);
+  \node[text=ink] at (20.5,28.6) {scintillator (CsI)};
+  \fill[lgrey] (2,16.6) rectangle (32,20);
+  \node[text=ink] at (17,18.3) {photodiode};
+  \fill[burg] (2,13.6) rectangle (32,16.6);
+  \node[text=white] at (17,15.1) {TFT backplane};
+  \draw[acc,line width=0.7pt,->,decorate,decoration={snake,amplitude=0.45mm,segment length=1.8mm,post length=1.4mm}] (7,35) -- (7,25.2);
+  \foreach \a in {-52,-90,-128}{\draw[acc!60,->,line width=0.4pt] (7,24.6) -- ++(\a:4.2);}
+  \node[text=grey,align=center] at (17,8.3) {X-ray $\rightarrow$ light $\rightarrow$ charge;\\light spreads sideways};
+  % ---- direct ----
+  \node[font=\small\bfseries,text=burg] at (57,36.5) {Direct};
+  \fill[lgrey] (42,31) rectangle (72,32.2);
+  \fill[pale] (42,16.6) rectangle (72,31);
+  \node[text=ink] at (59,28.9) {semiconductor};
+  \fill[burg] (42,13.6) rectangle (72,16.6);
+  \node[text=white] at (57,15.1) {TFT backplane};
+  \draw[acc,line width=0.7pt,->,decorate,decoration={snake,amplitude=0.45mm,segment length=1.8mm,post length=1.4mm}] (46,35) -- (46,24.6);
+  \fill[acc] (46,24) circle (0.6);
+  \draw[acc!60,->,line width=0.4pt] (46,23.4) -- (46,17.4);
+  \draw[burg,<->,line width=0.4pt] (69.5,17.4) -- (69.5,26.4) node[midway,left=-0.3mm,text=burg]{$E$};
+  \node[text=grey,align=center] at (57,8.3) {X-ray $\rightarrow$ charge;\\field pulls it straight down};
+\end{tikzpicture}
+
+\vspace{0.5mm}
+{\scriptsize
+\begin{tabular}{@{}lr@{}}
+\toprule
+\textbf{Technology} & \textbf{Dose per frame} [1] \\
+\midrule
+Scintillator + silicon (commercial) & $\sim$1--4 $\mu\Gy$ \\
+Amorphous selenium & 9--15 $\mu\Gy$ \\
+Halide perovskite, earlier work & $\sim$25 $\mu\Gy$ \\
+\bottomrule
+\end{tabular}}
+\column{0.40\textwidth}
+\vspace{2mm}
+\begin{itemize}\setlength{\itemsep}{2.2mm}
+  \item Most hospital panels are \hl{indirect}: a scintillator on a photodiode array.
+  \item \hl{Direct} panels use amorphous selenium, good only at mammography energies.
+  \item One CT scan can deliver up to 8\,mSv: one to three years of natural background.
+  \item Detector noise is what stops the dose going lower.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% =====================================================================
+% 3  WHY PEROVSKITES
+% =====================================================================
+\begin{frame}{Why halide perovskites are candidates}
+\begin{columns}[T,onlytextwidth]
+\column{0.53\textwidth}
+\vspace{2mm}
+\begin{itemize}\setlength{\itemsep}{2.6mm}
+  \item Lead and iodine are heavy: a 500\,$\mu$m film stops about \hl{96\,\%} of a
+        42.6\,keV-mean beam.
+  \item Charge yield per unit dose is orders of magnitude above scintillators.
+  \item Films grow from \hl{solution} and are annealed below 120\,$^\circ$C, within the
+        limits of readout backplanes.
+  \item Until now the gain stopped at array level: perovskite panels still needed
+        $\sim$25\,$\mu\Gy$ per frame.
+\end{itemize}
+\vspace{1.5mm}
+\pinkbox{\small sensitivity $1.8\times10^{4}\ \mu\mathrm{C\,Gy_{air}^{-1}\,cm^{-2}}$ at 20\,V}
+\column{0.42\textwidth}
+\centering
+\includegraphics[height=47mm]{s20-film-photo.jpg}
+\figcap{Thick perovskite film on a decimetre-scale substrate}
+\credit{Photo: Liu et al.\ [1], Fig.\ S20, CC BY 4.0. Grid paper for scale.}
+\end{columns}
+\end{frame}
+
+% =====================================================================
+% 4  POISSON IN DEPTH
+% =====================================================================
+\begin{frame}{With few photons, where they stop matters}
+\begin{columns}[T,onlytextwidth]
+\column{0.46\textwidth}
+\vspace{1.5mm}
+\begin{itemize}\setlength{\itemsep}{2.4mm}
+  \item A clinical 1.25\,$\mu\Gy$ exposure gives about \hl{377 photons} in a
+        100\,$\mu$m pixel.
+  \item At ten photons per pixel, the split between the top and bottom half of the
+        film varies: 8\,/\,2 on average, but 6\,/\,4 in a given pixel.
+  \item If collection efficiency $\eta$ changes with depth $x$, that split becomes a
+        \hl{signal} difference.
+\end{itemize}
+\vspace{1.5mm}
+\pinkbox{$\displaystyle S=\int_0^{d}\eta(x)\,P(x)\,\mathrm{d}x$}
+\column{0.50\textwidth}
+\centering
+\vspace{1mm}
+\includegraphics[width=\linewidth]{f1a-poisson.jpg}
+\figcap{$P(x)$: photons absorbed at depth $x$ \quad $\eta(x)$: fraction of their charge collected}
+\credit{Figure: Liu et al.\ [1], Fig.\ 1a, CC BY 4.0}
+\end{columns}
+\end{frame}
+
+% =====================================================================
+% 5  NOISE AMPLIFICATION
+% =====================================================================
+\begin{frame}{Depth non-uniformity turns statistics into noise}
+\begin{columns}[T,onlytextwidth]
+\column{0.50\textwidth}
+\centering
+\vspace{0.5mm}
+\includegraphics[width=\linewidth]{f1c-noise.jpg}
+\figcap{Signal across a conventional perovskite array, and the image it produces}
+\credit{Figure: Liu et al.\ [1], Fig.\ 1c, CC BY 4.0}
+\column{0.45\textwidth}
+\vspace{2mm}
+\begin{itemize}\setlength{\itemsep}{2.6mm}
+  \item Uniform film: every depth counts the same, so depth fluctuations
+        \hl{average out}.
+  \item Graded film: charge from the poor region is lost, so depth fluctuations are
+        \hl{amplified}.
+  \item Simulated spread: about 700\,000 electrons, as measured on conventional films.
+  \item Single-pixel tests with laboratory electrometers do not show it.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% =====================================================================
+% 6  ROOT CAUSE
+% =====================================================================
+\begin{frame}{The gradient comes from hotplate annealing}
+\centering
+\includegraphics[width=0.93\textwidth]{s7-anneal-compare.jpg}
+\credit{Figure: Liu et al.\ [1], Fig.\ S7, CC BY 4.0. Left: hotplate against liquid-phase
+annealing. Right: the liquid keeps the film surface covered while solvent leaves.}
+\vspace{1.5mm}
+\begin{columns}[T,onlytextwidth]
+\column{0.48\textwidth}
+\begin{itemize}\setlength{\itemsep}{1.8mm}
+  \item Heat enters from below; solvent and volatile organics leave from the top.
+  \item Three phases meet: solid film, liquid solvent, \hl{gas}.
+\end{itemize}
+\column{0.48\textwidth}
+\begin{itemize}\setlength{\itemsep}{1.8mm}
+  \item Simulated top-to-bottom difference: \hl{1.7\,$^\circ$C} across 500\,$\mu$m.
+  \item Result: lead iodide at the surface, residual solvent inside, lifetime varying
+        with depth.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% =====================================================================
+% 7  LPGA
+% =====================================================================
+\begin{frame}{The fix: grow and anneal entirely in liquid}
+\centering
+\includegraphics[width=0.90\textwidth]{s4-lpga-process.jpg}
+\credit{Process schematic: Liu et al.\ [1], Fig.\ S4, CC BY 4.0. Seed layer, anneal in anisole,
+thick-film growth from solution, anneal in anisole.}
+\vspace{1mm}
+\begin{columns}[T,onlytextwidth]
+\column{0.50\textwidth}
+\begin{itemize}\setlength{\itemsep}{1.8mm}
+  \item Chemical bath deposition, then annealing immersed in hot \hl{anisole}
+        (80--120\,$^\circ$C).
+  \item The oil heats the film from all sides and takes up the leaving solvent.
+\end{itemize}
+\column{0.46\textwidth}
+\vspace{-1mm}
+{\scriptsize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & \textbf{Hotplate} & \textbf{Liquid} \\
+\midrule
+Gradient across film & 1.7\,$^\circ$C & \hl{0.4\,$^\circ$C} \\
+Thermal equilibrium & 4.4\,s & \hl{1.4\,s} \\
+Anneal time used & 8\,h & \hl{30\,min} \\
+Atmosphere & air & air, film shielded \\
+\bottomrule
+\end{tabular}}
+\end{columns}
+\end{frame}
+
+% =====================================================================
+% 8  UNIFORMITY EVIDENCE
+% =====================================================================
+\begin{frame}{Carrier lifetime is now the same at every depth}
+\begin{columns}[T,onlytextwidth]
+\column{0.56\textwidth}
+\centering
+\vspace{0.5mm}
+\includegraphics[width=\linewidth]{s10-trpl-maps.jpg}
+\figcap{Lifetime maps of film cross-sections. Left: liquid-phase film. Right: hotplate film.}
+\credit{Figure: Liu et al.\ [1], Fig.\ S10c,d, CC BY 4.0. Colour scales differ between panels.}
+\column{0.40\textwidth}
+\vspace{1.5mm}
+{\scriptsize
+\begin{tabular}{@{}lrr@{}}
+\toprule
+ & \textbf{Hotplate} & \textbf{Liquid} \\
+\midrule
+Lifetime (ns) & 50--150 & \hl{300--350} \\
+$\mu\tau$ (cm$^{2}$\,V$^{-1}$) & $3.0\times10^{-4}$ & \hl{$9.7\times10^{-4}$} \\
+Ion activation (eV) & 0.26 & \hl{0.42} \\
+Fall time (ms) & 4.1 & \hl{1.8} \\
+\bottomrule
+\end{tabular}}
+\vspace{2.5mm}
+\begin{itemize}\setlength{\itemsep}{2mm}
+  \item X-ray diffraction finds no lead iodide at the surface.
+  \item Hotplate films are uniform sideways but \hl{not} through the thickness.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% =====================================================================
+% 9  NOISE RESULTS
+% =====================================================================
+\begin{frame}{Array-level noise falls by more than ten times}
+\begin{columns}[T,onlytextwidth]
+\column{0.54\textwidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  xbar, width=72mm, height=50mm,
+  xmode=log, xmin=3e4, xmax=4e6,
+  xlabel={image noise (electrons, log scale)},
+  xlabel style={font=\scriptsize,text=grey},
+  ytick={0,1,2,3,4,5}, yticklabels={Liquid-phase film [1],Amorphous Se,MAPbI$_3$ panel,MAPbI$_3$ panel,MA$_3$Bi$_2$I$_9$ panel,Hotplate film [1]},
+  yticklabel style={font=\scriptsize},
+  xticklabel style={font=\scriptsize,text=grey},
+  axis x line*=bottom, axis y line*=left, axis line style={grey},
+  tick style={grey}, bar width=3.6mm, enlarge y limits=0.12,
+  nodes near coords, point meta=rawx,
+  nodes near coords={\pgfmathprintnumber[fixed,precision=0,1000 sep={\,}]{\pgfplotspointmeta}},
+  nodes near coords style={font=\tiny,text=ink,anchor=west},
+  every axis plot/.append style={fill=mid,draw=none},
+]
+\addplot+[fill=acc,bar shift=0pt] coordinates {(62090,0)};
+\addplot+[fill=mid,bar shift=0pt] coordinates {(98000,1) (131682,2) (213004,3) (524595,4)};
+\addplot+[fill=burg,bar shift=0pt] coordinates {(751041,5)};
+\end{axis}
+\end{tikzpicture}
+\credit{Drawn for this talk from values quoted in Liu et al.\ [1]; other panels as cited there.}
+\column{0.42\textwidth}
+\vspace{1mm}
+\kicker{64 $\times$ 64 ARRAY, 200\,$\mu$m PITCH}
+\vspace{1.5mm}
+\begin{itemize}\setlength{\itemsep}{2.3mm}
+  \item Image noise: 751\,041 $\rightarrow$ \hl{62\,090} electrons.
+  \item Photo-response non-uniformity: 8.05\,\% $\rightarrow$ \hl{0.68\,\%}.
+  \item Dark-signal non-uniformity: 5\,401 $\rightarrow$ \hl{627} electrons.
+  \item Noise-equivalent dose \hl{203\,p$\Gy$}, about 30 photons.
+  \item Resolution 2.75\,lp/mm at 20\,\% contrast, near the limit for this pitch.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% =====================================================================
+% 10  DQE AND IMAGES
+% =====================================================================
+\begin{frame}{High quantum efficiency at a far lower pixel dose}
+\begin{columns}[T,onlytextwidth]
+\column{0.47\textwidth}
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=70mm, height=48mm, xmode=log, xmin=0.01, xmax=2000, ymin=25, ymax=90,
+  xlabel={dose ($\mu\Gy$, log scale)}, ylabel={DQE at zero frequency (\%)},
+  label style={font=\scriptsize,text=grey}, ticklabel style={font=\scriptsize,text=grey},
+  axis x line*=bottom, axis y line*=left, axis line style={grey}, tick style={grey},
+  ymajorgrids, grid style={lgrey,line width=0.2pt}, clip=false,
+]
+\addplot[only marks,mark=*,mark size=1.6pt,mid] coordinates {(2.35,64) (15.13,38) (103,75) (278,70) (525.9,75.3)};
+\addplot[only marks,mark=*,mark size=2.6pt,acc] coordinates {(0.0406,71.6)};
+\node[font=\tiny,text=acc,anchor=south west,align=left] at (axis cs:0.03,73.5) {this work\\71.6\,\% at 40.6\,n$\Gy$};
+\node[font=\tiny,text=ink,anchor=north] at (axis cs:2.35,62) {GE};
+\node[font=\tiny,text=ink,anchor=north] at (axis cs:15.13,36) {Hologic};
+\node[font=\tiny,text=ink,anchor=south] at (axis cs:80,76.5) {Fujifilm};
+\node[font=\tiny,text=ink,anchor=north] at (axis cs:278,68) {CdZnTe};
+\node[font=\tiny,text=ink,anchor=south west] at (axis cs:420,76.5) {MAPbI$_3$};
+\end{axis}
+\end{tikzpicture}
+\credit{Drawn for this talk from values quoted in Liu et al.\ [1]. The red point is a
+per-pixel integration dose; see slide 12.}
+\column{0.50\textwidth}
+\centering
+\vspace{0.5mm}
+\includegraphics[width=\linewidth]{f4f-tooth.jpg}
+\credit{Molar at three per-pixel doses, and a commercial intraoral unit at 18.2\,$\mu\Gy$ (right).
+Liu et al.\ [1], Fig.\ 4f, CC BY 4.0}
+\vspace{0.8mm}
+\begin{itemize}\setlength{\itemsep}{1.4mm}
+  \item Pulp cavity and dentin resolved at \hl{25.9\,n$\Gy$} per pixel.
+  \item Comparison points come from other papers, at other beam qualities.
+\end{itemize}
+\end{columns}
+\end{frame}
+
+% =====================================================================
+% 11  WHAT IT COULD REPLACE
+% =====================================================================
+\begin{frame}{What it could replace, and why}
+\begin{columns}[T,onlytextwidth]
+\column{0.31\textwidth}
+\head{Scintillator panels}
+\vspace{1.2mm}
+\begin{itemize}\setlength{\itemsep}{1.8mm}\small
+  \item No light spread: sharper at equal pixel size.
+  \item No needle-crystal growth step; film goes straight on the backplane.
+  \item Higher signal per absorbed photon.
+\end{itemize}
+\column{0.31\textwidth}
+\head{Amorphous selenium}
+\vspace{1.2mm}
+\begin{itemize}\setlength{\itemsep}{1.8mm}\small
+  \item Works at general radiography energies, not only mammography.
+  \item Tested at 20\,V or less across the film.
+  \item Lower array noise: 62\,090 against 98\,000 electrons.
+\end{itemize}
+\column{0.31\textwidth}
+\head{Earlier perovskite panels}
+\vspace{1.2mm}
+\begin{itemize}\setlength{\itemsep}{1.8mm}\small
+  \item Same materials and backplanes; the change is the \hl{anneal}.
+  \item 30\,min in oil replaces 8\,h on a hotplate.
+  \item Ambient air, no glovebox.
+\end{itemize}
+\end{columns}
+\vspace{3.5mm}
+\pinkbox{\begin{minipage}{0.93\textwidth}\small
+\textbf{\color{burg}Where the pull is.} Imaging that repeats exposures or involves sensitive
+patients: digital subtraction angiography, paediatric and prenatal CT, dental. The authors
+also point to photon-counting and particle detectors, where photon numbers are low by design.
+\end{minipage}}
+\end{frame}
+
+% =====================================================================
+% 12  OPEN ISSUES
+% =====================================================================
+\begin{frame}{What still stands in the way}
+\begin{columns}[T,onlytextwidth]
+\column{0.54\textwidth}
+\vspace{-1mm}{\small
+\begin{itemize}\setlength{\itemsep}{1.5mm}
+  \item 40.6\,n$\Gy$ is a \hl{per-pixel} dose. With the source on continuously, the
+        frame cost \hl{2.60\,$\mu\Gy$}.
+  \item A patient benefit needs a global-shutter backplane with in-pixel storage and a
+        pulsed source.
+  \item The array is 12.8\,mm square; larger images are \hl{stitched} from up to 55 frames.
+  \item Stability: 2\,750\,s of switching, one hour of dark current, unencapsulated.
+  \item No lag, ghosting or radiation-hardness data.
+  \item Contains lead; its EU exemption is under review [10,\,11].
+  \item One group so far, while others already sample perovskite panels [9].
+\end{itemize}}
+\column{0.42\textwidth}
+\centering
+\kicker{WHY PER-PIXEL DOSE $\neq$ PATIENT DOSE}\\[1.5mm]
+\begin{tikzpicture}[x=1mm,y=1mm,font=\tiny]
+  % prototype
+  \node[anchor=west,text=burg,font=\scriptsize\bfseries] at (0,31) {Prototype: rolling readout};
+  \fill[acc!75] (0,25) rectangle (54,28); \node[text=white] at (27,26.5) {X-ray source on for the whole frame};
+  \foreach \i in {0,...,5}{\fill[burg] (\i*9,{22.6-\i*1.9}) rectangle ++(9,1.4);}
+  \node[anchor=west,text=grey] at (0,10.2) {each row integrates $1/64$ of the frame};
+  \draw[grey,->] (0,8) -- (56,8) node[below left,text=grey]{time};
+  % target
+  \node[anchor=west,text=burg,font=\scriptsize\bfseries] at (0,3.5) {Needed: global integration};
+  \fill[acc!75] (0,-2.5) rectangle (6,0.5); \node[anchor=west,text=grey] at (7,-1) {short X-ray pulse};
+  \foreach \i in {0,...,5}{\fill[burg] (0,{-4.9-\i*1.9}) rectangle ++(6,1.4);}
+  \foreach \i in {0,...,5}{\fill[mid] ({6+\i*8},{-4.9-\i*1.9}) rectangle ++(8,1.4);}
+  \node[anchor=west,text=grey] at (0,-17.6) {all rows integrate together, then read out};
+  \draw[grey,->] (0,-19.8) -- (56,-19.8) node[below left,text=grey]{time};
+\end{tikzpicture}
+\credit{Diagram drawn for this talk after the description in Liu et al.\ [1].}
+\end{columns}
+\end{frame}
+
+% =====================================================================
+% 13  SOURCES
+% =====================================================================
+\begin{frame}{Sources}
+\vspace{-1mm}
+{\fontsize{6.2}{8}\selectfont
+\begin{columns}[T,onlytextwidth]
+\column{0.48\textwidth}
+\begin{enumerate}\setlength{\itemsep}{0.4mm}
+  \item Z. Liu, J. Pang, Z. Zhou et al., ``Ultralow-dose X-ray imaging enabled by vertically
+        homogeneous perovskite films'', \textit{Natl Sci Rev} 13, nwag391 (2026),
+        doi:10.1093/nsr/nwag391, with Supplementary Data
+  \item E. Samei, in \textit{Advances in Digital Radiography}, RSNA (2003), 49--61
+  \item D. Scaduto et al., amorphous-selenium detector, \textit{Med Phys} 44, 3965 (2017)
+  \item Y. C. Kim et al., printable perovskite X-ray imaging, \textit{Nature} 550, 87 (2017)
+  \item S. Deumel et al., soft-sintered perovskite detector, \textit{Nat Electron} 4, 681 (2021)
+  \item K. Sakhatskyi et al., single-crystal perovskite detectors, \textit{Nat Photon} 17, 510 (2023)
+\end{enumerate}
+\column{0.48\textwidth}
+\begin{enumerate}\setcounter{enumi}{6}\setlength{\itemsep}{0.4mm}
+  \item Z. Song et al., perovskite flat-panel detector, \textit{Nat Commun} 14, 6865 (2023)
+  \item Y. Liu et al., screen-printed perovskite CMOS array, \textit{Nat Commun} 15, 1588 (2024)
+  \item CapeSym Imaging, product page: perovskite flat-panel imagers offered for evaluation
+  \item RoHS exemption evaluation, Pack 21 final report (2023)
+  \item \"Oko-Institut, RoHS exemption consultation 2026-1
+\end{enumerate}
+\end{columns}
+
+\vspace{2.5mm}
+{\color{grey}\textbf{Images:} bat, tooth, Poisson and noise panels --- Liu et al.\ [1], Figs.\ 1 and 4.
+Film photo, annealing comparison, process schematic and lifetime maps --- Liu et al.\ [1],
+Supplementary Figs.\ S20, S7, S4, S10. All reproduced under CC BY 4.0; main-text panels are
+cropped and enlarged from the published figures. Detector schematics, both charts and the
+timing diagram were drawn for this talk.}
+
+\vspace{1.5mm}
+{\color{grey}\textbf{Numbers:} all performance figures are as reported in [1] by its authors.
+Dose per frame, comparison detectors and their efficiencies are quoted from [1], which cites
+[2--8] and others for them; they were not re-checked against those papers.}
+
+\vspace{1.5mm}
+{\color{grey}{\color{burg}\textbf{AI disclosure}} $\cdot$ AI assistance was used to research, draft
+and design this presentation.}
+}
+\end{frame}
+
+\end{document}
