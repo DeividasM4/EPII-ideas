@@ -7,6 +7,7 @@ A 13-slide Beamer talk and speaking transcript on Liu et al., "Ultralow-dose X-r
 | `main.pdf` | The slides (16:9) |
 | `main.tex` | LaTeX source (Beamer, XeLaTeX, Fira Sans, TikZ/pgfplots) |
 | `transcript.md` | Speaking notes per slide, plus presenter notes |
+| `transcript.pdf` | The same transcript as a 5-page PDF (`transcript.tex`, generated from the Markdown) |
 | `figures/` | Panels reproduced from the paper and its supplement, with credits on each slide |
 
 Build with XeLaTeX (needs the Fira Sans fonts from TeX Live `fonts-extra`):
